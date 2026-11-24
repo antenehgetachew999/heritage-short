@@ -1,0 +1,139 @@
+{
+  "schema_version": "1.0.0",
+  "project": {
+    "project_id": "family_history_local_tts_001",
+    "title": "Aunt Sara's Family Archive",
+    "language": "en",
+    "intended_audience": "family",
+    "creative_intent": "A warm mini documentary about preserving memory through photos, songs, and oral stories.",
+    "target_duration_sec": 42
+  },
+  "global_style": {
+    "visual_style": "warm documentary realism",
+    "continuity_notes": "Maintain the same household archive setting and nostalgic tone across all shots."
+  },
+  "characters": [
+    {
+      "character_id": "sara",
+      "name": "Aunt Sara",
+      "description": "Family historian who preserves albums, letters, and songs.",
+      "reference_asset": null
+    }
+  ],
+  "shots": [
+    {
+      "shot_id": "shot_001",
+      "sequence": 1,
+      "intended_duration_sec": 7.1,
+      "narrative_purpose": "Introduce Aunt Sara and the archive room.",
+      "visual_description": "Morning light falls across stacked photo albums and labeled cassette tapes on a wooden table.",
+      "image_prompt": "documentary still life of family albums, cassette tapes, handwritten labels, warm morning window light, realistic texture",
+      "motion_prompt": "slow push-in toward the table and labels",
+      "narration_text": "Every Saturday morning, Aunt Sara opened the old cedar box and spread our family albums across the table.",
+      "music_cue": "soft piano and strings",
+      "negative_prompt": null,
+      "overrides": {}
+    },
+    {
+      "shot_id": "shot_002",
+      "sequence": 2,
+      "intended_duration_sec": 7.4,
+      "narrative_purpose": "Show intergenerational storytelling.",
+      "visual_description": "Children sit around Aunt Sara while she points to a faded photograph and smiles.",
+      "image_prompt": "multi-generational family gathered around a table, elder woman pointing to faded black and white photo, intimate home setting, natural light",
+      "motion_prompt": "gentle pan across faces listening and reacting",
+      "narration_text": "She would name each face, tell us where they stood, and explain how one journey changed everything for the next generation.",
+      "music_cue": "quiet acoustic guitar",
+      "negative_prompt": null,
+      "overrides": {}
+    },
+    {
+      "shot_id": "shot_003",
+      "sequence": 3,
+      "intended_duration_sec": 6.6,
+      "narrative_purpose": "Highlight songs as memory anchors.",
+      "visual_description": "A tape recorder clicks on while a handwritten lyric sheet rests nearby.",
+      "image_prompt": "close-up of vintage tape recorder pressing play, handwritten lyric sheet beside it, nostalgic documentary mood",
+      "motion_prompt": "close macro movement from play button to lyric sheet",
+      "narration_text": "When the tape recorder clicked, her voice carried the songs our grandparents used to sing at weddings and harvests.",
+      "music_cue": "subtle ambient choir texture",
+      "negative_prompt": null,
+      "overrides": {}
+    },
+    {
+      "shot_id": "shot_004",
+      "sequence": 4,
+      "intended_duration_sec": 8.5,
+      "narrative_purpose": "Conclude with legacy and preservation.",
+      "visual_description": "A younger family member scans old photos while Aunt Sara watches with pride.",
+      "image_prompt": "young adult digitizing old family photos with scanner, elder woman nearby smiling, archival documentary scene",
+      "motion_prompt": "slow pull-back revealing both generations working together",
+      "narration_text": "Now we digitize every photo and keep every story, because Aunt Sara taught us that memory is a responsibility, not an accident.",
+      "music_cue": "hopeful piano cadence",
+      "negative_prompt": null,
+      "overrides": {}
+    }
+  ],
+  "music": {
+    "mode": "instrumental",
+    "mood": "reflective",
+    "style": "acoustic documentary",
+    "instruments": [
+      "piano",
+      "acoustic guitar",
+      "strings"
+    ],
+    "tempo_bpm": 76,
+    "key": "G",
+    "target_duration_sec": 42,
+    "lyrics": null
+  },
+  "narration": {
+    "language": "en-US",
+    "voice": "af_heart",
+    "style_instructions": "Warm, steady documentary narration with clear pacing.",
+    "pronunciation_notes": null
+  },
+  "subtitles": {
+    "english_strategy": "provided",
+    "english_subtitles": [
+      {
+        "shot_id": "shot_001",
+        "text": "Every Saturday morning, Aunt Sara opened the old cedar box and spread our family albums across the table."
+      },
+      {
+        "shot_id": "shot_002",
+        "text": "She would name each face, tell us where they stood, and explain how one journey changed everything for the next generation."
+      },
+      {
+        "shot_id": "shot_003",
+        "text": "When the tape recorder clicked, her voice carried the songs our grandparents used to sing at weddings and harvests."
+      },
+      {
+        "shot_id": "shot_004",
+        "text": "Now we digitize every photo and keep every story, because Aunt Sara taught us that memory is a responsibility, not an accident."
+      }
+    ]
+  },
+  "end_card": {
+    "text": "In memory, we continue."
+  },
+  "outputs": {
+    "formats": [
+      {
+        "name": "vertical",
+        "aspect_ratio": "9:16",
+        "resolution": "1080x1920"
+      },
+      {
+        "name": "horizontal",
+        "aspect_ratio": "16:9",
+        "resolution": "1920x1080"
+      }
+    ]
+  },
+  "generation": {
+    "draft_mode": false,
+    "notes": "Manual local-TTS integration test storyboard"
+  }
+}

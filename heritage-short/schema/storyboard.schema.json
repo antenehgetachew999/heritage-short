@@ -1,0 +1,184 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://heritage-short.local/schema/storyboard.schema.json",
+  "title": "HeritageShortStoryboard",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "project",
+    "global_style",
+    "characters",
+    "shots",
+    "music",
+    "narration",
+    "subtitles",
+    "end_card",
+    "outputs",
+    "generation"
+  ],
+  "properties": {
+    "schema_version": { "type": "string", "minLength": 1 },
+    "project": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "project_id",
+        "title",
+        "language",
+        "intended_audience",
+        "creative_intent",
+        "target_duration_sec"
+      ],
+      "properties": {
+        "project_id": { "type": "string", "minLength": 1 },
+        "title": { "type": "string", "minLength": 1 },
+        "language": { "type": "string", "minLength": 1 },
+        "intended_audience": { "type": "string", "minLength": 1 },
+        "creative_intent": { "type": "string", "minLength": 1 },
+        "target_duration_sec": { "type": "number", "exclusiveMinimum": 0 }
+      }
+    },
+    "global_style": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["visual_style", "continuity_notes"],
+      "properties": {
+        "visual_style": { "type": "string", "minLength": 1 },
+        "continuity_notes": { "type": "string", "minLength": 1 }
+      }
+    },
+    "characters": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["character_id", "name", "description"],
+        "properties": {
+          "character_id": { "type": "string", "minLength": 1 },
+          "name": { "type": "string", "minLength": 1 },
+          "description": { "type": "string", "minLength": 1 },
+          "reference_asset": { "type": ["string", "null"] }
+        }
+      }
+    },
+    "shots": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "shot_id",
+          "sequence",
+          "intended_duration_sec",
+          "narrative_purpose",
+          "visual_description",
+          "image_prompt",
+          "motion_prompt",
+          "narration_text"
+        ],
+        "properties": {
+          "shot_id": { "type": "string", "minLength": 1 },
+          "sequence": { "type": "integer", "minimum": 1 },
+          "intended_duration_sec": { "type": "number", "exclusiveMinimum": 0 },
+          "narrative_purpose": { "type": "string", "minLength": 1 },
+          "visual_description": { "type": "string", "minLength": 1 },
+          "image_prompt": { "type": "string", "minLength": 1 },
+          "motion_prompt": { "type": "string", "minLength": 1 },
+          "narration_text": { "type": "string", "minLength": 1 },
+          "music_cue": { "type": ["string", "null"] },
+          "negative_prompt": { "type": ["string", "null"] },
+          "overrides": { "type": "object", "additionalProperties": true }
+        }
+      }
+    },
+    "music": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["mode", "mood", "style", "target_duration_sec"],
+      "properties": {
+        "mode": { "type": "string", "enum": ["instrumental", "song"] },
+        "mood": { "type": "string", "minLength": 1 },
+        "style": { "type": "string", "minLength": 1 },
+        "instruments": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "tempo_bpm": { "type": ["integer", "null"], "minimum": 1 },
+        "key": { "type": ["string", "null"] },
+        "target_duration_sec": { "type": "number", "exclusiveMinimum": 0 },
+        "lyrics": { "type": ["string", "null"] }
+      }
+    },
+    "narration": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["language", "voice", "style_instructions"],
+      "properties": {
+        "language": { "type": "string", "minLength": 1 },
+        "voice": { "type": "string", "minLength": 1 },
+        "style_instructions": { "type": "string", "minLength": 1 },
+        "pronunciation_notes": { "type": ["string", "null"] }
+      }
+    },
+    "subtitles": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["english_strategy"],
+      "properties": {
+        "english_strategy": { "type": "string", "enum": ["provided", "translate"] },
+        "english_subtitles": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["shot_id", "text"],
+            "properties": {
+              "shot_id": { "type": "string", "minLength": 1 },
+              "text": { "type": "string", "minLength": 1 }
+            }
+          }
+        }
+      }
+    },
+    "end_card": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["text"],
+      "properties": {
+        "text": { "type": "string", "minLength": 1 }
+      }
+    },
+    "outputs": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["formats"],
+      "properties": {
+        "formats": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["name", "aspect_ratio", "resolution"],
+            "properties": {
+              "name": { "type": "string", "minLength": 1 },
+              "aspect_ratio": { "type": "string", "enum": ["9:16", "16:9"] },
+              "resolution": { "type": "string", "minLength": 1 }
+            }
+          }
+        }
+      }
+    },
+    "generation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["draft_mode"],
+      "properties": {
+        "draft_mode": { "type": "boolean" },
+        "notes": { "type": ["string", "null"] }
+      }
+    }
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0.0",
+  "project": {
+    "project_id": "heritage_demo_001",
+    "title": "Grandfather's Workshop",
+    "language": "en",
+    "intended_audience": "family",
+    "creative_intent": "Preserve memory of a beloved family craft tradition.",
+    "target_duration_sec": 72
+  },
+  "global_style": {
+    "visual_style": "warm documentary realism",
+    "continuity_notes": "consistent wardrobe, tools, and workshop layout"
+  },
+  "characters": [
+    {
+      "character_id": "char_grandfather",
+      "name": "Grandfather",
+      "description": "Elderly woodworker with calm expression",
+      "reference_asset": null
+    }
+  ],
+  "shots": [
+    {
+      "shot_id": "shot_001",
+      "sequence": 1,
+      "intended_duration_sec": 12,
+      "narrative_purpose": "Introduce place and person",
+      "visual_description": "Wide shot of the workshop at sunrise",
+      "image_prompt": "warm sunrise lighting in a traditional woodworking shop",
+      "motion_prompt": "slow push-in toward main workbench",
+      "narration_text": "Every morning, he opened this workshop before the town was awake.",
+      "music_cue": "gentle strings",
+      "negative_prompt": null,
+      "overrides": {}
+    },
+    {
+      "shot_id": "shot_002",
+      "sequence": 2,
+      "intended_duration_sec": 12,
+      "narrative_purpose": "Show craft process",
+      "visual_description": "Hands carving wood with fine detail",
+      "image_prompt": "close-up of experienced hands carving wood grain",
+      "motion_prompt": "subtle lateral move tracking the carving motion",
+      "narration_text": "His hands knew every grain pattern by touch.",
+      "music_cue": "light piano",
+      "negative_prompt": null,
+      "overrides": {}
+    }
+  ],
+  "music": {
+    "mode": "instrumental",
+    "mood": "reflective",
+    "style": "acoustic",
+    "instruments": ["piano", "strings"],
+    "tempo_bpm": 78,
+    "key": "C major",
+    "target_duration_sec": 72,
+    "lyrics": null
+  },
+  "narration": {
+    "language": "en",
+    "voice": "neutral_male_1",
+    "style_instructions": "calm and warm, moderate pace",
+    "pronunciation_notes": null
+  },
+  "subtitles": {
+    "english_strategy": "provided",
+    "english_subtitles": [
+      {
+        "shot_id": "shot_001",
+        "text": "Every morning, he opened this workshop before the town was awake."
+      },
+      {
+        "shot_id": "shot_002",
+        "text": "His hands knew every grain pattern by touch."
+      }
+    ]
+  },
+  "end_card": {
+    "text": "This film was created with AI-assisted tools."
+  },
+  "outputs": {
+    "formats": [
+      {
+        "name": "vertical",
+        "aspect_ratio": "9:16",
+        "resolution": "1080x1920"
+      },
+      {
+        "name": "horizontal",
+        "aspect_ratio": "16:9",
+        "resolution": "1920x1080"
+      }
+    ]
+  },
+  "generation": {
+    "draft_mode": true,
+    "notes": "Phase 0 representative fixture"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "schema_version": "1.0.0",
+  "project": {
+    "project_id": "fixture_001",
+    "title": "Fixture Story",
+    "language": "en",
+    "intended_audience": "family",
+    "creative_intent": "Test fixture",
+    "target_duration_sec": 60
+  },
+  "global_style": {
+    "visual_style": "warm",
+    "continuity_notes": "keep consistent"
+  },
+  "characters": [
+    {
+      "character_id": "char_1",
+      "name": "Person",
+      "description": "Main character",
+      "reference_asset": null
+    }
+  ],
+  "shots": [
+    {
+      "shot_id": "shot_001",
+      "sequence": 1,
+      "intended_duration_sec": 10,
+      "narrative_purpose": "intro",
+      "visual_description": "wide",
+      "image_prompt": "prompt one",
+      "motion_prompt": "motion one",
+      "narration_text": "narration one",
+      "music_cue": "soft",
+      "negative_prompt": null,
+      "overrides": {}
+    },
+    {
+      "shot_id": "shot_002",
+      "sequence": 2,
+      "intended_duration_sec": 12,
+      "narrative_purpose": "context",
+      "visual_description": "close",
+      "image_prompt": "prompt two",
+      "motion_prompt": "motion two",
+      "narration_text": "narration two",
+      "music_cue": "soft",
+      "negative_prompt": null,
+      "overrides": {}
+    }
+  ],
+  "music": {
+    "mode": "instrumental",
+    "mood": "reflective",
+    "style": "acoustic",
+    "instruments": ["piano"],
+    "tempo_bpm": 80,
+    "key": "C",
+    "target_duration_sec": 60,
+    "lyrics": null
+  },
+  "narration": {
+    "language": "en",
+    "voice": "voice_1",
+    "style_instructions": "clear",
+    "pronunciation_notes": null
+  },
+  "subtitles": {
+    "english_strategy": "provided",
+    "english_subtitles": [
+      {"shot_id": "shot_001", "text": "narration one"},
+      {"shot_id": "shot_002", "text": "narration two"}
+    ]
+  },
+  "end_card": {"text": "AI-assisted"},
+  "outputs": {
+    "formats": [
+      {"name": "vertical", "aspect_ratio": "9:16", "resolution": "1080x1920"},
+      {"name": "horizontal", "aspect_ratio": "16:9", "resolution": "1920x1080"}
+    ]
+  },
+  "generation": {"draft_mode": true, "notes": null}
+}

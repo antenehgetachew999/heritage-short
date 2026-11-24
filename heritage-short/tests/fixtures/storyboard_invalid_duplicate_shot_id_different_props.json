@@ -1,0 +1,78 @@
+{
+  "schema_version": "1.0.0",
+  "project": {
+    "project_id": "fixture_002",
+    "title": "Duplicate ID with Different Shot Properties",
+    "language": "en",
+    "intended_audience": "family",
+    "creative_intent": "Test cross-item uniqueness invariant",
+    "target_duration_sec": 60
+  },
+  "global_style": {
+    "visual_style": "warm",
+    "continuity_notes": "keep consistent"
+  },
+  "characters": [],
+  "shots": [
+    {
+      "shot_id": "shot_same",
+      "sequence": 1,
+      "intended_duration_sec": 10,
+      "narrative_purpose": "intro",
+      "visual_description": "wide shot",
+      "image_prompt": "first prompt",
+      "motion_prompt": "slow dolly",
+      "narration_text": "first narration",
+      "music_cue": "soft",
+      "negative_prompt": null,
+      "overrides": {
+        "seed": 1
+      }
+    },
+    {
+      "shot_id": "shot_same",
+      "sequence": 2,
+      "intended_duration_sec": 14,
+      "narrative_purpose": "context",
+      "visual_description": "close shot",
+      "image_prompt": "second prompt",
+      "motion_prompt": "tracking move",
+      "narration_text": "second narration",
+      "music_cue": "gentle",
+      "negative_prompt": "low quality",
+      "overrides": {
+        "seed": 42,
+        "cfg": 7.5
+      }
+    }
+  ],
+  "music": {
+    "mode": "instrumental",
+    "mood": "reflective",
+    "style": "acoustic",
+    "instruments": ["piano"],
+    "tempo_bpm": 80,
+    "key": "C",
+    "target_duration_sec": 60,
+    "lyrics": null
+  },
+  "narration": {
+    "language": "en",
+    "voice": "voice_1",
+    "style_instructions": "clear",
+    "pronunciation_notes": null
+  },
+  "subtitles": {
+    "english_strategy": "provided",
+    "english_subtitles": [
+      {"shot_id": "shot_same", "text": "line one"}
+    ]
+  },
+  "end_card": {"text": "AI-assisted"},
+  "outputs": {
+    "formats": [
+      {"name": "vertical", "aspect_ratio": "9:16", "resolution": "1080x1920"}
+    ]
+  },
+  "generation": {"draft_mode": true, "notes": null}
+}

@@ -1,0 +1,106 @@
+{
+  "created_at": "2026-11-25T15:43:07.772394+00:00",
+  "fingerprint": "59b70093f4982d4972f2f8a2ffbdbabde60974e7d9964cd3dcb5d4533c42e915",
+  "fingerprint_input": {
+    "generation_parameters": {
+      "candidate_count": 3,
+      "default_seed": 42,
+      "draft_mode": true
+    },
+    "provider_config": {
+      "model": "bundled-royalty-free-v1",
+      "provider": "local-bundled",
+      "revision": "offline"
+    },
+    "relevant_inputs": {
+      "music": {
+        "instruments": [
+          "Ethiopian-inspired traditional string textures",
+          "Orchestral strings",
+          "Cinematic percussion",
+          "Orchestral brass",
+          "Subtle traditional percussion"
+        ],
+        "key": "C minor with a triumphant major resolution",
+        "lyrics": null,
+        "mode": "instrumental",
+        "mood": "Proud, emotional, determined, epic, and ultimately triumphant",
+        "style": "Original Ethiopian-inspired cinematic orchestral documentary score, incorporating a distinctive pentatonic melodic character and a gradual emotional build.",
+        "target_duration_sec": 60.0,
+        "tempo_bpm": 90
+      },
+      "shot_music_cues": [
+        {
+          "music_cue": "Gentle atmospheric opening with an original Ethiopian-inspired pentatonic melody.",
+          "shot_id": "shot_001"
+        },
+        {
+          "music_cue": "Introduce low orchestral strings and restrained traditional percussion to build tension.",
+          "shot_id": "shot_002"
+        },
+        {
+          "music_cue": "Build the melody with traditional string textures and increasingly confident percussion.",
+          "shot_id": "shot_003"
+        },
+        {
+          "music_cue": "Reach the musical climax with powerful cinematic percussion, bold orchestral strings, and dramatic rhythmic movement.",
+          "shot_id": "shot_004"
+        },
+        {
+          "music_cue": "Triumphant orchestral strings and brass with powerful but restrained percussion.",
+          "shot_id": "shot_005"
+        },
+        {
+          "music_cue": "Return to the opening melody with a warm emotional orchestral resolution and a gentle final fade.",
+          "shot_id": "shot_006"
+        }
+      ]
+    },
+    "seed": 42,
+    "shot_id": null,
+    "stage": "generate_music_candidates",
+    "task_id": "global.generate_music_candidates",
+    "task_version": "v1",
+    "tool_versions": {
+      "python": "3.12.16",
+      "workflow_fingerprint": "v1"
+    },
+    "upstream_artifact_hashes": {
+      "global.validate_storyboard": "7fd07863034ec41f14ba134da8caee9236655ecee1e864eff4dd00418254db22"
+    }
+  },
+  "input_summary": {
+    "candidate_count": 3,
+    "project_id": "adwa_victory_60s",
+    "provider": "local-bundled",
+    "stage": "generate_music_candidates",
+    "task_id": "global.generate_music_candidates",
+    "valid_count": 3
+  },
+  "output_artifacts": [
+    {
+      "path": "/Users/ante/Documents/ai-content-generation/heritage-short/pipeline-data-local-test/cache/artifacts/global.generate_music_candidates/59b70093f4982d4972f2f8a2ffbdbabde60974e7d9964cd3dcb5d4533c42e915/candidates/cand_01.wav",
+      "sha256": "602d4d5b85a1c988fd9357bd28161788a629cd87137aa2ab4c7a81a1551660a4",
+      "size_bytes": 2646078
+    },
+    {
+      "path": "/Users/ante/Documents/ai-content-generation/heritage-short/pipeline-data-local-test/cache/artifacts/global.generate_music_candidates/59b70093f4982d4972f2f8a2ffbdbabde60974e7d9964cd3dcb5d4533c42e915/candidates/cand_02.wav",
+      "sha256": "49b6feb0575c0e2ca91edf69f47d74d10a16d92b9827ea98b2adb1fbdd493bfa",
+      "size_bytes": 2646078
+    },
+    {
+      "path": "/Users/ante/Documents/ai-content-generation/heritage-short/pipeline-data-local-test/cache/artifacts/global.generate_music_candidates/59b70093f4982d4972f2f8a2ffbdbabde60974e7d9964cd3dcb5d4533c42e915/candidates/cand_03.wav",
+      "sha256": "5ebb3711a0d24182f44b757b0ce1f685b6ad3e000e0f38eb5a062bb4d73c9948",
+      "size_bytes": 2646078
+    },
+    {
+      "path": "/Users/ante/Documents/ai-content-generation/heritage-short/pipeline-data-local-test/cache/artifacts/global.generate_music_candidates/59b70093f4982d4972f2f8a2ffbdbabde60974e7d9964cd3dcb5d4533c42e915/music_candidates.json",
+      "sha256": "9027c3f2a7c3a154f21e45302651b5e9540a6e1edec6f83c8f71c0b2f32ea342",
+      "size_bytes": 5009
+    }
+  ],
+  "output_bundle_hash": "eb04128f1628b883c722f4233517229fe7e787df1838597c8bf4d58b2ec6e6f2",
+  "shot_id": null,
+  "stage": "generate_music_candidates",
+  "task_id": "global.generate_music_candidates"
+}

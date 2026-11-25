@@ -1,0 +1,65 @@
+{
+  "created_at": "2026-11-25T15:42:30.288623+00:00",
+  "fingerprint": "6170d45300b54ea5e6e96fd4a36cd7e56d413c9b0951f7a440ea3bdbd579ce8f",
+  "fingerprint_input": {
+    "generation_parameters": {
+      "aspect_ratio": "512:512",
+      "default_negative_prompt": null,
+      "default_seed": 42,
+      "draft_mode": true,
+      "guidance_scale": 7.5,
+      "height": 512,
+      "num_inference_steps": 10,
+      "width": 512
+    },
+    "provider_config": {
+      "device": "auto",
+      "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+      "provider": "local-sd15",
+      "revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14"
+    },
+    "relevant_inputs": {
+      "character_id": "taytu_betul",
+      "description": "Dignified Ethiopian empress in historically inspired late-19th-century royal garments and an elegant traditional shawl.",
+      "name": "Empress Taytu Betul",
+      "reference_asset": null,
+      "reference_id": "character:taytu_betul",
+      "reference_kind": "character",
+      "sha256": null
+    },
+    "seed": 42,
+    "shot_id": null,
+    "stage": "prepare_reference_sheet",
+    "task_id": "character.taytu_betul.prepare_reference_sheet",
+    "task_version": "v1",
+    "tool_versions": {
+      "python": "3.12.16",
+      "workflow_fingerprint": "v1"
+    },
+    "upstream_artifact_hashes": {
+      "global.validate_storyboard": "7fd07863034ec41f14ba134da8caee9236655ecee1e864eff4dd00418254db22"
+    }
+  },
+  "input_summary": {
+    "provider": "local-sd15",
+    "reference_id": "character:taytu_betul",
+    "stage": "prepare_reference_sheet",
+    "task_id": "character.taytu_betul.prepare_reference_sheet"
+  },
+  "output_artifacts": [
+    {
+      "path": "/Users/ante/Documents/ai-content-generation/heritage-short/pipeline-data-local-test/cache/artifacts/character.taytu_betul.prepare_reference_sheet/6170d45300b54ea5e6e96fd4a36cd7e56d413c9b0951f7a440ea3bdbd579ce8f/character_taytu_betul_reference_sheet.png",
+      "sha256": "2e4fbc8224c840b3af13519e7be7f4e6f25f425d034a0026b4fd288866fcc5f6",
+      "size_bytes": 478291
+    },
+    {
+      "path": "/Users/ante/Documents/ai-content-generation/heritage-short/pipeline-data-local-test/cache/artifacts/character.taytu_betul.prepare_reference_sheet/6170d45300b54ea5e6e96fd4a36cd7e56d413c9b0951f7a440ea3bdbd579ce8f/character_taytu_betul_reference_sheet.metadata.json",
+      "sha256": "22a39ffb600d5cc89a42543f8072de3efcd895224b7f1b157b77ab4cd1d6f5c9",
+      "size_bytes": 1350
+    }
+  ],
+  "output_bundle_hash": "7c7e10d6e9988aec943c62141a3cc32a68f1f2393c85f7d8b81635f821ab8107",
+  "shot_id": null,
+  "stage": "prepare_reference_sheet",
+  "task_id": "character.taytu_betul.prepare_reference_sheet"
+}

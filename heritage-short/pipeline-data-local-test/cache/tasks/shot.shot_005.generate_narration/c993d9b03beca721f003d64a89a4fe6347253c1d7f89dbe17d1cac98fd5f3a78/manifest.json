@@ -1,0 +1,56 @@
+{
+  "created_at": "2026-11-25T15:43:56.792503+00:00",
+  "fingerprint": "c993d9b03beca721f003d64a89a4fe6347253c1d7f89dbe17d1cac98fd5f3a78",
+  "fingerprint_input": {
+    "generation_parameters": {},
+    "provider_config": {
+      "amharic_model_id": "facebook/mms-tts-amh",
+      "english_lang_code": "a",
+      "english_model_id": "hexgrad/Kokoro-82M",
+      "english_voice": "af_heart",
+      "provider": "local"
+    },
+    "relevant_inputs": {
+      "language": "am",
+      "narration_text": "\u12a2\u1275\u12ee\u1335\u12eb \u12f5\u120d \u1270\u1240\u12f3\u1300\u127d\u1364 \u1290\u1343\u1290\u1277\u1295\u121d \u1320\u1260\u1240\u127d\u1362",
+      "pronunciation_notes": "Pronounce \u12a0\u12f5\u12cb as Adwa, \u121d\u1292\u120d\u12ad as Menelik, \u1323\u12ed\u1271 as Taytu, and \u12e8\u12ab\u1272\u1275 as Yekatit. Read the Ethiopian calendar date naturally in Amharic.",
+      "shot_id": "shot_005",
+      "style": "Natural Ethiopian Amharic documentary narration. Use a warm, deep, authoritative voice with clear pronunciation, moderate pacing, emotional expression, and deliberate pauses. Begin reflectively, become more powerful during the historical turning point, sound triumphant during the victory, and finish with an emotional and memorable delivery. Fit the complete narration naturally within the 60-second film.",
+      "voice": "voice_1"
+    },
+    "seed": null,
+    "shot_id": "shot_005",
+    "stage": "generate_narration",
+    "task_id": "shot.shot_005.generate_narration",
+    "task_version": "v1",
+    "tool_versions": {
+      "python": "3.12.16",
+      "workflow_fingerprint": "v1"
+    },
+    "upstream_artifact_hashes": {
+      "global.validate_storyboard": "7fd07863034ec41f14ba134da8caee9236655ecee1e864eff4dd00418254db22"
+    }
+  },
+  "input_summary": {
+    "duration_sec": 4.976,
+    "shot_id": "shot_005",
+    "stage": "generate_narration",
+    "task_id": "shot.shot_005.generate_narration"
+  },
+  "output_artifacts": [
+    {
+      "path": "/Users/ante/Documents/ai-content-generation/heritage-short/pipeline-data-local-test/cache/artifacts/shot.shot_005.generate_narration/c993d9b03beca721f003d64a89a4fe6347253c1d7f89dbe17d1cac98fd5f3a78/001_shot_005.wav",
+      "sha256": "d97357cc886274f7767feb354b6f540ac88f0afbc1413a73bfcf2decc5f4463a",
+      "size_bytes": 159276
+    },
+    {
+      "path": "/Users/ante/Documents/ai-content-generation/heritage-short/pipeline-data-local-test/cache/artifacts/shot.shot_005.generate_narration/c993d9b03beca721f003d64a89a4fe6347253c1d7f89dbe17d1cac98fd5f3a78/shot_005_narration.json",
+      "sha256": "ade3d72517a2c5b58af5a6af9b732fe7dded6d9c62a8a8961a2a694ec06860f7",
+      "size_bytes": 298
+    }
+  ],
+  "output_bundle_hash": "2a0c0744f13f32fb47e2064597297b13fc132a75b9f9c84de84a7b56c909147c",
+  "shot_id": "shot_005",
+  "stage": "generate_narration",
+  "task_id": "shot.shot_005.generate_narration"
+}

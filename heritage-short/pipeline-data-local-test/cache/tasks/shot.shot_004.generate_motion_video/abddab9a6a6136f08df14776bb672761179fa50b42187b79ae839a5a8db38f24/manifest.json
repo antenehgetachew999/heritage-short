@@ -1,0 +1,58 @@
+{
+  "created_at": "2026-11-25T15:50:01.507050+00:00",
+  "fingerprint": "abddab9a6a6136f08df14776bb672761179fa50b42187b79ae839a5a8db38f24",
+  "fingerprint_input": {
+    "generation_parameters": {
+      "camera_motion": "",
+      "default_seed": 42,
+      "draft_mode": true,
+      "fade_duration_sec": 0.0,
+      "height": 512,
+      "width": 512
+    },
+    "provider_config": {
+      "model": "ffmpeg-cinematic-v1",
+      "provider": "local-ffmpeg",
+      "revision": "offline"
+    },
+    "relevant_inputs": {
+      "intended_duration_sec": 10.0,
+      "motion_prompt": "Wide cinematic camera movement across the Adwa mountain valley. Gradually reveal large groups of Ethiopian people gathered along the ridges. Traditional garments and banners move gently in the breeze. Slowly move the camera forward to emphasize the scale of the gathering and the beauty of the landscape.",
+      "shot_id": "shot_004"
+    },
+    "seed": 42,
+    "shot_id": "shot_004",
+    "stage": "generate_motion_video",
+    "task_id": "shot.shot_004.generate_motion_video",
+    "task_version": "v1",
+    "tool_versions": {
+      "python": "3.12.16",
+      "workflow_fingerprint": "v1"
+    },
+    "upstream_artifact_hashes": {
+      "shot.shot_004.generate_keyframe": "ce36d778f7f2cea4ad319016f06ce49a89ba045faffc96702c751251f8f0dd0b"
+    }
+  },
+  "input_summary": {
+    "provider": "local-ffmpeg",
+    "shot_id": "shot_004",
+    "stage": "generate_motion_video",
+    "task_id": "shot.shot_004.generate_motion_video"
+  },
+  "output_artifacts": [
+    {
+      "path": "/Users/ante/Documents/ai-content-generation/heritage-short/pipeline-data-local-test/cache/artifacts/shot.shot_004.generate_motion_video/abddab9a6a6136f08df14776bb672761179fa50b42187b79ae839a5a8db38f24/shot_004_keyframe_video.mp4",
+      "sha256": "ebc6d07867eaaf2ceee71531d853007a8093d118d88e08064b05cccc866d1c00",
+      "size_bytes": 473409
+    },
+    {
+      "path": "/Users/ante/Documents/ai-content-generation/heritage-short/pipeline-data-local-test/cache/artifacts/shot.shot_004.generate_motion_video/abddab9a6a6136f08df14776bb672761179fa50b42187b79ae839a5a8db38f24/shot_004_keyframe_video.metadata.json",
+      "sha256": "f02f60ad57350502d86dc2212f428b1a99d094eecf7a5172e3c71aeb674d60c8",
+      "size_bytes": 2424
+    }
+  ],
+  "output_bundle_hash": "7c9dc9f1faa222632f5bc833081382b69e6c5df4e288c5f47d55c0db73cf8c2b",
+  "shot_id": "shot_004",
+  "stage": "generate_motion_video",
+  "task_id": "shot.shot_004.generate_motion_video"
+}

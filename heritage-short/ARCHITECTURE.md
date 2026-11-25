@@ -16,14 +16,15 @@ This document translates [SPEC.md](SPEC.md) into implementation architecture. [S
 
 ## 3. Dependency ownership rules
 
-1. Domain owns business concepts and invariants.
-2. Application owns use cases and application-facing ports/abstractions.
-3. Application defines workflow execution abstraction(s).
-4. Workflow implements application-defined workflow abstraction(s).
-5. Adapters implement provider/tool/persistence ports.
-6. CLI, MCP, and web are inbound adapters calling application use cases.
-7. Domain/application/workflow must not import provider SDKs or interface frameworks.
-8. Application/workflow must avoid circular imports.
+1. Domain owns business concepts and invariants; it must not depend on `application`, `workflow`, `adapters`, `infrastructure`, `interfaces`, `bootstrap`, or external provider/UI SDKs.
+2. Application owns use cases and application-facing ports/abstractions (`src/heritage_short/application/ports/`), and must not depend on `adapters`, `workflow`, `infrastructure`, `interfaces`, `bootstrap`, or external provider/UI SDKs.
+3. Application defines workflow execution and repository abstractions (`WorkflowEnginePort`, `RunRepositoryPort`, `ArtifactRepositoryPort`).
+4. Workflow implements application-defined workflow abstractions (`WorkflowDagBuilder`, `WorkflowExecutor`, `WorkflowFingerprintBuilder`, `WorkflowCacheStore`, `RetryPolicy`) and must not depend on `adapters`, `infrastructure`, `interfaces`, `bootstrap`, or external provider/UI SDKs.
+5. Provider/media capability ports (`src/heritage_short/ports/`) and application ports (`src/heritage_short/application/ports/`) must remain provider-neutral and filesystem-implementation-free.
+6. Adapters implement provider/tool/persistence ports.
+7. CLI, MCP, and web are inbound adapters calling application use cases.
+8. Bootstrap (`src/heritage_short/bootstrap/wiring.py`) performs explicit composition-root wiring across `application`, `workflow`, `adapters`, `infrastructure`, and `ports`, and must not import `interfaces`.
+9. Application/workflow must avoid circular imports.
 
 ## 4. Layer boundaries
 
@@ -31,26 +32,38 @@ This document translates [SPEC.md](SPEC.md) into implementation architecture. [S
 - Storyboard, shot, task, artifact, run concepts and invariants.
 
 ### Application (`src/heritage_short/application`)
-- Use cases (`validate`, `plan`, `run`, `resume`, `assemble`, approvals).
-- Workflow abstraction and provider-neutral contracts used by use cases.
+- Use cases (`validate`, `plan`, `run_film`, `generate_storyboard_draft`, `approve_storyboard`).
+- Application-owned abstractions in `src/heritage_short/application/ports/`:
+  - `workflow_engine.py`: `WorkflowEnginePort`, task/DAG/dry-run/execution contracts, and provider-neutral task errors.
+  - `repositories.py`: `RunRepositoryPort` (including workspace preparation and atomic summary persistence) and `ArtifactRepositoryPort`.
 
 ### Workflow (`src/heritage_short/workflow`)
-- Concrete implementation of workflow abstraction.
-- DAG execution, dependency management, bounded concurrency.
-- Fingerprints, cache, selective invalidation, retry/backoff, resume/recovery, selective regeneration, dry-run explanations.
+- Concrete implementation of workflow abstraction (`WorkflowDagBuilder`, `WorkflowExecutor`, `WorkflowFingerprintBuilder`, `WorkflowCacheStore`, `RetryPolicy`).
+- DAG execution (`validate_storyboard` -> `global.prepare_reference_sheet` & per-character `character.<id>.prepare_reference_sheet` -> per-shot visual/narration branches + music branch -> `assemble_final`), bounded concurrency, content-hashed reference-asset and upstream-bundle-hash fingerprints, immutable cache with self-healing on corrupt/missing outputs, retry/backoff/`Retry-After`, isolated staging + atomic publication, and dry-run explanations.
+- Persistent resume/recovery (`state_store.py`) and selective shot/stage invalidation CLI flags belong to Increment 4+.
 
-### Ports (`src/heritage_short/ports`)
-- Provider-neutral contracts for LLM/image/video/music/speech/translation (if used), media assembly, and persistence.
+### Ports (`src/heritage_short/ports` and `src/heritage_short/application/ports`)
+- Split intentionally by ownership:
+  - `src/heritage_short/application/ports/`: application-owned orchestration and persistence contracts (`WorkflowEnginePort`, `RunRepositoryPort`, `ArtifactRepositoryPort`).
+  - `src/heritage_short/ports/`: provider/tool capability contracts (`SpeechGeneratorPort`, `StoryboardGeneratorPort`, `RadioCutAssemblerPort`, `SubtitleWriterPort`, and future Phase 2 image/video/music ports).
 
 ### Adapters (`src/heritage_short/adapters`)
-- Provider adapters (approval-gated), FFmpeg adapter, filesystem/manifests, structured JSONL logging.
+- Provider adapters (mock + local TTS), FFmpeg radio-cut adapter, SRT subtitle writer, filesystem manifests/repositories (`RunRepository`, `ArtifactRepository`).
+
+### Infrastructure (`src/heritage_short/infrastructure`)
+- `Settings` (`pydantic-settings` env/`.env` config) and `JsonlLogger` (append-only `runs.jsonl` with key redaction).
 
 ### Interfaces (`src/heritage_short/interfaces`)
 - `cli/` required, `mcp/` optional, `web/` optional.
 
 ### Bootstrap (`src/heritage_short/bootstrap`)
-- Explicit composition-root wiring for use cases + workflow + adapters.
+- Explicit composition-root wiring for use cases + workflow + adapters + settings.
 - No DI framework required.
+
+### Observability & Logging Boundaries (FR-10)
+- **CLI adapter (`interfaces/cli/`):** logs command-level invocation/completion/failure summaries to `runs.jsonl`.
+- **Workflow engine (`workflow/executor.py`):** emits provider-neutral `WorkflowTaskStateEvent` lifecycle notifications (`pending`, per-attempt `running`, `cached`, `succeeded`, `failed`, `skipped`) via `on_task_state_change` and returns `WorkflowTaskExecutionRecord`s without importing `infrastructure/logging_jsonl.py`.
+- **Application `EventSink` bridge (Increment 4+):** once workflow-backed film/stage execution and persistent task state are wired into application use cases, an `EventSink` port will subscribe to `WorkflowTaskStateEvent` and provider invocation metadata to persist structured FR-10 task/retry/cache/cost records into `runs.jsonl`.
 
 ## 5. Dependency model
 
@@ -58,11 +71,11 @@ This document translates [SPEC.md](SPEC.md) into implementation architecture. [S
 
 ```text
 interfaces (cli/mcp/web) -> application
-application -> domain + ports + workflow abstraction
-workflow -> application workflow abstraction + domain + ports
-adapters -> ports + external SDKs/tools
-bootstrap -> application + workflow + adapters
-domain -> (no dependency on adapters/interfaces)
+application -> domain + application/ports + ports
+workflow -> application/ports + domain
+adapters -> ports + application/ports + external SDKs/tools
+bootstrap -> application + workflow + adapters + infrastructure + ports
+domain -> (no dependency on outer layers or external provider/UI SDKs)
 ```
 
 ### 5.2 Runtime execution flow

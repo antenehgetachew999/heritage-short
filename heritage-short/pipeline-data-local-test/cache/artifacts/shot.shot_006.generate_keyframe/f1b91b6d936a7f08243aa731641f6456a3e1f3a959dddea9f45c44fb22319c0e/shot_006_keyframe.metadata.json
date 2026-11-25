@@ -1,0 +1,40 @@
+{
+  "ai_generated_disclosure": "AI-generated visual interpretation; not an archival or historical photograph.",
+  "character_reference_images": [],
+  "conditioning_applied": false,
+  "conditioning_fallback": "fail",
+  "conditioning_mode": "text_prompt_only",
+  "conditioning_requested": false,
+  "cost_basis": "local-compute",
+  "device": "mps",
+  "fallback_reason": null,
+  "fingerprint": "f1b91b6d936a7f08243aa731641f6456a3e1f3a959dddea9f45c44fb22319c0e",
+  "height": 512,
+  "latency_ms": 66664,
+  "limitations": [
+    "image_conditioning_disabled"
+  ],
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "negative_prompt": "futuristic architecture, modern advertisements, captions, logos, watermarks, low resolution, blurry image, distorted architecture.",
+  "parameters": {
+    "batch_size": 1,
+    "draft_mode": true,
+    "guidance_scale": 7.5,
+    "num_inference_steps": 10,
+    "reference_style_fidelity": 0.5
+  },
+  "prompt": "A dignified cinematic view of the Adwa Victory Memorial in Addis Ababa, followed by a sweeping view of the Ethiopian highlands. Warm late-afternoon sunlight illuminates the memorial and the surrounding landscape. The final composition gradually creates a dark, elegant background with space for the closing title., Photorealistic cinematic view of the Adwa Victory Memorial in Addis Ababa, Ethiopia, warm late-afternoon golden sunlight, beautiful architectural details, peaceful surroundings, distant Ethiopian highland landscape, elegant documentary photography, historically meaningful atmosphere, wide cinematic composition., Photorealistic late-19th-century Ethiopian historical documentary, authentic Ethiopian architecture and traditional clothing, cinematic highland landscapes, warm golden sunlight, earthy colors, natural human expressions, dignified historical atmosphere, realistic documentary photography., Maintain visual consistency across all six scenes. Use historically inspired late-19th-century Ethiopian clothing, traditional woven shamma garments, authentic highland landscapes, period-appropriate architecture, and consistent character appearances. Avoid modern objects and contemporary visual elements.",
+  "provider": "local-sd15",
+  "reference_style_fidelity": 0.5,
+  "requested_conditioning_mode": "none",
+  "resolved_characters": [],
+  "revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "seed": 42,
+  "selected_reference_id": "style:global",
+  "selected_reference_path": "/Users/ante/Documents/ai-content-generation/heritage-short/pipeline-data-local-test/cache/artifacts/global.prepare_reference_sheet/445c6ac2945901efe699d6a272ec03699bbd0d87a69f0ab4debd3badbe5c195e/style_reference_sheet.png",
+  "selected_reference_sha256": "cbb1f1ecfff6fee5e6d79c98f7828ff652a735e95e420b2b7c9802a3d1c4b978",
+  "selected_reference_type": "style",
+  "shot_id": "shot_006",
+  "style_reference_image": "/Users/ante/Documents/ai-content-generation/heritage-short/pipeline-data-local-test/cache/artifacts/global.prepare_reference_sheet/445c6ac2945901efe699d6a272ec03699bbd0d87a69f0ab4debd3badbe5c195e/style_reference_sheet.png",
+  "width": 512
+}

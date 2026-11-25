@@ -1,0 +1,45 @@
+{
+  "created_at": "2026-11-25T15:49:55.476971+00:00",
+  "fingerprint": "f98ad1f87319c656f5decc01213892a8e6aec1bf4efd370c65e6e825f6357c96",
+  "fingerprint_input": {
+    "generation_parameters": {},
+    "provider_config": {
+      "model": "unconfigured",
+      "provider": "unconfigured"
+    },
+    "relevant_inputs": {
+      "shot_id": "shot_002",
+      "subtitle_strategy": "provided",
+      "subtitle_text": "Italy threatened Ethiopia in 1896."
+    },
+    "seed": null,
+    "shot_id": "shot_002",
+    "stage": "build_subtitle_timing",
+    "task_id": "shot.shot_002.build_subtitle_timing",
+    "task_version": "v1",
+    "tool_versions": {
+      "python": "3.12.16",
+      "workflow_fingerprint": "v1"
+    },
+    "upstream_artifact_hashes": {
+      "shot.shot_002.generate_narration": "44d6736538f7011d3f28a5a864cae033e5c268cde5b44f3fa010a53ef8488321"
+    }
+  },
+  "input_summary": {
+    "duration_sec": 4.88,
+    "shot_id": "shot_002",
+    "stage": "build_subtitle_timing",
+    "task_id": "shot.shot_002.build_subtitle_timing"
+  },
+  "output_artifacts": [
+    {
+      "path": "/Users/ante/Documents/ai-content-generation/heritage-short/pipeline-data-local-test/cache/artifacts/shot.shot_002.build_subtitle_timing/f98ad1f87319c656f5decc01213892a8e6aec1bf4efd370c65e6e825f6357c96/shot_002_subtitle.json",
+      "sha256": "dbf0f508e3fb939f74b605a01c5e0d9fddf4e0495bd6c485bfd7d07c7a6f443e",
+      "size_bytes": 336
+    }
+  ],
+  "output_bundle_hash": "07fb89cc002aa3024d10d0ed791512efb26fff57967073729cc967a53d77d3a8",
+  "shot_id": "shot_002",
+  "stage": "build_subtitle_timing",
+  "task_id": "shot.shot_002.build_subtitle_timing"
+}

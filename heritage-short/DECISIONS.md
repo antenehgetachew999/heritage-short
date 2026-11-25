@@ -26,6 +26,7 @@ This file records architecture and planning decisions aligned with [SPEC.md](SPE
   - Adapters depend on and implement application-facing ports.
   - Runtime bootstrap wiring connects ports to adapter implementations and binds workflow abstraction to concrete workflow implementation.
   - Application/workflow import graph must avoid circular dependencies.
+  - **Port layout clarification:** `src/heritage_short/application/ports/` owns application-facing orchestration and persistence contracts (`WorkflowEnginePort`, `RunRepositoryPort`, `ArtifactRepositoryPort`), while `src/heritage_short/ports/` owns external provider and media-tool capability contracts (`SpeechGeneratorPort`, `StoryboardGeneratorPort`, `RadioCutAssemblerPort`, `SubtitleWriterPort`). Both port packages must remain provider-neutral and free of filesystem/adapter implementation details.
 
 ## ADR-003 — Python and packaging policy
 
@@ -196,7 +197,12 @@ This file records architecture and planning decisions aligned with [SPEC.md](SPE
 
 ## Explicit unresolved decisions
 
-1. Final approved provider/model per modality after live verification.
+1. Live execution verification of the ADR-014 approved hosted providers (`fal-ai/wan-i2v` for FR-04 video; `fal-ai/ace-step` for FR-05 instrumental music) and final approval for any additional modalities (LLM/image-conditioning beyond SD 1.5).
 2. Final web rendering implementation detail (minimal server-rendered vs lightweight client enhancement).
 3. Final constrained-environment video-generation path (hosted API vs local GPU vs remote notebook).
 4. Final benchmark scenario breadth under timeline and budget.
+
+## ADR-014 Approved Hosted Providers (Implementation Baseline; Live Run Pending)
+
+- **FR-04 (Image-to-Video):** Approved `fal.ai` Queue REST API (`fal-ai/wan-i2v`) behind `VideoGeneratorPort` (`FalVideoGenerator`), retaining `MockVideoGenerator` as default offline fallback.
+- **FR-05 (Instrumental Music):** Approved `fal.ai` Queue REST API (`fal-ai/ace-step`) behind `MusicGeneratorPort` (`FalMusicGenerator`), retaining `MockMusicGenerator` as default offline fallback (`music_provider="mock"`). Live fal.ai execution remains unverified.

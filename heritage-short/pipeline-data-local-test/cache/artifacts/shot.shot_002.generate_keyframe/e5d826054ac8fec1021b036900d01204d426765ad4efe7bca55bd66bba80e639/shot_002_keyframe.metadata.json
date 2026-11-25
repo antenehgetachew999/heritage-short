@@ -1,0 +1,40 @@
+{
+  "ai_generated_disclosure": "AI-generated visual interpretation; not an archival or historical photograph.",
+  "character_reference_images": [],
+  "conditioning_applied": false,
+  "conditioning_fallback": "fail",
+  "conditioning_mode": "text_prompt_only",
+  "conditioning_requested": false,
+  "cost_basis": "local-compute",
+  "device": "mps",
+  "fallback_reason": null,
+  "fingerprint": "e5d826054ac8fec1021b036900d01204d426765ad4efe7bca55bd66bba80e639",
+  "height": 512,
+  "latency_ms": 38215,
+  "limitations": [
+    "image_conditioning_disabled"
+  ],
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "negative_prompt": "modern uniforms, modern vehicles, modern buildings, contemporary objects, captions, logos, watermarks, low resolution, blurry image, distorted anatomy.",
+  "parameters": {
+    "batch_size": 1,
+    "draft_mode": true,
+    "guidance_scale": 7.5,
+    "num_inference_steps": 10,
+    "reference_style_fidelity": 0.5
+  },
+  "prompt": "A distant view of a late-19th-century Italian expedition moving across a rugged northern Ethiopian mountain pass. Small historical figures appear along a distant ridge beneath a dramatic morning sky. The composition emphasizes the scale of the landscape and the uncertainty facing Ethiopia., Photorealistic historical documentary scene of a distant late-19th-century Italian expedition in northern Ethiopia, tiny human silhouettes moving along a remote mountain ridge, rugged Ethiopian highlands, dusty natural mountain path, dramatic golden morning light, wide cinematic composition, historically inspired 1896 uniforms, realistic atmospheric perspective., Photorealistic late-19th-century Ethiopian historical documentary, authentic Ethiopian architecture and traditional clothing, cinematic highland landscapes, warm golden sunlight, earthy colors, natural human expressions, dignified historical atmosphere, realistic documentary photography., Maintain visual consistency across all six scenes. Use historically inspired late-19th-century Ethiopian clothing, traditional woven shamma garments, authentic highland landscapes, period-appropriate architecture, and consistent character appearances. Avoid modern objects and contemporary visual elements.",
+  "provider": "local-sd15",
+  "reference_style_fidelity": 0.5,
+  "requested_conditioning_mode": "none",
+  "resolved_characters": [],
+  "revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "seed": 42,
+  "selected_reference_id": "style:global",
+  "selected_reference_path": "/Users/ante/Documents/ai-content-generation/heritage-short/pipeline-data-local-test/cache/artifacts/global.prepare_reference_sheet/445c6ac2945901efe699d6a272ec03699bbd0d87a69f0ab4debd3badbe5c195e/style_reference_sheet.png",
+  "selected_reference_sha256": "cbb1f1ecfff6fee5e6d79c98f7828ff652a735e95e420b2b7c9802a3d1c4b978",
+  "selected_reference_type": "style",
+  "shot_id": "shot_002",
+  "style_reference_image": "/Users/ante/Documents/ai-content-generation/heritage-short/pipeline-data-local-test/cache/artifacts/global.prepare_reference_sheet/445c6ac2945901efe699d6a272ec03699bbd0d87a69f0ab4debd3badbe5c195e/style_reference_sheet.png",
+  "width": 512
+}

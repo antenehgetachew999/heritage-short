@@ -1,0 +1,657 @@
+{
+  "created_at": "2026-11-25T15:39:05.880733+00:00",
+  "forced_task_ids": [],
+  "full_run": false,
+  "last_resumed_at": null,
+  "pid": 41792,
+  "resume_count": 0,
+  "run_id": "run_5c6e21d9f20c46f59a7df542b1567bd8",
+  "schema_version": "1.0.0",
+  "status": "completed",
+  "storyboard_sha256": "2a3de5b5ab2af7ec111e0094e767f89e55c2e3fd20eca36c87d254903314ee2f",
+  "target_shots": null,
+  "target_stages": [
+    "assemble_final"
+  ],
+  "tasks": {
+    "character.ethiopian_fighters.prepare_reference_sheet": {
+      "attempts": 1,
+      "cache_hit": false,
+      "error": null,
+      "error_category": null,
+      "fingerprint": "d381090997707192a44e4d1b2c39baf14b93d96164c52ce7efb62c842f9e86c6",
+      "output_bundle_hash": "56fde5b61f2d0164eaf23d575c85bff94064e6b7c3a5cb70b4424502c2367024",
+      "output_paths": [
+        "character.ethiopian_fighters.prepare_reference_sheet/d381090997707192a44e4d1b2c39baf14b93d96164c52ce7efb62c842f9e86c6/character_ethiopian_fighters_reference_sheet.png",
+        "character.ethiopian_fighters.prepare_reference_sheet/d381090997707192a44e4d1b2c39baf14b93d96164c52ce7efb62c842f9e86c6/character_ethiopian_fighters_reference_sheet.metadata.json"
+      ],
+      "prior_status": null,
+      "shot_id": null,
+      "stage": "prepare_reference_sheet",
+      "started_at": "2026-11-25T15:42:30.342477+00:00",
+      "status": "succeeded",
+      "task_id": "character.ethiopian_fighters.prepare_reference_sheet",
+      "total_attempts": 1,
+      "updated_at": "2026-11-25T15:43:06.936693+00:00"
+    },
+    "character.menelik_ii.prepare_reference_sheet": {
+      "attempts": 1,
+      "cache_hit": false,
+      "error": null,
+      "error_category": null,
+      "fingerprint": "59683aa9c7b5e559cd3702c0a515fb67ceb2d9e0251ae7c4c3c6dc47d25f50b9",
+      "output_bundle_hash": "1b2fad2cf43f31cfb8cdeeb0f398614f9c54710ca6a3e2f6bb8fa340e1779362",
+      "output_paths": [
+        "character.menelik_ii.prepare_reference_sheet/59683aa9c7b5e559cd3702c0a515fb67ceb2d9e0251ae7c4c3c6dc47d25f50b9/character_menelik_ii_reference_sheet.png",
+        "character.menelik_ii.prepare_reference_sheet/59683aa9c7b5e559cd3702c0a515fb67ceb2d9e0251ae7c4c3c6dc47d25f50b9/character_menelik_ii_reference_sheet.metadata.json"
+      ],
+      "prior_status": null,
+      "shot_id": null,
+      "stage": "prepare_reference_sheet",
+      "started_at": "2026-11-25T15:39:48.343510+00:00",
+      "status": "succeeded",
+      "task_id": "character.menelik_ii.prepare_reference_sheet",
+      "total_attempts": 1,
+      "updated_at": "2026-11-25T15:40:45.407335+00:00"
+    },
+    "character.taytu_betul.prepare_reference_sheet": {
+      "attempts": 1,
+      "cache_hit": false,
+      "error": null,
+      "error_category": null,
+      "fingerprint": "6170d45300b54ea5e6e96fd4a36cd7e56d413c9b0951f7a440ea3bdbd579ce8f",
+      "output_bundle_hash": "7c7e10d6e9988aec943c62141a3cc32a68f1f2393c85f7d8b81635f821ab8107",
+      "output_paths": [
+        "character.taytu_betul.prepare_reference_sheet/6170d45300b54ea5e6e96fd4a36cd7e56d413c9b0951f7a440ea3bdbd579ce8f/character_taytu_betul_reference_sheet.png",
+        "character.taytu_betul.prepare_reference_sheet/6170d45300b54ea5e6e96fd4a36cd7e56d413c9b0951f7a440ea3bdbd579ce8f/character_taytu_betul_reference_sheet.metadata.json"
+      ],
+      "prior_status": null,
+      "shot_id": null,
+      "stage": "prepare_reference_sheet",
+      "started_at": "2026-11-25T15:40:45.423046+00:00",
+      "status": "succeeded",
+      "task_id": "character.taytu_betul.prepare_reference_sheet",
+      "total_attempts": 1,
+      "updated_at": "2026-11-25T15:42:30.304148+00:00"
+    },
+    "global.assemble_final": {
+      "attempts": 1,
+      "cache_hit": false,
+      "error": null,
+      "error_category": null,
+      "fingerprint": "a0226b2b1dc7b3d9766e648a0b27d28274be9a5b2cf512ebbf7737fe94e07b7a",
+      "output_bundle_hash": "1d4f1f302de7beb870ea92d1067125541b927fd90380cd04f27667dae9a4e604",
+      "output_paths": [
+        "global.assemble_final/a0226b2b1dc7b3d9766e648a0b27d28274be9a5b2cf512ebbf7737fe94e07b7a/exports/final_9_16.mp4",
+        "global.assemble_final/a0226b2b1dc7b3d9766e648a0b27d28274be9a5b2cf512ebbf7737fe94e07b7a/exports/final_16_9.mp4",
+        "global.assemble_final/a0226b2b1dc7b3d9766e648a0b27d28274be9a5b2cf512ebbf7737fe94e07b7a/exports/narration_music_mastered.wav",
+        "global.assemble_final/a0226b2b1dc7b3d9766e648a0b27d28274be9a5b2cf512ebbf7737fe94e07b7a/subtitles/english.srt",
+        "global.assemble_final/a0226b2b1dc7b3d9766e648a0b27d28274be9a5b2cf512ebbf7737fe94e07b7a/release_manifest.json"
+      ],
+      "prior_status": null,
+      "shot_id": null,
+      "stage": "assemble_final",
+      "started_at": "2026-11-25T15:50:02.424937+00:00",
+      "status": "succeeded",
+      "task_id": "global.assemble_final",
+      "total_attempts": 1,
+      "updated_at": "2026-11-25T15:51:28.630258+00:00"
+    },
+    "global.generate_music_candidates": {
+      "attempts": 1,
+      "cache_hit": false,
+      "error": null,
+      "error_category": null,
+      "fingerprint": "59b70093f4982d4972f2f8a2ffbdbabde60974e7d9964cd3dcb5d4533c42e915",
+      "output_bundle_hash": "eb04128f1628b883c722f4233517229fe7e787df1838597c8bf4d58b2ec6e6f2",
+      "output_paths": [
+        "global.generate_music_candidates/59b70093f4982d4972f2f8a2ffbdbabde60974e7d9964cd3dcb5d4533c42e915/candidates/cand_01.wav",
+        "global.generate_music_candidates/59b70093f4982d4972f2f8a2ffbdbabde60974e7d9964cd3dcb5d4533c42e915/candidates/cand_02.wav",
+        "global.generate_music_candidates/59b70093f4982d4972f2f8a2ffbdbabde60974e7d9964cd3dcb5d4533c42e915/candidates/cand_03.wav",
+        "global.generate_music_candidates/59b70093f4982d4972f2f8a2ffbdbabde60974e7d9964cd3dcb5d4533c42e915/music_candidates.json"
+      ],
+      "prior_status": null,
+      "shot_id": null,
+      "stage": "generate_music_candidates",
+      "started_at": "2026-11-25T15:43:06.957457+00:00",
+      "status": "succeeded",
+      "task_id": "global.generate_music_candidates",
+      "total_attempts": 1,
+      "updated_at": "2026-11-25T15:43:07.778727+00:00"
+    },
+    "global.prepare_reference_sheet": {
+      "attempts": 1,
+      "cache_hit": false,
+      "error": null,
+      "error_category": null,
+      "fingerprint": "445c6ac2945901efe699d6a272ec03699bbd0d87a69f0ab4debd3badbe5c195e",
+      "output_bundle_hash": "dd066dcc168505586b4e80b2f76628f60a552fc3386fcbe476a9d729b770d73f",
+      "output_paths": [
+        "global.prepare_reference_sheet/445c6ac2945901efe699d6a272ec03699bbd0d87a69f0ab4debd3badbe5c195e/style_reference_sheet.png",
+        "global.prepare_reference_sheet/445c6ac2945901efe699d6a272ec03699bbd0d87a69f0ab4debd3badbe5c195e/style_reference_sheet.metadata.json"
+      ],
+      "prior_status": null,
+      "shot_id": null,
+      "stage": "prepare_reference_sheet",
+      "started_at": "2026-11-25T15:39:05.889137+00:00",
+      "status": "succeeded",
+      "task_id": "global.prepare_reference_sheet",
+      "total_attempts": 1,
+      "updated_at": "2026-11-25T15:39:48.337476+00:00"
+    },
+    "global.select_music_candidate": {
+      "attempts": 1,
+      "cache_hit": false,
+      "error": null,
+      "error_category": null,
+      "fingerprint": "f27230596633021aba1b48a80bfe369ac0edb050de61cb1b16bacbda83353f33",
+      "output_bundle_hash": "c78ef233954bc848b58af74dcee8d943838b69bca1dc8487a440b9e02470e4ba",
+      "output_paths": [
+        "global.select_music_candidate/f27230596633021aba1b48a80bfe369ac0edb050de61cb1b16bacbda83353f33/selected_music.wav",
+        "global.select_music_candidate/f27230596633021aba1b48a80bfe369ac0edb050de61cb1b16bacbda83353f33/selected_music.json"
+      ],
+      "prior_status": null,
+      "shot_id": null,
+      "stage": "select_music_candidate",
+      "started_at": "2026-11-25T15:49:55.233770+00:00",
+      "status": "succeeded",
+      "task_id": "global.select_music_candidate",
+      "total_attempts": 1,
+      "updated_at": "2026-11-25T15:49:55.380785+00:00"
+    },
+    "global.validate_storyboard": {
+      "attempts": 1,
+      "cache_hit": false,
+      "error": null,
+      "error_category": null,
+      "fingerprint": "011f1ea843a733fcb1a4dd1ce2ccf7da8066ffbd9e051bcabe3da75aec8a5946",
+      "output_bundle_hash": "7fd07863034ec41f14ba134da8caee9236655ecee1e864eff4dd00418254db22",
+      "output_paths": [
+        "global.validate_storyboard/011f1ea843a733fcb1a4dd1ce2ccf7da8066ffbd9e051bcabe3da75aec8a5946/storyboard_validated.json"
+      ],
+      "prior_status": null,
+      "shot_id": null,
+      "stage": "validate_storyboard",
+      "started_at": "2026-11-25T15:39:05.884240+00:00",
+      "status": "succeeded",
+      "task_id": "global.validate_storyboard",
+      "total_attempts": 1,
+      "updated_at": "2026-11-25T15:39:05.887831+00:00"
+    },
+    "shot.shot_001.build_subtitle_timing": {
+      "attempts": 1,
+      "cache_hit": false,
+      "error": null,
+      "error_category": null,
+      "fingerprint": "1c15e472eb139f00b8243a8e110d3efabfc7e31d8ae213e2ea7fee2071768ca3",
+      "output_bundle_hash": "e18d6640159d3d1dfab8394bd964a7d10a2596c172c8c08bb68139015e06b23c",
+      "output_paths": [
+        "shot.shot_001.build_subtitle_timing/1c15e472eb139f00b8243a8e110d3efabfc7e31d8ae213e2ea7fee2071768ca3/shot_001_subtitle.json"
+      ],
+      "prior_status": null,
+      "shot_id": "shot_001",
+      "stage": "build_subtitle_timing",
+      "started_at": "2026-11-25T15:49:55.395809+00:00",
+      "status": "succeeded",
+      "task_id": "shot.shot_001.build_subtitle_timing",
+      "total_attempts": 1,
+      "updated_at": "2026-11-25T15:49:55.444615+00:00"
+    },
+    "shot.shot_001.generate_keyframe": {
+      "attempts": 1,
+      "cache_hit": false,
+      "error": null,
+      "error_category": null,
+      "fingerprint": "01f33eb81de2afabd67690fe5b1cfe899c6c2eafa94b6b7d5053182ab80084ef",
+      "output_bundle_hash": "08c021332c6107f21e4dd363dca0c97357a15942b7b21085a10c4c2ffdd3002e",
+      "output_paths": [
+        "shot.shot_001.generate_keyframe/01f33eb81de2afabd67690fe5b1cfe899c6c2eafa94b6b7d5053182ab80084ef/shot_001_keyframe.png",
+        "shot.shot_001.generate_keyframe/01f33eb81de2afabd67690fe5b1cfe899c6c2eafa94b6b7d5053182ab80084ef/shot_001_keyframe.metadata.json"
+      ],
+      "prior_status": null,
+      "shot_id": "shot_001",
+      "stage": "generate_keyframe",
+      "started_at": "2026-11-25T15:44:08.599252+00:00",
+      "status": "succeeded",
+      "task_id": "shot.shot_001.generate_keyframe",
+      "total_attempts": 1,
+      "updated_at": "2026-11-25T15:44:44.306820+00:00"
+    },
+    "shot.shot_001.generate_motion_video": {
+      "attempts": 1,
+      "cache_hit": false,
+      "error": null,
+      "error_category": null,
+      "fingerprint": "a9a5666b36769b9299a4c449fcce9718e0d74c23aa8196573064fd67da8cccd8",
+      "output_bundle_hash": "392a19db0a334aba1ea88d7b0e3977202ba72b8274176ab885ef464356c2604e",
+      "output_paths": [
+        "shot.shot_001.generate_motion_video/a9a5666b36769b9299a4c449fcce9718e0d74c23aa8196573064fd67da8cccd8/shot_001_keyframe_video.mp4",
+        "shot.shot_001.generate_motion_video/a9a5666b36769b9299a4c449fcce9718e0d74c23aa8196573064fd67da8cccd8/shot_001_keyframe_video.metadata.json"
+      ],
+      "prior_status": null,
+      "shot_id": "shot_001",
+      "stage": "generate_motion_video",
+      "started_at": "2026-11-25T15:49:55.581931+00:00",
+      "status": "succeeded",
+      "task_id": "shot.shot_001.generate_motion_video",
+      "total_attempts": 1,
+      "updated_at": "2026-11-25T15:49:57.635001+00:00"
+    },
+    "shot.shot_001.generate_narration": {
+      "attempts": 1,
+      "cache_hit": false,
+      "error": null,
+      "error_category": null,
+      "fingerprint": "f5d35b5268def2f9ff3fa9725e1e9e94a71e23b55e867bef8d854d4c4ad3ce8d",
+      "output_bundle_hash": "0939f4188d318115cd3e68f3b901157458e9cb8e4746d27a09f51e3022fda750",
+      "output_paths": [
+        "shot.shot_001.generate_narration/f5d35b5268def2f9ff3fa9725e1e9e94a71e23b55e867bef8d854d4c4ad3ce8d/001_shot_001.wav",
+        "shot.shot_001.generate_narration/f5d35b5268def2f9ff3fa9725e1e9e94a71e23b55e867bef8d854d4c4ad3ce8d/shot_001_narration.json"
+      ],
+      "prior_status": null,
+      "shot_id": "shot_001",
+      "stage": "generate_narration",
+      "started_at": "2026-11-25T15:43:07.786170+00:00",
+      "status": "succeeded",
+      "task_id": "shot.shot_001.generate_narration",
+      "total_attempts": 1,
+      "updated_at": "2026-11-25T15:43:26.114385+00:00"
+    },
+    "shot.shot_002.build_subtitle_timing": {
+      "attempts": 1,
+      "cache_hit": false,
+      "error": null,
+      "error_category": null,
+      "fingerprint": "f98ad1f87319c656f5decc01213892a8e6aec1bf4efd370c65e6e825f6357c96",
+      "output_bundle_hash": "07fb89cc002aa3024d10d0ed791512efb26fff57967073729cc967a53d77d3a8",
+      "output_paths": [
+        "shot.shot_002.build_subtitle_timing/f98ad1f87319c656f5decc01213892a8e6aec1bf4efd370c65e6e825f6357c96/shot_002_subtitle.json"
+      ],
+      "prior_status": null,
+      "shot_id": "shot_002",
+      "stage": "build_subtitle_timing",
+      "started_at": "2026-11-25T15:49:55.450088+00:00",
+      "status": "succeeded",
+      "task_id": "shot.shot_002.build_subtitle_timing",
+      "total_attempts": 1,
+      "updated_at": "2026-11-25T15:49:55.481297+00:00"
+    },
+    "shot.shot_002.generate_keyframe": {
+      "attempts": 1,
+      "cache_hit": false,
+      "error": null,
+      "error_category": null,
+      "fingerprint": "e5d826054ac8fec1021b036900d01204d426765ad4efe7bca55bd66bba80e639",
+      "output_bundle_hash": "e19a5dc3c95e895515cc57f62cd5dbb4a4f705f8d5a0df4ceb023a9d921ca72e",
+      "output_paths": [
+        "shot.shot_002.generate_keyframe/e5d826054ac8fec1021b036900d01204d426765ad4efe7bca55bd66bba80e639/shot_002_keyframe.png",
+        "shot.shot_002.generate_keyframe/e5d826054ac8fec1021b036900d01204d426765ad4efe7bca55bd66bba80e639/shot_002_keyframe.metadata.json"
+      ],
+      "prior_status": null,
+      "shot_id": "shot_002",
+      "stage": "generate_keyframe",
+      "started_at": "2026-11-25T15:44:44.327044+00:00",
+      "status": "succeeded",
+      "task_id": "shot.shot_002.generate_keyframe",
+      "total_attempts": 1,
+      "updated_at": "2026-11-25T15:45:22.629184+00:00"
+    },
+    "shot.shot_002.generate_motion_video": {
+      "attempts": 1,
+      "cache_hit": false,
+      "error": null,
+      "error_category": null,
+      "fingerprint": "284640165a801761665c97cd8fd9cfbbf980ff37b00c88e4a91202918d41b2a7",
+      "output_bundle_hash": "1f7822ab0d84e2efd69c7bbf3d38f0045a7ee96b771c8f40d10977ec8f8c7912",
+      "output_paths": [
+        "shot.shot_002.generate_motion_video/284640165a801761665c97cd8fd9cfbbf980ff37b00c88e4a91202918d41b2a7/shot_002_keyframe_video.mp4",
+        "shot.shot_002.generate_motion_video/284640165a801761665c97cd8fd9cfbbf980ff37b00c88e4a91202918d41b2a7/shot_002_keyframe_video.metadata.json"
+      ],
+      "prior_status": null,
+      "shot_id": "shot_002",
+      "stage": "generate_motion_video",
+      "started_at": "2026-11-25T15:49:57.665331+00:00",
+      "status": "succeeded",
+      "task_id": "shot.shot_002.generate_motion_video",
+      "total_attempts": 1,
+      "updated_at": "2026-11-25T15:49:58.743355+00:00"
+    },
+    "shot.shot_002.generate_narration": {
+      "attempts": 1,
+      "cache_hit": false,
+      "error": null,
+      "error_category": null,
+      "fingerprint": "9e419122dabb8fec178df407e3ffd75cb226d780c4281feb5949b6b422638015",
+      "output_bundle_hash": "44d6736538f7011d3f28a5a864cae033e5c268cde5b44f3fa010a53ef8488321",
+      "output_paths": [
+        "shot.shot_002.generate_narration/9e419122dabb8fec178df407e3ffd75cb226d780c4281feb5949b6b422638015/001_shot_002.wav",
+        "shot.shot_002.generate_narration/9e419122dabb8fec178df407e3ffd75cb226d780c4281feb5949b6b422638015/shot_002_narration.json"
+      ],
+      "prior_status": null,
+      "shot_id": "shot_002",
+      "stage": "generate_narration",
+      "started_at": "2026-11-25T15:43:26.129299+00:00",
+      "status": "succeeded",
+      "task_id": "shot.shot_002.generate_narration",
+      "total_attempts": 1,
+      "updated_at": "2026-11-25T15:43:36.919204+00:00"
+    },
+    "shot.shot_003.build_subtitle_timing": {
+      "attempts": 1,
+      "cache_hit": false,
+      "error": null,
+      "error_category": null,
+      "fingerprint": "a666d8cb3cb28fb1ef4af0157796296f032da18378b5d3720b018d1999ccc898",
+      "output_bundle_hash": "8ba5dc57e4f637c8c8127308195a2e129a56955ce2d044fd5f82670912a7cf00",
+      "output_paths": [
+        "shot.shot_003.build_subtitle_timing/a666d8cb3cb28fb1ef4af0157796296f032da18378b5d3720b018d1999ccc898/shot_003_subtitle.json"
+      ],
+      "prior_status": null,
+      "shot_id": "shot_003",
+      "stage": "build_subtitle_timing",
+      "started_at": "2026-11-25T15:49:55.487784+00:00",
+      "status": "succeeded",
+      "task_id": "shot.shot_003.build_subtitle_timing",
+      "total_attempts": 1,
+      "updated_at": "2026-11-25T15:49:55.509214+00:00"
+    },
+    "shot.shot_003.generate_keyframe": {
+      "attempts": 1,
+      "cache_hit": false,
+      "error": null,
+      "error_category": null,
+      "fingerprint": "f00a4bb20c733254232ad5a55cb042e660a251b2505c402fd6e2b227b19e1526",
+      "output_bundle_hash": "c5b05f11a7b34f3be682f44afd3063f167ed7c697864af23ad3e681f75c52c23",
+      "output_paths": [
+        "shot.shot_003.generate_keyframe/f00a4bb20c733254232ad5a55cb042e660a251b2505c402fd6e2b227b19e1526/shot_003_keyframe.png",
+        "shot.shot_003.generate_keyframe/f00a4bb20c733254232ad5a55cb042e660a251b2505c402fd6e2b227b19e1526/shot_003_keyframe.metadata.json"
+      ],
+      "prior_status": null,
+      "shot_id": "shot_003",
+      "stage": "generate_keyframe",
+      "started_at": "2026-11-25T15:46:29.513776+00:00",
+      "status": "succeeded",
+      "task_id": "shot.shot_003.generate_keyframe",
+      "total_attempts": 1,
+      "updated_at": "2026-11-25T15:48:13.537142+00:00"
+    },
+    "shot.shot_003.generate_motion_video": {
+      "attempts": 1,
+      "cache_hit": false,
+      "error": null,
+      "error_category": null,
+      "fingerprint": "753348f6b744d99725735cf9a3e9849bdb89aa968ca0df485ae1348f619ea4ec",
+      "output_bundle_hash": "479ad57f015de99bf15fdb03d4328d501c97d7a74e3c95ad11fd66b7acfe5bfd",
+      "output_paths": [
+        "shot.shot_003.generate_motion_video/753348f6b744d99725735cf9a3e9849bdb89aa968ca0df485ae1348f619ea4ec/shot_003_keyframe_video.mp4",
+        "shot.shot_003.generate_motion_video/753348f6b744d99725735cf9a3e9849bdb89aa968ca0df485ae1348f619ea4ec/shot_003_keyframe_video.metadata.json"
+      ],
+      "prior_status": null,
+      "shot_id": "shot_003",
+      "stage": "generate_motion_video",
+      "started_at": "2026-11-25T15:49:59.665758+00:00",
+      "status": "succeeded",
+      "task_id": "shot.shot_003.generate_motion_video",
+      "total_attempts": 1,
+      "updated_at": "2026-11-25T15:50:00.616868+00:00"
+    },
+    "shot.shot_003.generate_narration": {
+      "attempts": 1,
+      "cache_hit": false,
+      "error": null,
+      "error_category": null,
+      "fingerprint": "56cff7e963ceaa48b95c5a018165b156e23a89294a1c48e99a5e57ac681b3e36",
+      "output_bundle_hash": "33fd0c29168d1c8e7082be0d037a8955653b160c91cfe7fc693a5ada4444d2a7",
+      "output_paths": [
+        "shot.shot_003.generate_narration/56cff7e963ceaa48b95c5a018165b156e23a89294a1c48e99a5e57ac681b3e36/001_shot_003.wav",
+        "shot.shot_003.generate_narration/56cff7e963ceaa48b95c5a018165b156e23a89294a1c48e99a5e57ac681b3e36/shot_003_narration.json"
+      ],
+      "prior_status": null,
+      "shot_id": "shot_003",
+      "stage": "generate_narration",
+      "started_at": "2026-11-25T15:43:36.924893+00:00",
+      "status": "succeeded",
+      "task_id": "shot.shot_003.generate_narration",
+      "total_attempts": 1,
+      "updated_at": "2026-11-25T15:43:42.399713+00:00"
+    },
+    "shot.shot_004.build_subtitle_timing": {
+      "attempts": 1,
+      "cache_hit": false,
+      "error": null,
+      "error_category": null,
+      "fingerprint": "dea62730459bb3e6f7235cd1378406a65687c2cc7ba589f94fb24553908bc84d",
+      "output_bundle_hash": "bcd9b2acbd92cf0b73988c1524e8b51a05cad6e1b4f207cc7b77f67ac2b57e3d",
+      "output_paths": [
+        "shot.shot_004.build_subtitle_timing/dea62730459bb3e6f7235cd1378406a65687c2cc7ba589f94fb24553908bc84d/shot_004_subtitle.json"
+      ],
+      "prior_status": null,
+      "shot_id": "shot_004",
+      "stage": "build_subtitle_timing",
+      "started_at": "2026-11-25T15:49:55.516097+00:00",
+      "status": "succeeded",
+      "task_id": "shot.shot_004.build_subtitle_timing",
+      "total_attempts": 1,
+      "updated_at": "2026-11-25T15:49:55.540973+00:00"
+    },
+    "shot.shot_004.generate_keyframe": {
+      "attempts": 1,
+      "cache_hit": false,
+      "error": null,
+      "error_category": null,
+      "fingerprint": "befe75df6522e44788087e7ee7df40f550d130ed80211c4e42e1451a0241050a",
+      "output_bundle_hash": "ce36d778f7f2cea4ad319016f06ce49a89ba045faffc96702c751251f8f0dd0b",
+      "output_paths": [
+        "shot.shot_004.generate_keyframe/befe75df6522e44788087e7ee7df40f550d130ed80211c4e42e1451a0241050a/shot_004_keyframe.png",
+        "shot.shot_004.generate_keyframe/befe75df6522e44788087e7ee7df40f550d130ed80211c4e42e1451a0241050a/shot_004_keyframe.metadata.json"
+      ],
+      "prior_status": null,
+      "shot_id": "shot_004",
+      "stage": "generate_keyframe",
+      "started_at": "2026-11-25T15:48:13.597848+00:00",
+      "status": "succeeded",
+      "task_id": "shot.shot_004.generate_keyframe",
+      "total_attempts": 1,
+      "updated_at": "2026-11-25T15:49:10.170293+00:00"
+    },
+    "shot.shot_004.generate_motion_video": {
+      "attempts": 1,
+      "cache_hit": false,
+      "error": null,
+      "error_category": null,
+      "fingerprint": "abddab9a6a6136f08df14776bb672761179fa50b42187b79ae839a5a8db38f24",
+      "output_bundle_hash": "7c9dc9f1faa222632f5bc833081382b69e6c5df4e288c5f47d55c0db73cf8c2b",
+      "output_paths": [
+        "shot.shot_004.generate_motion_video/abddab9a6a6136f08df14776bb672761179fa50b42187b79ae839a5a8db38f24/shot_004_keyframe_video.mp4",
+        "shot.shot_004.generate_motion_video/abddab9a6a6136f08df14776bb672761179fa50b42187b79ae839a5a8db38f24/shot_004_keyframe_video.metadata.json"
+      ],
+      "prior_status": null,
+      "shot_id": "shot_004",
+      "stage": "generate_motion_video",
+      "started_at": "2026-11-25T15:50:00.620935+00:00",
+      "status": "succeeded",
+      "task_id": "shot.shot_004.generate_motion_video",
+      "total_attempts": 1,
+      "updated_at": "2026-11-25T15:50:01.512754+00:00"
+    },
+    "shot.shot_004.generate_narration": {
+      "attempts": 1,
+      "cache_hit": false,
+      "error": null,
+      "error_category": null,
+      "fingerprint": "4a9a1d0a075316e4512c7bd4aa3b8701c1e18f373e102af3441598aaaf9aa7f9",
+      "output_bundle_hash": "78901412194931bcfa52caf901e3a30380adde429c5f290c214f25d5f6be09d4",
+      "output_paths": [
+        "shot.shot_004.generate_narration/4a9a1d0a075316e4512c7bd4aa3b8701c1e18f373e102af3441598aaaf9aa7f9/001_shot_004.wav",
+        "shot.shot_004.generate_narration/4a9a1d0a075316e4512c7bd4aa3b8701c1e18f373e102af3441598aaaf9aa7f9/shot_004_narration.json"
+      ],
+      "prior_status": null,
+      "shot_id": "shot_004",
+      "stage": "generate_narration",
+      "started_at": "2026-11-25T15:43:42.481425+00:00",
+      "status": "succeeded",
+      "task_id": "shot.shot_004.generate_narration",
+      "total_attempts": 1,
+      "updated_at": "2026-11-25T15:43:52.111606+00:00"
+    },
+    "shot.shot_005.build_subtitle_timing": {
+      "attempts": 1,
+      "cache_hit": false,
+      "error": null,
+      "error_category": null,
+      "fingerprint": "2fbc0b2a5e343368e5138ceece45919e63eb6ba4dc071bbd2093f3b454dec17c",
+      "output_bundle_hash": "82dce7e371dde5c21f68daae652e342546437ae0dcf2c214e9a495f5582a8d5b",
+      "output_paths": [
+        "shot.shot_005.build_subtitle_timing/2fbc0b2a5e343368e5138ceece45919e63eb6ba4dc071bbd2093f3b454dec17c/shot_005_subtitle.json"
+      ],
+      "prior_status": null,
+      "shot_id": "shot_005",
+      "stage": "build_subtitle_timing",
+      "started_at": "2026-11-25T15:49:55.543840+00:00",
+      "status": "succeeded",
+      "task_id": "shot.shot_005.build_subtitle_timing",
+      "total_attempts": 1,
+      "updated_at": "2026-11-25T15:49:55.554624+00:00"
+    },
+    "shot.shot_005.generate_keyframe": {
+      "attempts": 1,
+      "cache_hit": false,
+      "error": null,
+      "error_category": null,
+      "fingerprint": "eb4c9bb4c7132d12c6be9661cb80e5626617944392b26589c2e1546a4e471e04",
+      "output_bundle_hash": "e370a29e94c21580243398bfa25bd83d4884bffcf98f525b9652144d4bc1e59d",
+      "output_paths": [
+        "shot.shot_005.generate_keyframe/eb4c9bb4c7132d12c6be9661cb80e5626617944392b26589c2e1546a4e471e04/shot_005_keyframe.png",
+        "shot.shot_005.generate_keyframe/eb4c9bb4c7132d12c6be9661cb80e5626617944392b26589c2e1546a4e471e04/shot_005_keyframe.metadata.json"
+      ],
+      "prior_status": null,
+      "shot_id": "shot_005",
+      "stage": "generate_keyframe",
+      "started_at": "2026-11-25T15:49:10.225591+00:00",
+      "status": "succeeded",
+      "task_id": "shot.shot_005.generate_keyframe",
+      "total_attempts": 1,
+      "updated_at": "2026-11-25T15:49:55.135068+00:00"
+    },
+    "shot.shot_005.generate_motion_video": {
+      "attempts": 1,
+      "cache_hit": false,
+      "error": null,
+      "error_category": null,
+      "fingerprint": "d6cbaea0e11c7f021083d3594c550bccf5d2ce86440490f60ae338bdbede6d0d",
+      "output_bundle_hash": "10d95bce468391f01ca631967355c46d03c4105c91a731f6c42632525bef1692",
+      "output_paths": [
+        "shot.shot_005.generate_motion_video/d6cbaea0e11c7f021083d3594c550bccf5d2ce86440490f60ae338bdbede6d0d/shot_005_keyframe_video.mp4",
+        "shot.shot_005.generate_motion_video/d6cbaea0e11c7f021083d3594c550bccf5d2ce86440490f60ae338bdbede6d0d/shot_005_keyframe_video.metadata.json"
+      ],
+      "prior_status": null,
+      "shot_id": "shot_005",
+      "stage": "generate_motion_video",
+      "started_at": "2026-11-25T15:50:01.520372+00:00",
+      "status": "succeeded",
+      "task_id": "shot.shot_005.generate_motion_video",
+      "total_attempts": 1,
+      "updated_at": "2026-11-25T15:50:02.414739+00:00"
+    },
+    "shot.shot_005.generate_narration": {
+      "attempts": 1,
+      "cache_hit": false,
+      "error": null,
+      "error_category": null,
+      "fingerprint": "c993d9b03beca721f003d64a89a4fe6347253c1d7f89dbe17d1cac98fd5f3a78",
+      "output_bundle_hash": "2a0c0744f13f32fb47e2064597297b13fc132a75b9f9c84de84a7b56c909147c",
+      "output_paths": [
+        "shot.shot_005.generate_narration/c993d9b03beca721f003d64a89a4fe6347253c1d7f89dbe17d1cac98fd5f3a78/001_shot_005.wav",
+        "shot.shot_005.generate_narration/c993d9b03beca721f003d64a89a4fe6347253c1d7f89dbe17d1cac98fd5f3a78/shot_005_narration.json"
+      ],
+      "prior_status": null,
+      "shot_id": "shot_005",
+      "stage": "generate_narration",
+      "started_at": "2026-11-25T15:43:52.126885+00:00",
+      "status": "succeeded",
+      "task_id": "shot.shot_005.generate_narration",
+      "total_attempts": 1,
+      "updated_at": "2026-11-25T15:43:56.804163+00:00"
+    },
+    "shot.shot_006.build_subtitle_timing": {
+      "attempts": 1,
+      "cache_hit": false,
+      "error": null,
+      "error_category": null,
+      "fingerprint": "bc4f320fa30ee8f865551e1a4fb043ca523aed180c8872f5cbaa8b0d8b0a7399",
+      "output_bundle_hash": "85a6bc2601187b91bbe1382bb063a9ec1d76ea0002243e1f6beb7702e2461795",
+      "output_paths": [
+        "shot.shot_006.build_subtitle_timing/bc4f320fa30ee8f865551e1a4fb043ca523aed180c8872f5cbaa8b0d8b0a7399/shot_006_subtitle.json"
+      ],
+      "prior_status": null,
+      "shot_id": "shot_006",
+      "stage": "build_subtitle_timing",
+      "started_at": "2026-11-25T15:49:55.557424+00:00",
+      "status": "succeeded",
+      "task_id": "shot.shot_006.build_subtitle_timing",
+      "total_attempts": 1,
+      "updated_at": "2026-11-25T15:49:55.577047+00:00"
+    },
+    "shot.shot_006.generate_keyframe": {
+      "attempts": 1,
+      "cache_hit": false,
+      "error": null,
+      "error_category": null,
+      "fingerprint": "f1b91b6d936a7f08243aa731641f6456a3e1f3a959dddea9f45c44fb22319c0e",
+      "output_bundle_hash": "fe1cef8f2a13d58fa74aecdd42bf6d5ef5d8c8866fff816ebfee4ca294c233f5",
+      "output_paths": [
+        "shot.shot_006.generate_keyframe/f1b91b6d936a7f08243aa731641f6456a3e1f3a959dddea9f45c44fb22319c0e/shot_006_keyframe.png",
+        "shot.shot_006.generate_keyframe/f1b91b6d936a7f08243aa731641f6456a3e1f3a959dddea9f45c44fb22319c0e/shot_006_keyframe.metadata.json"
+      ],
+      "prior_status": null,
+      "shot_id": "shot_006",
+      "stage": "generate_keyframe",
+      "started_at": "2026-11-25T15:45:22.650233+00:00",
+      "status": "succeeded",
+      "task_id": "shot.shot_006.generate_keyframe",
+      "total_attempts": 1,
+      "updated_at": "2026-11-25T15:46:29.462498+00:00"
+    },
+    "shot.shot_006.generate_motion_video": {
+      "attempts": 1,
+      "cache_hit": false,
+      "error": null,
+      "error_category": null,
+      "fingerprint": "4295b1b2ca8aca63f660fd73cf29e00600ab511895b6ca9ab87216e7efb37b5c",
+      "output_bundle_hash": "527ff573a36c2f06cfe2056355d29c835b0de3b54e72bcd7843960c1239c7701",
+      "output_paths": [
+        "shot.shot_006.generate_motion_video/4295b1b2ca8aca63f660fd73cf29e00600ab511895b6ca9ab87216e7efb37b5c/shot_006_keyframe_video.mp4",
+        "shot.shot_006.generate_motion_video/4295b1b2ca8aca63f660fd73cf29e00600ab511895b6ca9ab87216e7efb37b5c/shot_006_keyframe_video.metadata.json"
+      ],
+      "prior_status": null,
+      "shot_id": "shot_006",
+      "stage": "generate_motion_video",
+      "started_at": "2026-11-25T15:49:58.748679+00:00",
+      "status": "succeeded",
+      "task_id": "shot.shot_006.generate_motion_video",
+      "total_attempts": 1,
+      "updated_at": "2026-11-25T15:49:59.658171+00:00"
+    },
+    "shot.shot_006.generate_narration": {
+      "attempts": 1,
+      "cache_hit": false,
+      "error": null,
+      "error_category": null,
+      "fingerprint": "b658488fde0660f0a1446fef81af81d6e9768dfb84ed17b598a048c6dd61bd74",
+      "output_bundle_hash": "1a24601c8180a62fc389a124b9551f6c238f5e3269d35a28888c58e47750110e",
+      "output_paths": [
+        "shot.shot_006.generate_narration/b658488fde0660f0a1446fef81af81d6e9768dfb84ed17b598a048c6dd61bd74/001_shot_006.wav",
+        "shot.shot_006.generate_narration/b658488fde0660f0a1446fef81af81d6e9768dfb84ed17b598a048c6dd61bd74/shot_006_narration.json"
+      ],
+      "prior_status": null,
+      "shot_id": "shot_006",
+      "stage": "generate_narration",
+      "started_at": "2026-11-25T15:43:56.815125+00:00",
+      "status": "succeeded",
+      "task_id": "shot.shot_006.generate_narration",
+      "total_attempts": 1,
+      "updated_at": "2026-11-25T15:44:08.592561+00:00"
+    }
+  },
+  "updated_at": "2026-11-25T15:51:28.669752+00:00"
+}

@@ -1,0 +1,210 @@
+{
+  "schema_version": "1.0.0",
+  "project": {
+    "project_id": "aksum_documentary_001",
+    "title": "Aksum: Kingdom of Ancient Wonders",
+    "language": "en",
+    "intended_audience": "family",
+    "creative_intent": "A cinematic historical documentary introducing the ancient Kingdom of Aksum, its monuments, trade networks, cultural transformation, and enduring legacy.",
+    "target_duration_sec": 120
+  },
+  "global_style": {
+    "visual_style": "Cinematic historical documentary, realistic ancient Ethiopian architecture, warm golden sunlight, natural landscapes, atmospheric depth, historically inspired details, rich earthy colors, and carefully composed camera movement.",
+    "continuity_notes": "Maintain a consistent historical interpretation of ancient Aksum throughout the documentary. Avoid modern buildings, roads, vehicles, clothing, and technology in historical scenes. Keep the visual atmosphere grounded in the northern Ethiopian highlands."
+  },
+  "characters": [
+    {
+      "character_id": "char_1",
+      "name": "Aksumite Merchant",
+      "description": "A historically inspired Aksumite merchant wearing traditional woven garments, with a simple travel cloak and leather trade bags. Represents the people who connected Aksum to distant trading communities.",
+      "reference_asset": null
+    }
+  ],
+  "shots": [
+    {
+      "shot_id": "shot_001",
+      "sequence": 1,
+      "intended_duration_sec": 15,
+      "narrative_purpose": "Introduce Aksum and establish its historical significance.",
+      "visual_description": "A breathtaking aerial view of the northern Ethiopian highlands at sunrise. Ancient Aksum emerges among rolling hills, with monumental stone structures and a vast golden sky.",
+      "image_prompt": "Cinematic aerial establishing shot of ancient Aksum in the northern Ethiopian highlands, sunrise casting warm golden light across rolling hills, ancient stone buildings and monumental structures visible in the distance, historically inspired Ethiopian landscape, realistic documentary photography, atmospheric depth, natural colors, highly detailed.",
+      "motion_prompt": "Slow cinematic aerial approach toward the ancient city, gentle forward movement, subtle atmospheric haze, gradual reveal of the monumental landscape.",
+      "narration_text": "In the northern highlands of Ethiopia, an ancient kingdom once rose to extraordinary power. Its name was Aksum, a civilization remembered for its monuments, influence, and remarkable history.",
+      "music_cue": "Begin with a quiet atmospheric orchestral texture, gradually introducing warm traditional-inspired instrumental elements.",
+      "negative_prompt": "Modern buildings, cars, roads, electric infrastructure, modern clothing, fantasy castles, science fiction elements, inaccurate European medieval architecture, text, watermarks.",
+      "overrides": {}
+    },
+    {
+      "shot_id": "shot_002",
+      "sequence": 2,
+      "intended_duration_sec": 15,
+      "narrative_purpose": "Explain the city's growth and everyday life.",
+      "visual_description": "A lively reconstruction of an ancient Aksumite marketplace. Merchants exchange goods, people gather, and traditional structures surround the busy trading area.",
+      "image_prompt": "Historically inspired ancient Aksum marketplace in Ethiopia, Aksumite merchants wearing traditional woven garments, traders exchanging goods, pottery, textiles and agricultural products, stone buildings, busy public gathering, realistic historical documentary reconstruction, warm natural sunlight, detailed human activity.",
+      "motion_prompt": "Gentle lateral camera movement through the marketplace, subtle movement among traders, small exchanges of goods, natural environmental activity.",
+      "narration_text": "Aksum grew into an important center of power and commerce. Its people farmed the highlands, built thriving communities, and developed a society connected to distant lands.",
+      "music_cue": "Introduce a gentle rhythmic pulse and warm acoustic textures.",
+      "negative_prompt": "Modern shops, plastic objects, contemporary clothing, cars, modern signs, fantasy costumes, exaggerated historical spectacle, text, watermarks.",
+      "overrides": {}
+    },
+    {
+      "shot_id": "shot_003",
+      "sequence": 3,
+      "intended_duration_sec": 15,
+      "narrative_purpose": "Showcase Aksum's monumental architecture.",
+      "visual_description": "Towering carved stone stelae dominate the landscape. The camera reveals their enormous scale, detailed surfaces, and surrounding archaeological remains.",
+      "image_prompt": "The monumental ancient Aksumite granite stelae in northern Ethiopia, enormous carved stone obelisks rising above an archaeological field, detailed stone surfaces, dramatic highland sky, realistic historical documentary photography, natural sunlight, accurate monumental proportions.",
+      "motion_prompt": "Slow upward camera tilt along a massive stone stele, revealing its height and carved details, followed by a gentle wide reveal of surrounding monuments.",
+      "narration_text": "Aksum's stone monuments still command attention today. Its massive granite stelae reveal remarkable craftsmanship and the engineering ambitions of an influential ancient civilization.",
+      "music_cue": "Build a sense of scale with deeper orchestral tones and restrained percussion.",
+      "negative_prompt": "Modern construction equipment, cranes, steel monuments, fantasy runes, impossible stone structures, modern buildings, text, watermarks.",
+      "overrides": {}
+    },
+    {
+      "shot_id": "shot_004",
+      "sequence": 4,
+      "intended_duration_sec": 15,
+      "narrative_purpose": "Introduce the importance of overland trade.",
+      "visual_description": "A caravan travels across the Ethiopian highlands. Merchants and pack animals move along a rugged route carrying valuable trade goods.",
+      "image_prompt": "Ancient Aksumite merchant caravan crossing the rugged Ethiopian highlands, historically inspired traders wearing traditional garments, pack animals carrying textiles and trade goods, distant mountains and winding paths, cinematic historical realism, warm afternoon sunlight.",
+      "motion_prompt": "Track slowly alongside the caravan as it moves along a mountain path, gentle movement of animals and garments, expansive landscape in the background.",
+      "narration_text": "Trade helped Aksum expand its influence. Caravans carried goods across difficult landscapes, connecting highland communities with important routes beyond Ethiopia.",
+      "music_cue": "Maintain a steady rhythmic pulse suggesting travel and movement.",
+      "negative_prompt": "Modern trucks, paved roads, automobiles, modern backpacks, contemporary clothing, fantasy caravans, text, watermarks.",
+      "overrides": {}
+    },
+    {
+      "shot_id": "shot_005",
+      "sequence": 5,
+      "intended_duration_sec": 15,
+      "narrative_purpose": "Connect Aksum to international maritime commerce.",
+      "visual_description": "Ancient trading vessels approach the Red Sea coastline. Goods are unloaded near a busy port, illustrating Aksum's connections with international trading networks.",
+      "image_prompt": "Historically inspired ancient Red Sea trading port connected to the Kingdom of Aksum, wooden sailing vessels near the coast, merchants unloading trade goods, warm sunlight reflecting on the water, distant rocky shoreline, cinematic historical documentary realism.",
+      "motion_prompt": "Slow cinematic movement from the shoreline toward the anchored trading vessels, subtle waves and gentle movement of sails, revealing the active port.",
+      "narration_text": "Through Red Sea ports, Aksum connected with Arabia, the Mediterranean, and other distant trading regions. These connections brought wealth, ideas, and new cultural influences.",
+      "music_cue": "Expand the arrangement with airy melodic textures and gentle percussion.",
+      "negative_prompt": "Modern cargo ships, shipping containers, engines, modern docks, contemporary clothing, fantasy vessels, text, watermarks.",
+      "overrides": {}
+    },
+    {
+      "shot_id": "shot_006",
+      "sequence": 6,
+      "intended_duration_sec": 15,
+      "narrative_purpose": "Explain Aksum's cultural and religious transformation.",
+      "visual_description": "A historically inspired reconstruction of an early Christian gathering in Aksum. People stand near a simple stone church while sunlight enters the sacred space.",
+      "image_prompt": "Historically inspired early Christian community in ancient Aksum during the fourth century, simple stone religious architecture, people in traditional Ethiopian garments gathered respectfully, soft sunlight entering the scene, realistic historical documentary reconstruction, restrained and respectful atmosphere.",
+      "motion_prompt": "Slow camera movement toward the stone church, gentle sunlight illuminating the gathering, subtle human movement and calm atmosphere.",
+      "narration_text": "During the fourth century, Christianity became established in Aksum under King Ezana. This transformation shaped the kingdom's identity and left a lasting influence on Ethiopian history.",
+      "music_cue": "Introduce a reflective and solemn melodic passage while maintaining the established instrumental atmosphere.",
+      "negative_prompt": "Modern churches, electric lighting, modern religious clothing, contemporary objects, fantasy religious imagery, text, watermarks.",
+      "overrides": {}
+    },
+    {
+      "shot_id": "shot_007",
+      "sequence": 7,
+      "intended_duration_sec": 15,
+      "narrative_purpose": "Explore the archaeological legacy of the kingdom.",
+      "visual_description": "A cinematic exploration of ancient ruins, stone foundations, and archaeological remains, with the highland landscape stretching into the distance.",
+      "image_prompt": "Archaeological remains of ancient Aksum in northern Ethiopia, old stone foundations, carved stone fragments, monumental ruins and dry highland grass, distant mountains beneath a dramatic sky, realistic historical documentary photography, detailed natural textures.",
+      "motion_prompt": "Slow forward tracking movement across the archaeological remains, gentle camera rise revealing the surrounding landscape and ancient structures.",
+      "narration_text": "Centuries later, Aksum's ruins continue to reveal its achievements. Archaeology helps uncover the stories of its rulers, builders, traders, and ordinary people.",
+      "music_cue": "Transition into a reflective musical passage with a gradual emotional build.",
+      "negative_prompt": "Modern excavation machinery, construction sites, fantasy ruins, modern structures, futuristic objects, text, watermarks.",
+      "overrides": {}
+    },
+    {
+      "shot_id": "shot_008",
+      "sequence": 8,
+      "intended_duration_sec": 15,
+      "narrative_purpose": "Conclude with Aksum's enduring historical legacy.",
+      "visual_description": "A final panoramic view of the Aksumite landscape at sunset. Ancient monuments stand against a glowing sky as the camera slowly pulls back.",
+      "image_prompt": "Epic cinematic sunset panorama of ancient Aksum in the Ethiopian highlands, monumental stone stelae silhouetted against a golden orange sky, distant mountains, peaceful atmospheric landscape, historical documentary realism, warm natural lighting, emotional closing composition.",
+      "motion_prompt": "Slow cinematic pullback from the monuments, gradually revealing the expansive highland landscape as the sunlight fades.",
+      "narration_text": "Aksum's legacy reaches far beyond its ancient stones. Its history remains an important part of Ethiopia's heritage and a remarkable chapter in the story of human civilization.",
+      "music_cue": "Reach a gentle emotional climax and resolve with a calm orchestral ending.",
+      "negative_prompt": "Modern skyline, vehicles, modern buildings, fantasy structures, artificial lighting, text, watermarks.",
+      "overrides": {}
+    }
+  ],
+  "music": {
+    "mode": "instrumental",
+    "mood": "reflective and epic",
+    "style": "cinematic orchestral with traditional-inspired acoustic textures",
+    "instruments": ["strings", "soft percussion", "piano", "ambient pads"],
+    "tempo_bpm": 80,
+    "key": "C",
+    "target_duration_sec": 120,
+    "lyrics": null
+  },
+  "narration": {
+    "language": "en",
+    "voice": "voice_1",
+    "style_instructions": "Clear, warm documentary narration with measured pacing, natural pauses, and confident historical storytelling.",
+    "pronunciation_notes": "Pronounce Aksum approximately as Ak-soom. Pronounce Ezana as Eh-zah-nah."
+  },
+  "subtitles": {
+    "english_strategy": "provided",
+    "english_subtitles": [
+      {"shot_id": "shot_001", "text": "In Ethiopia's northern highlands,"},
+      {"shot_id": "shot_001", "text": "an ancient kingdom once rose."},
+      {"shot_id": "shot_001", "text": "Its name was Aksum."},
+      {"shot_id": "shot_001", "text": "A civilization of remarkable influence."},
+
+      {"shot_id": "shot_002", "text": "Aksum became a center of power."},
+      {"shot_id": "shot_002", "text": "Its people farmed the highlands,"},
+      {"shot_id": "shot_002", "text": "built thriving communities,"},
+      {"shot_id": "shot_002", "text": "and connected with distant lands."},
+
+      {"shot_id": "shot_003", "text": "Aksum's stone monuments still amaze."},
+      {"shot_id": "shot_003", "text": "Massive granite stelae reveal"},
+      {"shot_id": "shot_003", "text": "remarkable craftsmanship and ambition."},
+      {"shot_id": "shot_003", "text": "Their scale remains extraordinary."},
+
+      {"shot_id": "shot_004", "text": "Trade helped Aksum expand."},
+      {"shot_id": "shot_004", "text": "Caravans crossed difficult landscapes,"},
+      {"shot_id": "shot_004", "text": "carrying valuable goods and supplies,"},
+      {"shot_id": "shot_004", "text": "connecting distant communities."},
+
+      {"shot_id": "shot_005", "text": "Red Sea ports connected Aksum"},
+      {"shot_id": "shot_005", "text": "with Arabia and the Mediterranean."},
+      {"shot_id": "shot_005", "text": "Trade brought wealth and new ideas,"},
+      {"shot_id": "shot_005", "text": "shaping the kingdom's influence."},
+
+      {"shot_id": "shot_006", "text": "In the fourth century,"},
+      {"shot_id": "shot_006", "text": "Christianity became established in Aksum."},
+      {"shot_id": "shot_006", "text": "King Ezana ruled during this change,"},
+      {"shot_id": "shot_006", "text": "shaping Ethiopia's religious history."},
+
+      {"shot_id": "shot_007", "text": "Aksum's ruins still reveal"},
+      {"shot_id": "shot_007", "text": "the achievements of its people."},
+      {"shot_id": "shot_007", "text": "Archaeology uncovers their stories,"},
+      {"shot_id": "shot_007", "text": "from rulers to ordinary builders."},
+
+      {"shot_id": "shot_008", "text": "Aksum's legacy reaches beyond stone."},
+      {"shot_id": "shot_008", "text": "Its history remains part of"},
+      {"shot_id": "shot_008", "text": "Ethiopia's rich cultural heritage,"},
+      {"shot_id": "shot_008", "text": "and human civilization's story."}
+    ]
+  },
+  "end_card": {
+    "text": "Aksum: A Legacy That Lives On"
+  },
+  "outputs": {
+    "formats": [
+      {
+        "name": "vertical",
+        "aspect_ratio": "9:16",
+        "resolution": "1080x1920"
+      },
+      {
+        "name": "horizontal",
+        "aspect_ratio": "16:9",
+        "resolution": "1920x1080"
+      }
+    ]
+  },
+  "generation": {
+    "draft_mode": true,
+    "notes": "Designed for lightweight pipeline testing with mock narration and image providers, local FFmpeg video generation, and local bundled music. No paid inference required."
+  }
+}

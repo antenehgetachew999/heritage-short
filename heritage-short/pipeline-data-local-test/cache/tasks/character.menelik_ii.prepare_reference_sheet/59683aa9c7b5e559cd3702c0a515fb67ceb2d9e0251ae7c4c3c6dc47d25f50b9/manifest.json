@@ -1,0 +1,65 @@
+{
+  "created_at": "2026-11-25T15:40:45.402146+00:00",
+  "fingerprint": "59683aa9c7b5e559cd3702c0a515fb67ceb2d9e0251ae7c4c3c6dc47d25f50b9",
+  "fingerprint_input": {
+    "generation_parameters": {
+      "aspect_ratio": "512:512",
+      "default_negative_prompt": null,
+      "default_seed": 42,
+      "draft_mode": true,
+      "guidance_scale": 7.5,
+      "height": 512,
+      "num_inference_steps": 10,
+      "width": 512
+    },
+    "provider_config": {
+      "device": "auto",
+      "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+      "provider": "local-sd15",
+      "revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14"
+    },
+    "relevant_inputs": {
+      "character_id": "menelik_ii",
+      "description": "Dignified Ethiopian emperor in historically inspired late-19th-century royal robes, traditional cape, and royal headwear.",
+      "name": "Emperor Menelik II",
+      "reference_asset": null,
+      "reference_id": "character:menelik_ii",
+      "reference_kind": "character",
+      "sha256": null
+    },
+    "seed": 42,
+    "shot_id": null,
+    "stage": "prepare_reference_sheet",
+    "task_id": "character.menelik_ii.prepare_reference_sheet",
+    "task_version": "v1",
+    "tool_versions": {
+      "python": "3.12.16",
+      "workflow_fingerprint": "v1"
+    },
+    "upstream_artifact_hashes": {
+      "global.validate_storyboard": "7fd07863034ec41f14ba134da8caee9236655ecee1e864eff4dd00418254db22"
+    }
+  },
+  "input_summary": {
+    "provider": "local-sd15",
+    "reference_id": "character:menelik_ii",
+    "stage": "prepare_reference_sheet",
+    "task_id": "character.menelik_ii.prepare_reference_sheet"
+  },
+  "output_artifacts": [
+    {
+      "path": "/Users/ante/Documents/ai-content-generation/heritage-short/pipeline-data-local-test/cache/artifacts/character.menelik_ii.prepare_reference_sheet/59683aa9c7b5e559cd3702c0a515fb67ceb2d9e0251ae7c4c3c6dc47d25f50b9/character_menelik_ii_reference_sheet.png",
+      "sha256": "03856af0a66101baf1132ea2b1cf508c32ef41966b432554175cf2041fefc73d",
+      "size_bytes": 507113
+    },
+    {
+      "path": "/Users/ante/Documents/ai-content-generation/heritage-short/pipeline-data-local-test/cache/artifacts/character.menelik_ii.prepare_reference_sheet/59683aa9c7b5e559cd3702c0a515fb67ceb2d9e0251ae7c4c3c6dc47d25f50b9/character_menelik_ii_reference_sheet.metadata.json",
+      "sha256": "19e3929c0f631160d614677be3605df3de9aaa287da9f9586f4ec2e3138b079c",
+      "size_bytes": 1349
+    }
+  ],
+  "output_bundle_hash": "1b2fad2cf43f31cfb8cdeeb0f398614f9c54710ca6a3e2f6bb8fa340e1779362",
+  "shot_id": null,
+  "stage": "prepare_reference_sheet",
+  "task_id": "character.menelik_ii.prepare_reference_sheet"
+}

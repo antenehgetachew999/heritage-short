@@ -1,0 +1,40 @@
+{
+  "ai_generated_disclosure": "AI-generated visual interpretation; not an archival or historical photograph.",
+  "cost_basis": "local-cpu-free",
+  "device": "cpu",
+  "duration_sec": 10.0,
+  "fingerprint": "284640165a801761665c97cd8fd9cfbbf980ff37b00c88e4a91202918d41b2a7",
+  "fps": 30.0,
+  "height": 512,
+  "keyframe_image": "/Users/ante/Documents/ai-content-generation/heritage-short/pipeline-data-local-test/cache/artifacts/shot.shot_002.generate_keyframe/e5d826054ac8fec1021b036900d01204d426765ad4efe7bca55bd66bba80e639/shot_002_keyframe.png",
+  "latency_ms": 1002,
+  "limitations": [
+    "cinematic_2d_motion_not_ai_video"
+  ],
+  "model": "ffmpeg-cinematic-v1",
+  "motion_prompt": "Slow lateral camera movement across the mountain landscape. Distant figures move gradually along the ridge while a light breeze moves dust across the path. Keep the figures small and the landscape dominant. Smooth natural cinematic movement.",
+  "negative_prompt": "modern uniforms, modern vehicles, modern buildings, contemporary objects, captions, logos, watermarks, low resolution, blurry image, distorted anatomy.",
+  "parameters": {
+    "actual_duration_sec": 10.0,
+    "camera_motion": "zoom_out",
+    "codec": "h264",
+    "fade_duration_sec": 0.0,
+    "fps": 30,
+    "frame_count": 300,
+    "motion_prompt": "Slow lateral camera movement across the mountain landscape. Distant figures move gradually along the ridge while a light breeze moves dust across the path. Keep the figures small and the landscape dominant. Smooth natural cinematic movement.",
+    "requested_duration_sec": 10.0
+  },
+  "prompt": "Photorealistic historical documentary scene of a distant late-19th-century Italian expedition in northern Ethiopia, tiny human silhouettes moving along a remote mountain ridge, rugged Ethiopian highlands, dusty natural mountain path, dramatic golden morning light, wide cinematic composition, historically inspired 1896 uniforms, realistic atmospheric perspective.",
+  "provider": "local-ffmpeg",
+  "revision": "offline",
+  "seed": 42,
+  "shot_id": "shot_002",
+  "validated_video": {
+    "codec": "h264",
+    "duration_sec": 10.0,
+    "fps": 30.0,
+    "height": 512,
+    "width": 512
+  },
+  "width": 512
+}

@@ -1,0 +1,175 @@
+{
+  "audio_mastering": {
+    "mastered_audio_filename": "narration_music_mastered.wav",
+    "max_true_peak_dbtp": -1.0,
+    "measured_integrated_lufs": -15.48,
+    "measured_lra": 5.6,
+    "measured_true_peak_dbtp": -3.0,
+    "passed": true,
+    "target_lufs": -16.0,
+    "tolerance_lu": 2.0,
+    "validation_errors": []
+  },
+  "created_at": "2026-11-25T15:51:28.550406+00:00",
+  "exports": [
+    {
+      "aspect_ratio": "9:16",
+      "audio_codec": "aac",
+      "channels": 2,
+      "codec": "h264",
+      "duration_sec": 63.02,
+      "end_card_included": true,
+      "filename": "final_9_16.mp4",
+      "fps": 24.0,
+      "framing_mode": "crop",
+      "height": 1920,
+      "name": "vertical",
+      "sample_rate": 48000,
+      "sha256": "502845735b2f35c4fb6ca25b866e12b3ec6a56e8b81298870be1ad55c958abbf",
+      "subtitle_style": "FontName=Arial,FontSize=9,PrimaryColour=&H00FFFFFF,OutlineColour=&H00000000,BorderStyle=1,Outline=1,Shadow=0,Alignment=2,MarginV=35,MarginL=31,MarginR=31",
+      "validation_passed": true,
+      "width": 1080
+    },
+    {
+      "aspect_ratio": "16:9",
+      "audio_codec": "aac",
+      "channels": 2,
+      "codec": "h264",
+      "duration_sec": 63.02,
+      "end_card_included": true,
+      "filename": "final_16_9.mp4",
+      "fps": 24.0,
+      "framing_mode": "crop",
+      "height": 1080,
+      "name": "landscape",
+      "sample_rate": 48000,
+      "sha256": "71c7a0410764fef68a2ce5c7586babf7a53f1084310419d57ebce6ae826ae32b",
+      "subtitle_style": "FontName=Arial,FontSize=12,PrimaryColour=&H00FFFFFF,OutlineColour=&H00000000,BorderStyle=1,Outline=1,Shadow=0,Alignment=2,MarginV=17,MarginL=23,MarginR=23",
+      "validation_passed": true,
+      "width": 1920
+    }
+  ],
+  "input_artifacts": [
+    {
+      "filename": "001_shot_001.wav",
+      "kind": "narration_segment",
+      "sha256": "9494b025e281e8b118d618e53c200e0f2f0425cbd71a5c200b5bcaf477c7b9c9",
+      "shot_id": "shot_001"
+    },
+    {
+      "filename": "shot_001_keyframe_video.mp4",
+      "kind": "motion_video",
+      "sha256": "f7287e0bbad589fbd95a8d7afe0656c6ad26775d12fa8fa5e1187b4f1860567a",
+      "shot_id": "shot_001"
+    },
+    {
+      "filename": "001_shot_002.wav",
+      "kind": "narration_segment",
+      "sha256": "3d44135ebc0de5e7d5262ae07668303f01cad7222eb40da73bbe4de0fc0ff640",
+      "shot_id": "shot_002"
+    },
+    {
+      "filename": "shot_002_keyframe_video.mp4",
+      "kind": "motion_video",
+      "sha256": "b9ad23f23d79ef0dbd2a478f426f9e0bd97f7fd96d8ed96db1505b01ff2ba03c",
+      "shot_id": "shot_002"
+    },
+    {
+      "filename": "001_shot_003.wav",
+      "kind": "narration_segment",
+      "sha256": "ae89928e61bc76f4075a77736afd3bdf9d784149db41b9acc80a66848ed01d98",
+      "shot_id": "shot_003"
+    },
+    {
+      "filename": "shot_003_keyframe_video.mp4",
+      "kind": "motion_video",
+      "sha256": "b08677392556a1e63b5655c0718b8c08b01db42a0fc1f5cb5ef263fe3174a382",
+      "shot_id": "shot_003"
+    },
+    {
+      "filename": "001_shot_004.wav",
+      "kind": "narration_segment",
+      "sha256": "f6f8606b447432f683d64bcbe3407ba7863a7ff5f63d23277b18bb6c54e960b7",
+      "shot_id": "shot_004"
+    },
+    {
+      "filename": "shot_004_keyframe_video.mp4",
+      "kind": "motion_video",
+      "sha256": "ebc6d07867eaaf2ceee71531d853007a8093d118d88e08064b05cccc866d1c00",
+      "shot_id": "shot_004"
+    },
+    {
+      "filename": "001_shot_005.wav",
+      "kind": "narration_segment",
+      "sha256": "d97357cc886274f7767feb354b6f540ac88f0afbc1413a73bfcf2decc5f4463a",
+      "shot_id": "shot_005"
+    },
+    {
+      "filename": "shot_005_keyframe_video.mp4",
+      "kind": "motion_video",
+      "sha256": "d1a6ec40751ef4d55e77acb21cefe71b9fe8c0113bb7f2c93b68b5f9705dcdcb",
+      "shot_id": "shot_005"
+    },
+    {
+      "filename": "001_shot_006.wav",
+      "kind": "narration_segment",
+      "sha256": "5783cbdca4e09d8451d2720fecc791f9c3a2c95d2606e88ef04f1f9e4ddfc950",
+      "shot_id": "shot_006"
+    },
+    {
+      "filename": "shot_006_keyframe_video.mp4",
+      "kind": "motion_video",
+      "sha256": "ec3ad35dae2bffb90f0c3b7fe0eb1d6b0051f4fbc9f5884ff0cd6de1ed2a3e3f",
+      "shot_id": "shot_006"
+    },
+    {
+      "filename": "subtitles/english.srt",
+      "kind": "subtitles",
+      "sha256": "1622ed0537763a55075d5368797237a63fdfeb2e71af77aa9dd7ee1b010f495f"
+    },
+    {
+      "filename": "selected_music.wav",
+      "kind": "selected_music",
+      "sha256": "602d4d5b85a1c988fd9357bd28161788a629cd87137aa2ab4c7a81a1551660a4"
+    }
+  ],
+  "project_id": "adwa_victory_60s",
+  "run_id": "run_5c6e21d9f20c46f59a7df542b1567bd8",
+  "schema_version": "1.0.0",
+  "source_fingerprints": {
+    "assemble_final": "a0226b2b1dc7b3d9766e648a0b27d28274be9a5b2cf512ebbf7737fe94e07b7a",
+    "global.select_music_candidate": "c78ef233954bc848b58af74dcee8d943838b69bca1dc8487a440b9e02470e4ba",
+    "shot.shot_001.build_subtitle_timing": "e18d6640159d3d1dfab8394bd964a7d10a2596c172c8c08bb68139015e06b23c",
+    "shot.shot_001.generate_motion_video": "392a19db0a334aba1ea88d7b0e3977202ba72b8274176ab885ef464356c2604e",
+    "shot.shot_002.build_subtitle_timing": "07fb89cc002aa3024d10d0ed791512efb26fff57967073729cc967a53d77d3a8",
+    "shot.shot_002.generate_motion_video": "1f7822ab0d84e2efd69c7bbf3d38f0045a7ee96b771c8f40d10977ec8f8c7912",
+    "shot.shot_003.build_subtitle_timing": "8ba5dc57e4f637c8c8127308195a2e129a56955ce2d044fd5f82670912a7cf00",
+    "shot.shot_003.generate_motion_video": "479ad57f015de99bf15fdb03d4328d501c97d7a74e3c95ad11fd66b7acfe5bfd",
+    "shot.shot_004.build_subtitle_timing": "bcd9b2acbd92cf0b73988c1524e8b51a05cad6e1b4f207cc7b77f67ac2b57e3d",
+    "shot.shot_004.generate_motion_video": "7c9dc9f1faa222632f5bc833081382b69e6c5df4e288c5f47d55c0db73cf8c2b",
+    "shot.shot_005.build_subtitle_timing": "82dce7e371dde5c21f68daae652e342546437ae0dcf2c214e9a495f5582a8d5b",
+    "shot.shot_005.generate_motion_video": "10d95bce468391f01ca631967355c46d03c4105c91a731f6c42632525bef1692",
+    "shot.shot_006.build_subtitle_timing": "85a6bc2601187b91bbe1382bb063a9ec1d76ea0002243e1f6beb7702e2461795",
+    "shot.shot_006.generate_motion_video": "527ff573a36c2f06cfe2056355d29c835b0de3b54e72bcd7843960c1239c7701"
+  },
+  "subtitles": {
+    "cue_count": 6,
+    "filename": "english.srt",
+    "language": "en",
+    "policy": {
+      "max_cps": 20.0,
+      "max_cue_duration_sec": 12.0,
+      "max_line_length": 42,
+      "max_lines_per_cue": 2,
+      "min_cue_duration_sec": 0.5
+    },
+    "policy_passed": true,
+    "strategy": "provided"
+  },
+  "tool_versions": {
+    "ffmpeg": "ffmpeg version 7.1 Copyright (c) 2000-2024 the FFmpeg developers",
+    "python": "3.12.16"
+  },
+  "validation_errors": [],
+  "validation_passed": true
+}

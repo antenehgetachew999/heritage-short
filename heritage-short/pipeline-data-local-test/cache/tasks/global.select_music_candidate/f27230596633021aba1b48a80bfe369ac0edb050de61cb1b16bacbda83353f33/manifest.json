@@ -1,0 +1,50 @@
+{
+  "created_at": "2026-11-25T15:49:55.369312+00:00",
+  "fingerprint": "f27230596633021aba1b48a80bfe369ac0edb050de61cb1b16bacbda83353f33",
+  "fingerprint_input": {
+    "generation_parameters": {},
+    "provider_config": {
+      "model": "unconfigured",
+      "provider": "unconfigured"
+    },
+    "relevant_inputs": {
+      "music_mode": "instrumental",
+      "selected_candidate_id": null,
+      "selection_mode": "first_valid_candidate"
+    },
+    "seed": null,
+    "shot_id": null,
+    "stage": "select_music_candidate",
+    "task_id": "global.select_music_candidate",
+    "task_version": "v1",
+    "tool_versions": {
+      "python": "3.12.16",
+      "workflow_fingerprint": "v1"
+    },
+    "upstream_artifact_hashes": {
+      "global.generate_music_candidates": "eb04128f1628b883c722f4233517229fe7e787df1838597c8bf4d58b2ec6e6f2"
+    }
+  },
+  "input_summary": {
+    "candidate_id": "cand_01",
+    "selection_mode": "deterministic_default_first_valid",
+    "stage": "select_music_candidate",
+    "task_id": "global.select_music_candidate"
+  },
+  "output_artifacts": [
+    {
+      "path": "/Users/ante/Documents/ai-content-generation/heritage-short/pipeline-data-local-test/cache/artifacts/global.select_music_candidate/f27230596633021aba1b48a80bfe369ac0edb050de61cb1b16bacbda83353f33/selected_music.wav",
+      "sha256": "602d4d5b85a1c988fd9357bd28161788a629cd87137aa2ab4c7a81a1551660a4",
+      "size_bytes": 2646078
+    },
+    {
+      "path": "/Users/ante/Documents/ai-content-generation/heritage-short/pipeline-data-local-test/cache/artifacts/global.select_music_candidate/f27230596633021aba1b48a80bfe369ac0edb050de61cb1b16bacbda83353f33/selected_music.json",
+      "sha256": "8d0dfb8c741c659dc366995f711c6be674b18903b8a48163fe05387511a1b2ae",
+      "size_bytes": 986
+    }
+  ],
+  "output_bundle_hash": "c78ef233954bc848b58af74dcee8d943838b69bca1dc8487a440b9e02470e4ba",
+  "shot_id": null,
+  "stage": "select_music_candidate",
+  "task_id": "global.select_music_candidate"
+}

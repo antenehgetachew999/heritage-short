@@ -1,0 +1,31 @@
+{
+  "ai_generated_disclosure": "AI-generated visual interpretation; not an archival or historical photograph.",
+  "character_description": "Ethiopian men and women in traditional white woven shamma clothing, representing the unity and determination of the Ethiopian people in 1896.",
+  "character_id": "ethiopian_fighters",
+  "character_name": "Ethiopian people",
+  "conditioning_applied": false,
+  "conditioning_mode": "text_prompt_only",
+  "cost_basis": "local-compute",
+  "device": "mps",
+  "fingerprint": "d381090997707192a44e4d1b2c39baf14b93d96164c52ce7efb62c842f9e86c6",
+  "height": 512,
+  "latency_ms": 36554,
+  "limitations": [],
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "parameters": {
+    "batch_size": 1,
+    "draft_mode": true,
+    "guidance_scale": 7.5,
+    "num_inference_steps": 10,
+    "reference_style_fidelity": 0.5
+  },
+  "prompt": "character reference sheet, Ethiopian people, Ethiopian men and women in traditional white woven shamma clothing, representing the unity and determination of the Ethiopian people in 1896., clear portrait and full-body proportions, neutral background, consistent appearance",
+  "provider": "local-sd15",
+  "reference_id": "character:ethiopian_fighters",
+  "reference_kind": "character",
+  "revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "seed": 42,
+  "status": "generated",
+  "user_reference_asset": null,
+  "width": 512
+}

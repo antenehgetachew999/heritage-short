@@ -123,6 +123,22 @@ class Storyboard(BaseModel):
             missing = ", ".join(sorted(unknown_shot_ids))
             raise ValueError(f"Subtitle references unknown shot_id values: {missing}")
 
+        known_character_ids = {char.character_id for char in self.characters}
+        for shot in self.shots:
+            for key in ("character_ids", "characters"):
+                if key in shot.overrides:
+                    raw = shot.overrides[key]
+                    if not isinstance(raw, list):
+                        raise ValueError(
+                            f"Shot '{shot.shot_id}' overrides.{key} must be a list of character IDs"
+                        )
+                    unknown_chars = [str(cid) for cid in raw if str(cid) not in known_character_ids]
+                    if unknown_chars:
+                        raise ValueError(
+                            f"Shot '{shot.shot_id}' references unknown character_id(s): "
+                            f"{', '.join(sorted(set(unknown_chars)))}"
+                        )
+
         return self
 
 

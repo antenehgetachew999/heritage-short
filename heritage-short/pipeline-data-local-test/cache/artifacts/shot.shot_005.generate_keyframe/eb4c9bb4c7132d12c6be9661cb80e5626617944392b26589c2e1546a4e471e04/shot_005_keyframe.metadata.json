@@ -1,0 +1,44 @@
+{
+  "ai_generated_disclosure": "AI-generated visual interpretation; not an archival or historical photograph.",
+  "character_reference_images": [
+    "/Users/ante/Documents/ai-content-generation/heritage-short/pipeline-data-local-test/cache/artifacts/character.ethiopian_fighters.prepare_reference_sheet/d381090997707192a44e4d1b2c39baf14b93d96164c52ce7efb62c842f9e86c6/character_ethiopian_fighters_reference_sheet.png"
+  ],
+  "conditioning_applied": false,
+  "conditioning_fallback": "fail",
+  "conditioning_mode": "text_prompt_only",
+  "conditioning_requested": false,
+  "cost_basis": "local-compute",
+  "device": "mps",
+  "fallback_reason": null,
+  "fingerprint": "eb4c9bb4c7132d12c6be9661cb80e5626617944392b26589c2e1546a4e471e04",
+  "height": 512,
+  "latency_ms": 44834,
+  "limitations": [
+    "image_conditioning_disabled"
+  ],
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "negative_prompt": "modern buildings, modern vehicles, contemporary clothing, captions, logos, watermarks, low resolution, blurry faces, distorted anatomy.",
+  "parameters": {
+    "batch_size": 1,
+    "draft_mode": true,
+    "guidance_scale": 7.5,
+    "num_inference_steps": 10,
+    "reference_style_fidelity": 0.5
+  },
+  "prompt": "Ethiopian people celebrate together on a beautiful mountain ridge after the historic events at Adwa. A traditional green, yellow, and red Ethiopian flag rises against the mountainous horizon. Faces express happiness, pride, and relief as warm golden sunlight illuminates the scene., Photorealistic cinematic historical scene in the Ethiopian highlands in 1896, joyful Ethiopian people gathered together celebrating their historic achievement, traditional white shamma garments, a green yellow red Ethiopian flag raised proudly against a majestic mountain horizon, warm golden sunlight, emotional expressions of happiness and national pride, beautiful natural atmosphere, historically inspired documentary photography., Photorealistic late-19th-century Ethiopian historical documentary, authentic Ethiopian architecture and traditional clothing, cinematic highland landscapes, warm golden sunlight, earthy colors, natural human expressions, dignified historical atmosphere, realistic documentary photography., Maintain visual consistency across all six scenes. Use historically inspired late-19th-century Ethiopian clothing, traditional woven shamma garments, authentic highland landscapes, period-appropriate architecture, and consistent character appearances. Avoid modern objects and contemporary visual elements., Ethiopian people: Ethiopian men and women in traditional white woven shamma clothing, representing the unity and determination of the Ethiopian people in 1896.",
+  "provider": "local-sd15",
+  "reference_style_fidelity": 0.5,
+  "requested_conditioning_mode": "none",
+  "resolved_characters": [
+    "ethiopian_fighters"
+  ],
+  "revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "seed": 42,
+  "selected_reference_id": "character:ethiopian_fighters",
+  "selected_reference_path": "/Users/ante/Documents/ai-content-generation/heritage-short/pipeline-data-local-test/cache/artifacts/character.ethiopian_fighters.prepare_reference_sheet/d381090997707192a44e4d1b2c39baf14b93d96164c52ce7efb62c842f9e86c6/character_ethiopian_fighters_reference_sheet.png",
+  "selected_reference_sha256": "536333d876ef4a01759ed7aa3b9487da5011d0d6aa8617cb49aa9c0e1214cdd8",
+  "selected_reference_type": "character",
+  "shot_id": "shot_005",
+  "style_reference_image": "/Users/ante/Documents/ai-content-generation/heritage-short/pipeline-data-local-test/cache/artifacts/global.prepare_reference_sheet/445c6ac2945901efe699d6a272ec03699bbd0d87a69f0ab4debd3badbe5c195e/style_reference_sheet.png",
+  "width": 512
+}

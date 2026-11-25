@@ -1,0 +1,20 @@
+{
+  "audio_format": "wav",
+  "audio_path": "/Users/ante/Documents/ai-content-generation/heritage-short/pipeline-data-local-test/tmp/workflow/run_5c6e21d9f20c46f59a7df542b1567bd8/global.select_music_candidate/attempt_1_bc840671118646e48be608171644c23d/selected_music.wav",
+  "candidate_id": "cand_01",
+  "channels": 1,
+  "duration_sec": 60.0,
+  "fingerprint": "f27230596633021aba1b48a80bfe369ac0edb050de61cb1b16bacbda83353f33",
+  "limitations": [
+    "bundled_royalty_free_loop_not_ai_music"
+  ],
+  "model": "bundled-royalty-free-v1",
+  "project_id": "adwa_victory_60s",
+  "provider": "local-bundled",
+  "reason": null,
+  "revision": "offline",
+  "sample_rate": 22050,
+  "seed": 42,
+  "selection_mode": "deterministic_default_first_valid",
+  "source_audio_path": "/Users/ante/Documents/ai-content-generation/heritage-short/pipeline-data-local-test/cache/artifacts/global.generate_music_candidates/59b70093f4982d4972f2f8a2ffbdbabde60974e7d9964cd3dcb5d4533c42e915/candidates/cand_01.wav"
+}

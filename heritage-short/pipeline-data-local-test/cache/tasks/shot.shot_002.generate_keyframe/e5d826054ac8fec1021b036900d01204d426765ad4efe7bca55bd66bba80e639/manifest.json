@@ -1,0 +1,70 @@
+{
+  "created_at": "2026-11-25T15:45:22.614345+00:00",
+  "fingerprint": "e5d826054ac8fec1021b036900d01204d426765ad4efe7bca55bd66bba80e639",
+  "fingerprint_input": {
+    "generation_parameters": {
+      "aspect_ratio": "512:512",
+      "conditioning_fallback": "fail",
+      "conditioning_mode": "none",
+      "conditioning_version": "none",
+      "default_negative_prompt": null,
+      "default_seed": 42,
+      "draft_mode": true,
+      "guidance_scale": 7.5,
+      "height": 512,
+      "num_inference_steps": 10,
+      "reference_style_fidelity": 0.5,
+      "width": 512
+    },
+    "provider_config": {
+      "device": "auto",
+      "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+      "provider": "local-sd15",
+      "revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14"
+    },
+    "relevant_inputs": {
+      "characters": [],
+      "continuity_notes": "Maintain visual consistency across all six scenes. Use historically inspired late-19th-century Ethiopian clothing, traditional woven shamma garments, authentic highland landscapes, period-appropriate architecture, and consistent character appearances. Avoid modern objects and contemporary visual elements.",
+      "image_prompt": "Photorealistic historical documentary scene of a distant late-19th-century Italian expedition in northern Ethiopia, tiny human silhouettes moving along a remote mountain ridge, rugged Ethiopian highlands, dusty natural mountain path, dramatic golden morning light, wide cinematic composition, historically inspired 1896 uniforms, realistic atmospheric perspective.",
+      "negative_prompt": "modern uniforms, modern vehicles, modern buildings, contemporary objects, captions, logos, watermarks, low resolution, blurry image, distorted anatomy.",
+      "reference_assets": [],
+      "shot_id": "shot_002",
+      "visual_description": "A distant view of a late-19th-century Italian expedition moving across a rugged northern Ethiopian mountain pass. Small historical figures appear along a distant ridge beneath a dramatic morning sky. The composition emphasizes the scale of the landscape and the uncertainty facing Ethiopia.",
+      "visual_style": "Photorealistic late-19th-century Ethiopian historical documentary, authentic Ethiopian architecture and traditional clothing, cinematic highland landscapes, warm golden sunlight, earthy colors, natural human expressions, dignified historical atmosphere, realistic documentary photography."
+    },
+    "seed": 42,
+    "shot_id": "shot_002",
+    "stage": "generate_keyframe",
+    "task_id": "shot.shot_002.generate_keyframe",
+    "task_version": "v1",
+    "tool_versions": {
+      "python": "3.12.16",
+      "workflow_fingerprint": "v1"
+    },
+    "upstream_artifact_hashes": {
+      "global.prepare_reference_sheet": "dd066dcc168505586b4e80b2f76628f60a552fc3386fcbe476a9d729b770d73f"
+    }
+  },
+  "input_summary": {
+    "provider": "local-sd15",
+    "shot_id": "shot_002",
+    "stage": "generate_keyframe",
+    "task_id": "shot.shot_002.generate_keyframe"
+  },
+  "output_artifacts": [
+    {
+      "path": "/Users/ante/Documents/ai-content-generation/heritage-short/pipeline-data-local-test/cache/artifacts/shot.shot_002.generate_keyframe/e5d826054ac8fec1021b036900d01204d426765ad4efe7bca55bd66bba80e639/shot_002_keyframe.png",
+      "sha256": "4193bbc96189a05dbf305b98a12c10f76bcf7560fcd9cacbe995ef1ae21d3ab5",
+      "size_bytes": 455541
+    },
+    {
+      "path": "/Users/ante/Documents/ai-content-generation/heritage-short/pipeline-data-local-test/cache/artifacts/shot.shot_002.generate_keyframe/e5d826054ac8fec1021b036900d01204d426765ad4efe7bca55bd66bba80e639/shot_002_keyframe.metadata.json",
+      "sha256": "49817e987d13954c9a67967bba39182ed2ddf21b3daeba4ddfacdc688ef0284e",
+      "size_bytes": 3154
+    }
+  ],
+  "output_bundle_hash": "e19a5dc3c95e895515cc57f62cd5dbb4a4f705f8d5a0df4ceb023a9d921ca72e",
+  "shot_id": "shot_002",
+  "stage": "generate_keyframe",
+  "task_id": "shot.shot_002.generate_keyframe"
+}

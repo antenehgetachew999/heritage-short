@@ -6,9 +6,15 @@ from pathlib import Path
 from typing import Any
 
 from heritage_short.application.build_plan import PlanBuilder
+from heritage_short.application.ports.repositories import RunWorkspacePaths
 from heritage_short.application.ports.workflow_engine import (
     WorkflowDagPlan,
     WorkflowDryRunPlan,
+    WorkflowDryRunRequest,
+    WorkflowExecutionRequest,
+    WorkflowExecutionResult,
+    WorkflowInvalidationRequest,
+    WorkflowInvalidationResult,
     WorkflowTask,
     WorkflowTaskCacheDecision,
 )
@@ -17,8 +23,7 @@ from heritage_short.domain.models import ArtifactMetadata, RunManifest, Storyboa
 
 @dataclass
 class FakeRunRepository:
-    runs_dir: Path
-    drafts_dir: Path = Path("pipeline-data/drafts")
+    base_dir: Path
 
     def create_plan_manifest(self, storyboard_path: Path, schema_version: str) -> RunManifest:
         return RunManifest(
@@ -37,8 +42,25 @@ class FakeRunRepository:
             schema_version=schema_version,
         )
 
+    def get_manifest_path(self, run_id: str) -> Path:
+        return self.base_dir / run_id / "manifest.json"
+
     def write_manifest(self, manifest: RunManifest) -> Path:
-        return self.runs_dir / manifest.run_id / "manifest.json"
+        return self.get_manifest_path(manifest.run_id)
+
+    def prepare_run_workspace(self, run_id: str) -> RunWorkspacePaths:
+        run_dir = self.base_dir / run_id
+        return RunWorkspacePaths(
+            narration_dir=run_dir / "narration",
+            subtitles_dir=run_dir / "subtitles",
+            output_dir=run_dir / "outputs",
+            visuals_dir=run_dir / "visuals",
+            music_dir=run_dir / "music",
+        )
+
+    def write_run_summary(self, run_id: str, summary: dict[str, Any]) -> Path:
+        del summary
+        return self.base_dir / run_id / "run_summary.json"
 
     def persist_storyboard_draft(
         self,
@@ -88,7 +110,12 @@ class FakeWorkflowEngine:
             )
         )
 
-    def build_dry_run(self, storyboard: Storyboard) -> WorkflowDryRunPlan:
+    def build_dry_run(
+        self,
+        storyboard: Storyboard,
+        request: WorkflowDryRunRequest | None = None,
+    ) -> WorkflowDryRunPlan:
+        del request
         dag = self.build_plan(storyboard)
         decisions = (
             WorkflowTaskCacheDecision(
@@ -101,6 +128,21 @@ class FakeWorkflowEngine:
             ),
         )
         return WorkflowDryRunPlan(dag=dag, decisions=decisions)
+
+    def execute(self, request: WorkflowExecutionRequest) -> WorkflowExecutionResult:
+        return WorkflowExecutionResult(
+            run_id=request.run_id or "exec_test",
+            status="succeeded",
+            task_results=(),
+        )
+
+    def invalidate(self, request: WorkflowInvalidationRequest) -> WorkflowInvalidationResult:
+        del request
+        return WorkflowInvalidationResult(
+            invalidated_task_ids=(),
+            removed_cache_entries=0,
+            removed_artifact_paths=(),
+        )
 
 
 def _storyboard() -> Storyboard:
@@ -161,7 +203,7 @@ def _storyboard() -> Storyboard:
 
 
 def test_plan_builder_uses_repository_ports() -> None:
-    run_repo = FakeRunRepository(runs_dir=Path("pipeline-data/runs"))
+    run_repo = FakeRunRepository(base_dir=Path("pipeline-data/runs"))
     artifact_repo = FakeArtifactRepository()
     workflow_engine = FakeWorkflowEngine()
     planner = PlanBuilder(

@@ -1,0 +1,55 @@
+{
+  "created_at": "2026-11-25T15:39:05.886703+00:00",
+  "fingerprint": "011f1ea843a733fcb1a4dd1ce2ccf7da8066ffbd9e051bcabe3da75aec8a5946",
+  "fingerprint_input": {
+    "generation_parameters": {},
+    "provider_config": {
+      "model": "unconfigured",
+      "provider": "unconfigured"
+    },
+    "relevant_inputs": {
+      "schema_version": "1.0",
+      "sequence": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "shot_ids": [
+        "shot_001",
+        "shot_002",
+        "shot_003",
+        "shot_004",
+        "shot_005",
+        "shot_006"
+      ]
+    },
+    "seed": null,
+    "shot_id": null,
+    "stage": "validate_storyboard",
+    "task_id": "global.validate_storyboard",
+    "task_version": "v1",
+    "tool_versions": {
+      "python": "3.12.16",
+      "workflow_fingerprint": "v1"
+    },
+    "upstream_artifact_hashes": {}
+  },
+  "input_summary": {
+    "stage": "validate_storyboard",
+    "task_id": "global.validate_storyboard"
+  },
+  "output_artifacts": [
+    {
+      "path": "/Users/ante/Documents/ai-content-generation/heritage-short/pipeline-data-local-test/cache/artifacts/global.validate_storyboard/011f1ea843a733fcb1a4dd1ce2ccf7da8066ffbd9e051bcabe3da75aec8a5946/storyboard_validated.json",
+      "sha256": "bd179f102180c8a75023a457c8eb2fc417e193fa3c6ae239c3d5e3d0cef71b8a",
+      "size_bytes": 42
+    }
+  ],
+  "output_bundle_hash": "7fd07863034ec41f14ba134da8caee9236655ecee1e864eff4dd00418254db22",
+  "shot_id": null,
+  "stage": "validate_storyboard",
+  "task_id": "global.validate_storyboard"
+}

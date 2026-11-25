@@ -1,0 +1,31 @@
+{
+  "ai_generated_disclosure": "AI-generated visual interpretation; not an archival or historical photograph.",
+  "character_description": "Dignified Ethiopian empress in historically inspired late-19th-century royal garments and an elegant traditional shawl.",
+  "character_id": "taytu_betul",
+  "character_name": "Empress Taytu Betul",
+  "conditioning_applied": false,
+  "conditioning_mode": "text_prompt_only",
+  "cost_basis": "local-compute",
+  "device": "mps",
+  "fingerprint": "6170d45300b54ea5e6e96fd4a36cd7e56d413c9b0951f7a440ea3bdbd579ce8f",
+  "height": 512,
+  "latency_ms": 104832,
+  "limitations": [],
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "parameters": {
+    "batch_size": 1,
+    "draft_mode": true,
+    "guidance_scale": 7.5,
+    "num_inference_steps": 10,
+    "reference_style_fidelity": 0.5
+  },
+  "prompt": "character reference sheet, Empress Taytu Betul, Dignified Ethiopian empress in historically inspired late-19th-century royal garments and an elegant traditional shawl., clear portrait and full-body proportions, neutral background, consistent appearance",
+  "provider": "local-sd15",
+  "reference_id": "character:taytu_betul",
+  "reference_kind": "character",
+  "revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "seed": 42,
+  "status": "generated",
+  "user_reference_asset": null,
+  "width": 512
+}

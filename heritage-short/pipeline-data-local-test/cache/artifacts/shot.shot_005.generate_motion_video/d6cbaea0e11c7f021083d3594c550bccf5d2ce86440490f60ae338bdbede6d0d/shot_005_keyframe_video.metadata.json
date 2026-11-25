@@ -1,0 +1,40 @@
+{
+  "ai_generated_disclosure": "AI-generated visual interpretation; not an archival or historical photograph.",
+  "cost_basis": "local-cpu-free",
+  "device": "cpu",
+  "duration_sec": 10.0,
+  "fingerprint": "d6cbaea0e11c7f021083d3594c550bccf5d2ce86440490f60ae338bdbede6d0d",
+  "fps": 30.0,
+  "height": 512,
+  "keyframe_image": "/Users/ante/Documents/ai-content-generation/heritage-short/pipeline-data-local-test/cache/artifacts/shot.shot_005.generate_keyframe/eb4c9bb4c7132d12c6be9661cb80e5626617944392b26589c2e1546a4e471e04/shot_005_keyframe.png",
+  "latency_ms": 811,
+  "limitations": [
+    "cinematic_2d_motion_not_ai_video"
+  ],
+  "model": "ffmpeg-cinematic-v1",
+  "motion_prompt": "Slow upward cinematic camera movement from the celebrating people toward the raised Ethiopian flag. The flag moves naturally in the mountain breeze. Golden sunlight gradually illuminates the gathering. Gentle realistic human movement and an emotional cinematic ending.",
+  "negative_prompt": "modern buildings, modern vehicles, contemporary clothing, captions, logos, watermarks, low resolution, blurry faces, distorted anatomy.",
+  "parameters": {
+    "actual_duration_sec": 10.0,
+    "camera_motion": "zoom_in",
+    "codec": "h264",
+    "fade_duration_sec": 0.0,
+    "fps": 30,
+    "frame_count": 300,
+    "motion_prompt": "Slow upward cinematic camera movement from the celebrating people toward the raised Ethiopian flag. The flag moves naturally in the mountain breeze. Golden sunlight gradually illuminates the gathering. Gentle realistic human movement and an emotional cinematic ending.",
+    "requested_duration_sec": 10.0
+  },
+  "prompt": "Photorealistic cinematic historical scene in the Ethiopian highlands in 1896, joyful Ethiopian people gathered together celebrating their historic achievement, traditional white shamma garments, a green yellow red Ethiopian flag raised proudly against a majestic mountain horizon, warm golden sunlight, emotional expressions of happiness and national pride, beautiful natural atmosphere, historically inspired documentary photography.",
+  "provider": "local-ffmpeg",
+  "revision": "offline",
+  "seed": 42,
+  "shot_id": "shot_005",
+  "validated_video": {
+    "codec": "h264",
+    "duration_sec": 10.0,
+    "fps": 30.0,
+    "height": 512,
+    "width": 512
+  },
+  "width": 512
+}

@@ -1,0 +1,41 @@
+    def _validate_handler(self, context: WorkflowTaskContext) -> WorkflowTaskOutput:
+        report = context.staging_dir / "storyboard_validated.json"
+        report.write_text(
+            json.dumps(
+                {
+                    "schema_version": context.storyboard.schema_version,
+                    "shot_count": len(context.storyboard.shots),
+                },
+                sort_keys=True,
+            ),
+            encoding="utf-8",
+        )
+        return WorkflowTaskOutput(output_paths=(report,))
+
+    def _run_with_workflow_engine(
+        self,
+        storyboard: Storyboard,
+        handlers: dict[str, WorkflowTaskHandler],
+        effective_stages: Sequence[str],
+        target_shots: Sequence[str] | None,
+        force: bool,
+        force_task_ids: Sequence[str],
+        resume_run_id: str | None,
+    ) -> KeyframeRunOutput:
+        try:
+            result: WorkflowExecutionResult = self.workflow_engine.execute(
+                WorkflowExecutionRequest(
+                    storyboard=storyboard,
+                    task_handlers=handlers,
+                    max_concurrency=1,
+                    target_stages=effective_stages,
+                    target_shots=target_shots,
+                    force=force,
+                    force_task_ids=force_task_ids,
+                    resume_run_id=resume_run_id,
+                )
+            )
+        finally:
+            self.image_generator.release()
+
+        generated_images: dict[str, str] = {}

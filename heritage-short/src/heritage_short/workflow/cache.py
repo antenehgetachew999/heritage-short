@@ -3,6 +3,10 @@ from __future__ import annotations
 import hashlib
 import json
 import os
+import shutil
+import threading
+from collections.abc import Iterator
+from contextlib import contextmanager
 from dataclasses import dataclass
 from datetime import UTC, datetime
 from pathlib import Path
@@ -11,7 +15,17 @@ from urllib.parse import quote
 from uuid import uuid4
 
 from heritage_short.application.ports.workflow_engine import WorkflowTask
+from heritage_short.application.ports.workflow_state import ConcurrentCacheAccessError
 from heritage_short.workflow.fingerprint import WorkflowFingerprintInput
+
+try:
+    import fcntl
+except ImportError:  # pragma: no cover
+    fcntl = None  # type: ignore[assignment]
+
+_CACHE_LOCKS_GUARD = threading.Lock()
+_CACHE_SHARED_COUNTS: dict[str, int] = {}
+_CACHE_EXCLUSIVE_ACTIVE: set[str] = set()
 
 
 @dataclass(frozen=True)
@@ -43,13 +57,152 @@ class WorkflowCacheDecision:
 
 class WorkflowCacheStore:
     def __init__(self, cache_root: Path) -> None:
-        self.cache_root = cache_root
+        self.cache_root = cache_root.resolve()
 
     def task_cache_dir(self, task_id: str) -> Path:
         return self.cache_root / self._task_dir_name(task_id)
 
     def fingerprint_cache_dir(self, task_id: str, fingerprint: str) -> Path:
         return self.task_cache_dir(task_id) / fingerprint
+
+    @contextmanager
+    def acquire_shared_lock(self) -> Iterator[None]:
+        """Acquire a non-exclusive shared cache lock for active workflow runs."""
+        key = str(self.cache_root)
+        with _CACHE_LOCKS_GUARD:
+            if key in _CACHE_EXCLUSIVE_ACTIVE:
+                raise ConcurrentCacheAccessError(
+                    "Global cache invalidation is currently in progress."
+                )
+            _CACHE_SHARED_COUNTS[key] = _CACHE_SHARED_COUNTS.get(key, 0) + 1
+
+        self.cache_root.mkdir(parents=True, exist_ok=True)
+        lock_path = self.cache_root / ".cache.lock"
+        lock_fd: int | None = None
+        try:
+            lock_fd = os.open(lock_path, os.O_CREAT | os.O_RDWR, 0o644)
+            if fcntl is not None:
+                try:
+                    fcntl.flock(lock_fd, fcntl.LOCK_SH | fcntl.LOCK_NB)
+                except BlockingIOError as exc:
+                    raise ConcurrentCacheAccessError(
+                        "Global cache invalidation is currently in progress in another process."
+                    ) from exc
+            yield
+        finally:
+            if lock_fd is not None:
+                if fcntl is not None:
+                    try:
+                        fcntl.flock(lock_fd, fcntl.LOCK_UN)
+                    except OSError:
+                        pass
+                try:
+                    os.close(lock_fd)
+                except OSError:
+                    pass
+            with _CACHE_LOCKS_GUARD:
+                count = _CACHE_SHARED_COUNTS.get(key, 1) - 1
+                if count <= 0:
+                    _CACHE_SHARED_COUNTS.pop(key, None)
+                else:
+                    _CACHE_SHARED_COUNTS[key] = count
+
+    @contextmanager
+    def acquire_exclusive_lock(self) -> Iterator[None]:
+        """Acquire an exclusive non-blocking lock for global cache invalidation."""
+        key = str(self.cache_root)
+        with _CACHE_LOCKS_GUARD:
+            if _CACHE_SHARED_COUNTS.get(key, 0) > 0 or key in _CACHE_EXCLUSIVE_ACTIVE:
+                raise ConcurrentCacheAccessError(
+                    "Cannot invalidate shared cache while workflow runs are active."
+                )
+            _CACHE_EXCLUSIVE_ACTIVE.add(key)
+
+        self.cache_root.mkdir(parents=True, exist_ok=True)
+        lock_path = self.cache_root / ".cache.lock"
+        lock_fd: int | None = None
+        try:
+            lock_fd = os.open(lock_path, os.O_CREAT | os.O_RDWR, 0o644)
+            if fcntl is not None:
+                try:
+                    fcntl.flock(lock_fd, fcntl.LOCK_EX | fcntl.LOCK_NB)
+                except BlockingIOError as exc:
+                    raise ConcurrentCacheAccessError(
+                        "Cannot invalidate shared cache while another process has an active run."
+                    ) from exc
+            yield
+        finally:
+            if lock_fd is not None:
+                if fcntl is not None:
+                    try:
+                        fcntl.flock(lock_fd, fcntl.LOCK_UN)
+                    except OSError:
+                        pass
+                try:
+                    os.close(lock_fd)
+                except OSError:
+                    pass
+            with _CACHE_LOCKS_GUARD:
+                _CACHE_EXCLUSIVE_ACTIVE.discard(key)
+
+    def invalidate_task(
+        self,
+        task_id: str,
+        artifacts_root: Path,
+        *,
+        fingerprint: str | None = None,
+    ) -> tuple[int, tuple[Path, ...]]:
+        """Remove managed cache manifests and artifacts for a task (or specific fingerprint)."""
+        managed_artifacts_root = artifacts_root.resolve()
+        safe_task = self._task_dir_name(task_id)
+        removed_entries = 0
+        removed_paths: list[Path] = []
+
+        if fingerprint is not None:
+            cache_targets = [self.fingerprint_cache_dir(task_id, fingerprint)]
+            artifact_targets = [managed_artifacts_root / safe_task / fingerprint]
+        else:
+            task_dir = self.task_cache_dir(task_id)
+            if task_dir.exists() and task_dir.is_dir():
+                cache_targets = [p for p in task_dir.iterdir() if p.is_dir()]
+            else:
+                cache_targets = []
+            artifact_targets = [managed_artifacts_root / safe_task]
+
+        for cache_target in cache_targets:
+            resolved_cache = cache_target.resolve()
+            if not resolved_cache.is_relative_to(self.cache_root):
+                raise ValueError(f"Refusing to invalidate path outside cache_root: {cache_target}")
+            if resolved_cache.exists():
+                shutil.rmtree(resolved_cache)
+                removed_entries += 1
+
+        if fingerprint is None:
+            task_dir = self.task_cache_dir(task_id).resolve()
+            if (
+                task_dir.is_relative_to(self.cache_root)
+                and task_dir.exists()
+                and not any(task_dir.iterdir())
+            ):
+                task_dir.rmdir()
+
+        for artifact_target in artifact_targets:
+            resolved_artifact = artifact_target.resolve()
+            if not resolved_artifact.is_relative_to(managed_artifacts_root):
+                raise ValueError(
+                    f"Refusing to remove artifact outside artifacts_root: {artifact_target}"
+                )
+            if resolved_artifact.exists():
+                if resolved_artifact.is_dir():
+                    for child in sorted(resolved_artifact.rglob("*")):
+                        if child.is_file():
+                            removed_paths.append(child)
+                    shutil.rmtree(resolved_artifact)
+                else:
+                    removed_paths.append(resolved_artifact)
+                    resolved_artifact.unlink()
+
+        return removed_entries, tuple(removed_paths)
 
     def write_manifest(
         self,
@@ -81,7 +234,12 @@ class WorkflowCacheStore:
         target_path = target_dir / "manifest.json"
 
         existing_manifest = self._read_manifest(target_path)
-        if existing_manifest is not None and self._validate_outputs(existing_manifest) is None:
+        if (
+            existing_manifest is not None
+            and existing_manifest.task_id == task.task_id
+            and existing_manifest.fingerprint == fingerprint
+            and self._validate_outputs(existing_manifest) is None
+        ):
             return target_path
 
         temp_path = target_dir / f"manifest.{uuid4().hex}.json.tmp"
@@ -89,7 +247,10 @@ class WorkflowCacheStore:
         temp_path.write_text(payload, encoding="utf-8")
 
         try:
-            os.link(temp_path, target_path)
+            if existing_manifest is None and not target_path.exists():
+                os.link(temp_path, target_path)
+            else:
+                temp_path.replace(target_path)
         except FileExistsError:
             pass
         except OSError:
@@ -288,8 +449,8 @@ class WorkflowCacheStore:
             "created_at": manifest.created_at,
         }
 
-    @staticmethod
-    def _validate_outputs(manifest: WorkflowCacheManifest) -> str | None:
+    @classmethod
+    def _validate_outputs(cls, manifest: WorkflowCacheManifest) -> str | None:
         if not manifest.output_artifacts:
             return "invalid_output_metadata"
         for artifact in manifest.output_artifacts:
@@ -302,6 +463,9 @@ class WorkflowCacheStore:
                 return "invalid_output_hash_mismatch"
             if len(content) != artifact.size_bytes:
                 return "invalid_output_size_mismatch"
+        expected_bundle_hash = cls._bundle_hash(manifest.output_artifacts)
+        if expected_bundle_hash != manifest.output_bundle_hash:
+            return "invalid_output_bundle_hash_mismatch"
         return None
 
     @staticmethod

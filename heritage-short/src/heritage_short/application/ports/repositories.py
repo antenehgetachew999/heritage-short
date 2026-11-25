@@ -1,22 +1,38 @@
 from __future__ import annotations
 
+from dataclasses import dataclass
 from pathlib import Path
-from typing import Protocol
+from typing import Any, Protocol
 
 from heritage_short.domain.models import ArtifactMetadata, RunManifest
 
 
-class RunRepositoryPort(Protocol):
-    runs_dir: Path
-    drafts_dir: Path
+@dataclass(frozen=True)
+class RunWorkspacePaths:
+    narration_dir: Path
+    subtitles_dir: Path
+    output_dir: Path
+    visuals_dir: Path
+    music_dir: Path
 
+
+class RunRepositoryPort(Protocol):
     def create_plan_manifest(self, storyboard_path: Path, schema_version: str) -> RunManifest:
         ...
 
     def create_run_manifest(self, storyboard_path: Path, schema_version: str) -> RunManifest:
         ...
 
+    def get_manifest_path(self, run_id: str) -> Path:
+        ...
+
     def write_manifest(self, manifest: RunManifest) -> Path:
+        ...
+
+    def prepare_run_workspace(self, run_id: str) -> RunWorkspacePaths:
+        ...
+
+    def write_run_summary(self, run_id: str, summary: dict[str, Any]) -> Path:
         ...
 
     def persist_storyboard_draft(

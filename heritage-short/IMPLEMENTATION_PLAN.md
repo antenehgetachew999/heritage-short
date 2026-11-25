@@ -175,6 +175,17 @@ Phase 1A output must include:
 
 ## Phase 2 — Visual generation
 
+### Current Increment Status
+- **Increment 1 (Completed):** `WorkflowEnginePort` (`application/ports/workflow_engine.py`) and `WorkflowDagBuilder` (`workflow/dag_builder.py`) wired into `PlanBuilder`.
+- **Increment 2 (Completed):** Task-scoped SHA-256 fingerprinting (`workflow/fingerprint.py`), immutable `WorkflowCacheStore` (`workflow/cache.py`), and dry-run cache explanations in `plan`.
+- **Increment 3 (Completed & Aligned):** `WorkflowExecutor` (`workflow/executor.py`) with bounded concurrency (`default=2`, configurable via `Settings.workflow_max_concurrency`), retry/backoff/`Retry-After` (`workflow/retry.py`), isolated staging, atomic publication, cache self-healing, `prepare_reference_sheet` DAG alignment, reference-asset content hashing, and `RunRepositoryPort` boundary cleanup.
+- **Increment 4 (Completed):** Persistent `FilesystemWorkflowStateStore`, `JsonlWorkflowEventSink`, resume/recovery preserving `run_id`, stage/shot targeting, target expansion on resume, `--force`, global cache invalidation, and targeted/resumed dry-run explanations.
+- **Still Image Generation (Completed):** `ImageGeneratorPort`, `MockImageGenerator`, `StableDiffusion15ImageGenerator` (`stable-diffusion-v1-5/stable-diffusion-v1-5` @ `451f4fe16113bff5a5d2269ed5ad43b0592e9a14`), `GenerateKeyframesUseCase`, `generate-keyframes` CLI, and `film --with-keyframes` integration.
+- **Reference-Sheet Generation & Conditioning (Completed):** `global.prepare_reference_sheet` (style sheet) and per-character `character.<id>.prepare_reference_sheet` tasks, `PrepareReferenceSheetTaskHandler`, `domain/references.py` shot-character resolution, selective invalidation per character/style, `--stage prepare_reference_sheet` / `--character` / `--style-reference` CLI options, optional Reference-AdaIN conditioning in `StableDiffusion15ImageGenerator` (disabled by default via `image_conditioning_mode="none"`; `reference_adain` mode with `text_only`/`fail` fallback), and honest per-shot conditioning reporting in keyframe metadata.
+- **Deterministic Video Animation Baseline & fal.ai I2V Adapter (Implemented; Live Run Pending):** `VideoGeneratorPort`, `MockVideoGenerator` (default offline FFmpeg Ken Burns zoom/pan fallback; `motion_prompt` carried in metadata only), `FalVideoGenerator` (`fal-ai/wan-i2v` Queue REST API via `HERITAGE_SHORT_VIDEO_PROVIDER=fal` and `HERITAGE_SHORT_VIDEO_API_KEY`/`FAL_KEY`; `480p` draft `$0.20/video`, `720p` final `$0.40/video`, requires prepaid fal.ai credits), `validate_video_file` FFmpeg/ffprobe validation before publication, `GenerateMotionVideoTaskHandler`, `GenerateVideosUseCase`, `generate-videos` CLI, and mixed-input assembly fallback (`video -> keyframe -> black placeholder`). Tested with mocked HTTP; live fal.ai generation has not yet been executed.
+- **Music Generation & Candidate Selection Baseline & fal.ai ACE-Step Adapter (Implemented; Live Run Pending):** `MusicGeneratorPort`, `MockMusicGenerator` (default offline stdlib PCM WAV synthesizer), `FalMusicGenerator` (`fal-ai/ace-step` Queue REST API via `HERITAGE_SHORT_MUSIC_PROVIDER=fal` and `HERITAGE_SHORT_MUSIC_API_KEY`/`FAL_KEY`; published price `$0.0002/sec`, incurs fal.ai charges when run), FFmpeg/ffprobe audio validation (`validate_audio_file_ffmpeg`), `MusicSelectionStorePort` / `FilesystemMusicSelectionStore`, `GenerateMusicUseCase` (`generate_music_candidates`, `select_music_candidate`), `generate-music` / `list-music` / `select-music` CLI commands (e.g., `HERITAGE_SHORT_MUSIC_PROVIDER=fal FAL_KEY=... heritage-short generate-music <storyboard>` followed by `list-music` and `select-music`), `film --with-music` FFmpeg mixing (trim/loop, volume, fade-in/out, sidechain ducking), and selection-aware fingerprinting. Tested with mocked HTTP; live fal.ai generation remains unverified, and optional song mode (`CE-02`) remains unimplemented.
+- **Remaining Phase 2:** Real AI image-to-video generation, real AI music provider evaluation/approval (ACE-Step), and full Phase 3 multi-aspect assembly.
+
 ### Objectives
 - Generate real visual and music assets and integrate them into the film.
 
@@ -317,30 +328,19 @@ Phase 1A output must include:
 
 ---
 
-## Phase 5 — MCP integration (optional)
+## Phase 5 — MCP integration (optional; Implemented & Offline-Verified)
 
 ### Objectives
-- Expose safe MCP tools over existing use cases.
+- Expose safe MCP tools over existing use cases via stdio transport.
 
 ### Dependencies
-- Phase 3 complete (or later)
+- Phase 3 complete (or later); optional `mcp` extra (`pip install -e '.[mcp]'`). Core CLI remains usable without `mcp` installed.
 
-### Concrete tasks
-1. Add MCP optional dependency group and guarded startup.
-2. Implement narrow tool surface mapped to application use cases.
-3. Add workspace path confinement and input validation.
-4. Add structured status reporting for long-running operations.
-
-### Tests
-- contract tests proving parity with CLI use cases
-- tests for operation without MCP installed
-
-### Acceptance criteria
-- MCP can be disabled without affecting CLI pipeline
-- no arbitrary shell/file-system escape tools
-
-### Definition of done
-- optional MCP interface stable and documented
+### Implemented components
+- `src/heritage_short/interfaces/mcp/server.py` (`HeritageShortMcpToolkit`, `MCP_TOOL_SCHEMAS`, `create_mcp_server`, `run_stdio_server`, `resolve_workspace_path`)
+- `heritage-short mcp` guarded CLI command
+- Exposed tools: `validate_storyboard`, `plan_film`, `generate_shot`, `run_film`, `get_run_status`
+- Tests in `tests/unit/test_phase5_mcp.py` verifying tool schemas, workspace confinement, secret redaction, optional dependency isolation, and mocked SDK startup. Live external MCP client testing with `mcp` installed remains pending `pip install -e '.[mcp]'`.
 
 ---
 
@@ -377,6 +377,9 @@ Phase 1A output must include:
 
 ### Definition of done
 - optional local web interface documented and stable
+
+### Implementation status
+- Implemented as an optional `.[web]` interface (`src/heritage_short/interfaces/web/`) launched via `heritage-short web` (default `127.0.0.1:8000`), delegating to existing application use cases (`draft_generator`, `draft_approver`, `validator`, `planner`, `film_runner`, `export_runner`), enforcing CSRF, workspace/runtime path confinement, input size limits, secret redaction, and the human approval gate, with offline verification in `tests/unit/test_phase6_web.py`.
 
 ## 4. Provider selection gate (must precede adapter implementation)
 

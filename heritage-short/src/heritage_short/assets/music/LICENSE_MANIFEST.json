@@ -1,0 +1,113 @@
+{
+  "schema_version": "1.0.0",
+  "tracks": [
+    {
+      "track_id": "cinematic_ambient",
+      "filename": "cinematic_ambient.wav",
+      "title": "Horizon Pad (CC0)",
+      "category": "cinematic_ambient",
+      "moods": [
+        "ambient",
+        "cinematic",
+        "atmospheric",
+        "contemplative",
+        "epic"
+      ],
+      "styles": [
+        "cinematic",
+        "ambient",
+        "orchestral",
+        "soundscape"
+      ],
+      "source": "Heritage Short bundled CC0-1.0 original instrumental loops",
+      "license": "CC0-1.0",
+      "attribution_required": false,
+      "attribution_text": "Public domain dedication (CC0 1.0 Universal); no attribution required.",
+      "duration_sec": 8.0,
+      "sample_rate": 22050,
+      "channels": 1,
+      "sha256": "91e8ebcdf242fd65a152a6f5ac39afccf832ee25ed7fb1f84d141f87ee3fac98"
+    },
+    {
+      "track_id": "emotional_piano",
+      "filename": "emotional_piano.wav",
+      "title": "Hearth Memory (CC0)",
+      "category": "emotional_piano",
+      "moods": [
+        "emotional",
+        "warm",
+        "nostalgic",
+        "tender",
+        "heartfelt"
+      ],
+      "styles": [
+        "piano",
+        "acoustic",
+        "ballad",
+        "intimate"
+      ],
+      "source": "Heritage Short bundled CC0-1.0 original instrumental loops",
+      "license": "CC0-1.0",
+      "attribution_required": false,
+      "attribution_text": "Public domain dedication (CC0 1.0 Universal); no attribution required.",
+      "duration_sec": 8.0,
+      "sample_rate": 22050,
+      "channels": 1,
+      "sha256": "0c6e3550f54f9d2a357ab2c974c7fb84042f03964dfb78db070161f92997c3bc"
+    },
+    {
+      "track_id": "documentary",
+      "filename": "documentary.wav",
+      "title": "Chronicle Pulse (CC0)",
+      "category": "documentary",
+      "moods": [
+        "documentary",
+        "reflective",
+        "steady",
+        "narrative",
+        "curious"
+      ],
+      "styles": [
+        "documentary",
+        "minimal",
+        "acoustic",
+        "editorial"
+      ],
+      "source": "Heritage Short bundled CC0-1.0 original instrumental loops",
+      "license": "CC0-1.0",
+      "attribution_required": false,
+      "attribution_text": "Public domain dedication (CC0 1.0 Universal); no attribution required.",
+      "duration_sec": 8.0,
+      "sample_rate": 22050,
+      "channels": 1,
+      "sha256": "dcc5fb9746f0826f170bd66fcb893e92bdf94a63bfcf4bc1a914ee68af5cc0b0"
+    },
+    {
+      "track_id": "calm_historical",
+      "filename": "calm_historical.wav",
+      "title": "Old Courtyard (CC0)",
+      "category": "calm_historical",
+      "moods": [
+        "calm",
+        "historical",
+        "heritage",
+        "peaceful",
+        "gentle"
+      ],
+      "styles": [
+        "historical",
+        "folk",
+        "chamber",
+        "traditional"
+      ],
+      "source": "Heritage Short bundled CC0-1.0 original instrumental loops",
+      "license": "CC0-1.0",
+      "attribution_required": false,
+      "attribution_text": "Public domain dedication (CC0 1.0 Universal); no attribution required.",
+      "duration_sec": 8.0,
+      "sample_rate": 22050,
+      "channels": 1,
+      "sha256": "6cb896decfa69401b7c2ecdf9c8c865c59033840479ef7468658928e1942c6db"
+    }
+  ]
+}

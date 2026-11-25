@@ -1,0 +1,40 @@
+{
+  "ai_generated_disclosure": "AI-generated visual interpretation; not an archival or historical photograph.",
+  "cost_basis": "local-cpu-free",
+  "device": "cpu",
+  "duration_sec": 10.0,
+  "fingerprint": "abddab9a6a6136f08df14776bb672761179fa50b42187b79ae839a5a8db38f24",
+  "fps": 30.0,
+  "height": 512,
+  "keyframe_image": "/Users/ante/Documents/ai-content-generation/heritage-short/pipeline-data-local-test/cache/artifacts/shot.shot_004.generate_keyframe/befe75df6522e44788087e7ee7df40f550d130ed80211c4e42e1451a0241050a/shot_004_keyframe.png",
+  "latency_ms": 811,
+  "limitations": [
+    "cinematic_2d_motion_not_ai_video"
+  ],
+  "model": "ffmpeg-cinematic-v1",
+  "motion_prompt": "Wide cinematic camera movement across the Adwa mountain valley. Gradually reveal large groups of Ethiopian people gathered along the ridges. Traditional garments and banners move gently in the breeze. Slowly move the camera forward to emphasize the scale of the gathering and the beauty of the landscape.",
+  "negative_prompt": "modern buildings, modern vehicles, contemporary clothing, captions, logos, watermarks, low resolution, blurry image, distorted anatomy.",
+  "parameters": {
+    "actual_duration_sec": 10.0,
+    "camera_motion": "zoom_in",
+    "codec": "h264",
+    "fade_duration_sec": 0.0,
+    "fps": 30,
+    "frame_count": 300,
+    "motion_prompt": "Wide cinematic camera movement across the Adwa mountain valley. Gradually reveal large groups of Ethiopian people gathered along the ridges. Traditional garments and banners move gently in the breeze. Slowly move the camera forward to emphasize the scale of the gathering and the beauty of the landscape.",
+    "requested_duration_sec": 10.0
+  },
+  "prompt": "Photorealistic cinematic historical reconstruction of the Ethiopian highlands near Adwa on March 1, 1896, sweeping panoramic mountain valley, large gathering of Ethiopian people in traditional white shamma garments across distant ridges, historic Ethiopian banners moving in the morning breeze, golden sunlight breaking through soft clouds, majestic natural landscape, epic scale, historically inspired 19th-century documentary photography, highly detailed realistic scenery.",
+  "provider": "local-ffmpeg",
+  "revision": "offline",
+  "seed": 42,
+  "shot_id": "shot_004",
+  "validated_video": {
+    "codec": "h264",
+    "duration_sec": 10.0,
+    "fps": 30.0,
+    "height": 512,
+    "width": 512
+  },
+  "width": 512
+}

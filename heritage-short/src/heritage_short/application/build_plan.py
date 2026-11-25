@@ -6,7 +6,10 @@ from pathlib import Path
 from typing import Any
 
 from heritage_short.application.ports.repositories import ArtifactRepositoryPort, RunRepositoryPort
-from heritage_short.application.ports.workflow_engine import WorkflowEnginePort
+from heritage_short.application.ports.workflow_engine import (
+    WorkflowDryRunRequest,
+    WorkflowEnginePort,
+)
 from heritage_short.domain.models import ArtifactMetadata, Storyboard
 
 
@@ -23,6 +26,11 @@ class PlanOutput:
     run_manifest_path: Path
     planned_artifacts_path: Path
     created_at: str
+    forced_count: int = 0
+    excluded_count: int = 0
+    targets_count: int = 0
+    dependencies_count: int = 0
+    resume_rerun_count: int = 0
 
     def to_display_dict(self) -> dict[str, Any]:
         return {
@@ -33,6 +41,11 @@ class PlanOutput:
             "provider_calls": self.provider_calls,
             "cache_hits": self.cache_hits,
             "cache_misses": self.cache_misses,
+            "forced_count": self.forced_count,
+            "excluded_count": self.excluded_count,
+            "targets_count": self.targets_count,
+            "dependencies_count": self.dependencies_count,
+            "resume_rerun_count": self.resume_rerun_count,
             "task_cache_decisions": list(self.task_cache_decisions),
             "run_manifest_path": str(self.run_manifest_path),
             "planned_artifacts_path": str(self.planned_artifacts_path),
@@ -51,19 +64,24 @@ class PlanBuilder:
         self.artifact_repository = artifact_repository
         self.workflow_engine = workflow_engine
 
-    def build(self, storyboard: Storyboard, storyboard_path: Path) -> PlanOutput:
+    def build(
+        self,
+        storyboard: Storyboard,
+        storyboard_path: Path,
+        dry_run_request: WorkflowDryRunRequest | None = None,
+    ) -> PlanOutput:
+        dry_run = self.workflow_engine.build_dry_run(storyboard, request=dry_run_request)
         manifest = self.run_repository.create_plan_manifest(
             storyboard_path=storyboard_path,
             schema_version=storyboard.schema_version,
         )
 
         planned_artifacts = self._build_planned_artifacts(storyboard)
-        dry_run = self.workflow_engine.build_dry_run(storyboard)
         planned_path = self.artifact_repository.write_planned_artifacts(
             run_id=manifest.run_id,
             artifacts=planned_artifacts,
         )
-        manifest_path = self.run_repository.runs_dir / manifest.run_id / "manifest.json"
+        manifest_path = self.run_repository.get_manifest_path(manifest.run_id)
 
         decision_payload = tuple(
             {
@@ -73,6 +91,8 @@ class PlanBuilder:
                 "fingerprint": decision.fingerprint,
                 "cache_status": decision.cache_status,
                 "reason": decision.reason,
+                "inclusion": decision.inclusion,
+                "action": decision.action,
             }
             for decision in dry_run.decisions
         )
@@ -85,6 +105,11 @@ class PlanBuilder:
             provider_calls=0,
             cache_hits=dry_run.cache_hits,
             cache_misses=dry_run.cache_misses,
+            forced_count=dry_run.forced_count,
+            excluded_count=dry_run.excluded_count,
+            targets_count=dry_run.targets_count,
+            dependencies_count=dry_run.dependencies_count,
+            resume_rerun_count=dry_run.resume_rerun_count,
             task_cache_decisions=decision_payload,
             run_manifest_path=manifest_path,
             planned_artifacts_path=planned_path,

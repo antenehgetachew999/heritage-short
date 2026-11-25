@@ -1,0 +1,49 @@
+{
+  "ai_generated_disclosure": "AI-generated visual interpretation; not an archival or historical photograph.",
+  "character_reference_images": [
+    "/Users/ante/Documents/ai-content-generation/heritage-short/pipeline-data-local-test/cache/artifacts/character.menelik_ii.prepare_reference_sheet/59683aa9c7b5e559cd3702c0a515fb67ceb2d9e0251ae7c4c3c6dc47d25f50b9/character_menelik_ii_reference_sheet.png",
+    "/Users/ante/Documents/ai-content-generation/heritage-short/pipeline-data-local-test/cache/artifacts/character.taytu_betul.prepare_reference_sheet/6170d45300b54ea5e6e96fd4a36cd7e56d413c9b0951f7a440ea3bdbd579ce8f/character_taytu_betul_reference_sheet.png",
+    "/Users/ante/Documents/ai-content-generation/heritage-short/pipeline-data-local-test/cache/artifacts/character.ethiopian_fighters.prepare_reference_sheet/d381090997707192a44e4d1b2c39baf14b93d96164c52ce7efb62c842f9e86c6/character_ethiopian_fighters_reference_sheet.png"
+  ],
+  "conditioning_applied": false,
+  "conditioning_fallback": "fail",
+  "conditioning_mode": "text_prompt_only",
+  "conditioning_requested": false,
+  "cost_basis": "local-compute",
+  "device": "mps",
+  "fallback_reason": null,
+  "fingerprint": "f00a4bb20c733254232ad5a55cb042e660a251b2505c402fd6e2b227b19e1526",
+  "height": 512,
+  "latency_ms": 103922,
+  "limitations": [
+    "multi_character_conditioning_unsupported_using_primary_character",
+    "image_conditioning_disabled"
+  ],
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "negative_prompt": "modern suits, contemporary clothing, modern accessories, captions, logos, watermarks, low resolution, blurry faces, distorted anatomy.",
+  "parameters": {
+    "batch_size": 1,
+    "draft_mode": true,
+    "guidance_scale": 7.5,
+    "num_inference_steps": 10,
+    "reference_style_fidelity": 0.5
+  },
+  "prompt": "Emperor Menelik II and Empress Taytu Betul stand together on a sunlit Ethiopian highland ridge. Around them, Ethiopian leaders, elders, and community members gather in traditional clothing. Their expressions communicate confidence, dignity, solidarity, and shared purpose., Photorealistic cinematic historical reconstruction of Emperor Menelik II and Empress Taytu Betul standing together on a beautiful Ethiopian highland ridge in 1896, traditional Ethiopian royal robes, elegant woven shamma garments, gathered Ethiopian elders and community leaders, dignified expressions, authentic historical atmosphere, warm golden sunlight, detailed realistic faces, wide documentary photography., Photorealistic late-19th-century Ethiopian historical documentary, authentic Ethiopian architecture and traditional clothing, cinematic highland landscapes, warm golden sunlight, earthy colors, natural human expressions, dignified historical atmosphere, realistic documentary photography., Maintain visual consistency across all six scenes. Use historically inspired late-19th-century Ethiopian clothing, traditional woven shamma garments, authentic highland landscapes, period-appropriate architecture, and consistent character appearances. Avoid modern objects and contemporary visual elements., Emperor Menelik II: Dignified Ethiopian emperor in historically inspired late-19th-century royal robes, traditional cape, and royal headwear., Empress Taytu Betul: Dignified Ethiopian empress in historically inspired late-19th-century royal garments and an elegant traditional shawl., Ethiopian people: Ethiopian men and women in traditional white woven shamma clothing, representing the unity and determination of the Ethiopian people in 1896.",
+  "provider": "local-sd15",
+  "reference_style_fidelity": 0.5,
+  "requested_conditioning_mode": "none",
+  "resolved_characters": [
+    "menelik_ii",
+    "taytu_betul",
+    "ethiopian_fighters"
+  ],
+  "revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "seed": 42,
+  "selected_reference_id": "character:menelik_ii",
+  "selected_reference_path": "/Users/ante/Documents/ai-content-generation/heritage-short/pipeline-data-local-test/cache/artifacts/character.menelik_ii.prepare_reference_sheet/59683aa9c7b5e559cd3702c0a515fb67ceb2d9e0251ae7c4c3c6dc47d25f50b9/character_menelik_ii_reference_sheet.png",
+  "selected_reference_sha256": "03856af0a66101baf1132ea2b1cf508c32ef41966b432554175cf2041fefc73d",
+  "selected_reference_type": "character",
+  "shot_id": "shot_003",
+  "style_reference_image": "/Users/ante/Documents/ai-content-generation/heritage-short/pipeline-data-local-test/cache/artifacts/global.prepare_reference_sheet/445c6ac2945901efe699d6a272ec03699bbd0d87a69f0ab4debd3badbe5c195e/style_reference_sheet.png",
+  "width": 512
+}

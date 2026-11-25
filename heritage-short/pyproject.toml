@@ -24,13 +24,21 @@ dev = [
   "mypy==1.11.2",
   "ruff==0.6.9"
 ]
-mcp = []
-web = []
+mcp = ["mcp>=1.2.0"]
+web = ["fastapi>=0.115.0", "uvicorn>=0.32.0"]
 local-tts = [
   "torch>=2.4.0",
   "transformers>=4.46.0",
   "numpy>=1.26.0",
-  "kokoro>=0.9.4"
+  "kokoro>=0.9.4",
+  "uroman>=1.3.1"
+]
+local-image = [
+  "torch>=2.4.0",
+  "diffusers>=0.30.0",
+  "transformers>=4.46.0",
+  "accelerate>=0.34.0",
+  "pillow>=10.4.0"
 ]
 
 [project.scripts]
@@ -58,7 +66,18 @@ module = ["imageio_ffmpeg", "imageio_ffmpeg.*"]
 ignore_missing_imports = true
 
 [[tool.mypy.overrides]]
-module = ["torch", "torch.*", "transformers", "transformers.*", "numpy", "numpy.*", "kokoro", "kokoro.*"]
+module = [
+  "torch", "torch.*",
+  "transformers", "transformers.*",
+  "numpy", "numpy.*",
+  "kokoro", "kokoro.*",
+  "diffusers", "diffusers.*",
+  "PIL", "PIL.*",
+  "accelerate", "accelerate.*",
+  "mcp", "mcp.*",
+  "fastapi", "fastapi.*",
+  "uvicorn", "uvicorn.*",
+]
 ignore_missing_imports = true
 
 [tool.ruff]

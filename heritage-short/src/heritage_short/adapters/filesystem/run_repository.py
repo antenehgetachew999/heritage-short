@@ -7,6 +7,7 @@ from pathlib import Path
 from typing import Any, Literal, cast
 from uuid import uuid4
 
+from heritage_short.application.ports.repositories import RunWorkspacePaths
 from heritage_short.domain.models import RunManifest
 
 
@@ -32,12 +33,39 @@ class RunRepository:
             schema_version=schema_version,
         )
 
+    def get_manifest_path(self, run_id: str) -> Path:
+        return self.runs_dir / run_id / "manifest.json"
+
     def write_manifest(self, manifest: RunManifest) -> Path:
         run_dir = self.runs_dir / manifest.run_id
         run_dir.mkdir(parents=True, exist_ok=True)
         manifest_path = run_dir / "manifest.json"
         self._atomic_write_json(manifest_path, manifest.model_dump(mode="json"))
         return manifest_path
+
+    def prepare_run_workspace(self, run_id: str) -> RunWorkspacePaths:
+        run_dir = self.runs_dir / run_id
+        narration_dir = run_dir / "narration"
+        subtitles_dir = run_dir / "subtitles"
+        output_dir = run_dir / "outputs"
+        visuals_dir = run_dir / "visuals"
+        music_dir = run_dir / "music"
+        for directory in (narration_dir, subtitles_dir, output_dir, visuals_dir, music_dir):
+            directory.mkdir(parents=True, exist_ok=True)
+        return RunWorkspacePaths(
+            narration_dir=narration_dir,
+            subtitles_dir=subtitles_dir,
+            output_dir=output_dir,
+            visuals_dir=visuals_dir,
+            music_dir=music_dir,
+        )
+
+    def write_run_summary(self, run_id: str, summary: dict[str, Any]) -> Path:
+        run_dir = self.runs_dir / run_id
+        run_dir.mkdir(parents=True, exist_ok=True)
+        summary_path = run_dir / "run_summary.json"
+        self._atomic_write_json(summary_path, summary)
+        return summary_path
 
     def persist_storyboard_draft(
         self,

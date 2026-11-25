@@ -1,0 +1,40 @@
+{
+  "ai_generated_disclosure": "AI-generated visual interpretation; not an archival or historical photograph.",
+  "cost_basis": "local-cpu-free",
+  "device": "cpu",
+  "duration_sec": 10.0,
+  "fingerprint": "4295b1b2ca8aca63f660fd73cf29e00600ab511895b6ca9ab87216e7efb37b5c",
+  "fps": 30.0,
+  "height": 512,
+  "keyframe_image": "/Users/ante/Documents/ai-content-generation/heritage-short/pipeline-data-local-test/cache/artifacts/shot.shot_006.generate_keyframe/f1b91b6d936a7f08243aa731641f6456a3e1f3a959dddea9f45c44fb22319c0e/shot_006_keyframe.png",
+  "latency_ms": 825,
+  "limitations": [
+    "cinematic_2d_motion_not_ai_video"
+  ],
+  "model": "ffmpeg-cinematic-v1",
+  "motion_prompt": "Slow cinematic camera pullback from the Adwa Victory Memorial. Transition smoothly into a sweeping view of the Ethiopian highlands. Gradually fade toward a dark elegant title background with generous empty space for the closing text.",
+  "negative_prompt": "futuristic architecture, modern advertisements, captions, logos, watermarks, low resolution, blurry image, distorted architecture.",
+  "parameters": {
+    "actual_duration_sec": 10.0,
+    "camera_motion": "zoom_in",
+    "codec": "h264",
+    "fade_duration_sec": 0.0,
+    "fps": 30,
+    "frame_count": 300,
+    "motion_prompt": "Slow cinematic camera pullback from the Adwa Victory Memorial. Transition smoothly into a sweeping view of the Ethiopian highlands. Gradually fade toward a dark elegant title background with generous empty space for the closing text.",
+    "requested_duration_sec": 10.0
+  },
+  "prompt": "Photorealistic cinematic view of the Adwa Victory Memorial in Addis Ababa, Ethiopia, warm late-afternoon golden sunlight, beautiful architectural details, peaceful surroundings, distant Ethiopian highland landscape, elegant documentary photography, historically meaningful atmosphere, wide cinematic composition.",
+  "provider": "local-ffmpeg",
+  "revision": "offline",
+  "seed": 42,
+  "shot_id": "shot_006",
+  "validated_video": {
+    "codec": "h264",
+    "duration_sec": 10.0,
+    "fps": 30.0,
+    "height": 512,
+    "width": 512
+  },
+  "width": 512
+}

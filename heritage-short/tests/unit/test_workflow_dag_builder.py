@@ -29,10 +29,13 @@ def test_workflow_dag_builder_separates_visual_and_narration_dependencies(tmp_pa
     plan = builder.build_plan(storyboard)
     tasks = {task.task_id: task for task in plan.tasks}
 
+    ref_task = tasks["global.prepare_reference_sheet"]
     narration_task = tasks["shot.shot_002.generate_narration"]
     keyframe_task = tasks["shot.shot_002.generate_keyframe"]
     video_task = tasks["shot.shot_002.generate_motion_video"]
 
+    assert ref_task.dependencies == ("global.validate_storyboard",)
+    assert keyframe_task.dependencies == ("global.prepare_reference_sheet",)
     assert keyframe_task.task_id not in narration_task.dependencies
     assert video_task.dependencies == (keyframe_task.task_id,)
 

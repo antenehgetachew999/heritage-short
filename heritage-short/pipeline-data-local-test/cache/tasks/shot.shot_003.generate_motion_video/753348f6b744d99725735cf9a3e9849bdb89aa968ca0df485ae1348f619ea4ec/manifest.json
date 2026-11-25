@@ -1,0 +1,58 @@
+{
+  "created_at": "2026-11-25T15:50:00.615250+00:00",
+  "fingerprint": "753348f6b744d99725735cf9a3e9849bdb89aa968ca0df485ae1348f619ea4ec",
+  "fingerprint_input": {
+    "generation_parameters": {
+      "camera_motion": "",
+      "default_seed": 42,
+      "draft_mode": true,
+      "fade_duration_sec": 0.0,
+      "height": 512,
+      "width": 512
+    },
+    "provider_config": {
+      "model": "ffmpeg-cinematic-v1",
+      "provider": "local-ffmpeg",
+      "revision": "offline"
+    },
+    "relevant_inputs": {
+      "intended_duration_sec": 10.0,
+      "motion_prompt": "Begin with a slow cinematic camera push toward Menelik II and Taytu Betul. Gradually reveal the gathered Ethiopian leaders and community members. Subtle natural movements, gentle clothing movement in the breeze, confident expressions, smooth camera pan.",
+      "shot_id": "shot_003"
+    },
+    "seed": 42,
+    "shot_id": "shot_003",
+    "stage": "generate_motion_video",
+    "task_id": "shot.shot_003.generate_motion_video",
+    "task_version": "v1",
+    "tool_versions": {
+      "python": "3.12.16",
+      "workflow_fingerprint": "v1"
+    },
+    "upstream_artifact_hashes": {
+      "shot.shot_003.generate_keyframe": "c5b05f11a7b34f3be682f44afd3063f167ed7c697864af23ad3e681f75c52c23"
+    }
+  },
+  "input_summary": {
+    "provider": "local-ffmpeg",
+    "shot_id": "shot_003",
+    "stage": "generate_motion_video",
+    "task_id": "shot.shot_003.generate_motion_video"
+  },
+  "output_artifacts": [
+    {
+      "path": "/Users/ante/Documents/ai-content-generation/heritage-short/pipeline-data-local-test/cache/artifacts/shot.shot_003.generate_motion_video/753348f6b744d99725735cf9a3e9849bdb89aa968ca0df485ae1348f619ea4ec/shot_003_keyframe_video.mp4",
+      "sha256": "b08677392556a1e63b5655c0718b8c08b01db42a0fc1f5cb5ef263fe3174a382",
+      "size_bytes": 397992
+    },
+    {
+      "path": "/Users/ante/Documents/ai-content-generation/heritage-short/pipeline-data-local-test/cache/artifacts/shot.shot_003.generate_motion_video/753348f6b744d99725735cf9a3e9849bdb89aa968ca0df485ae1348f619ea4ec/shot_003_keyframe_video.metadata.json",
+      "sha256": "8a00d79e66f656209138f4805e5de86f79fc6c4b32e75579c00e1321311423a9",
+      "size_bytes": 2259
+    }
+  ],
+  "output_bundle_hash": "479ad57f015de99bf15fdb03d4328d501c97d7a74e3c95ad11fd66b7acfe5bfd",
+  "shot_id": "shot_003",
+  "stage": "generate_motion_video",
+  "task_id": "shot.shot_003.generate_motion_video"
+}

@@ -1,0 +1,58 @@
+{
+  "created_at": "2026-11-25T15:49:58.740332+00:00",
+  "fingerprint": "284640165a801761665c97cd8fd9cfbbf980ff37b00c88e4a91202918d41b2a7",
+  "fingerprint_input": {
+    "generation_parameters": {
+      "camera_motion": "",
+      "default_seed": 42,
+      "draft_mode": true,
+      "fade_duration_sec": 0.0,
+      "height": 512,
+      "width": 512
+    },
+    "provider_config": {
+      "model": "ffmpeg-cinematic-v1",
+      "provider": "local-ffmpeg",
+      "revision": "offline"
+    },
+    "relevant_inputs": {
+      "intended_duration_sec": 10.0,
+      "motion_prompt": "Slow lateral camera movement across the mountain landscape. Distant figures move gradually along the ridge while a light breeze moves dust across the path. Keep the figures small and the landscape dominant. Smooth natural cinematic movement.",
+      "shot_id": "shot_002"
+    },
+    "seed": 42,
+    "shot_id": "shot_002",
+    "stage": "generate_motion_video",
+    "task_id": "shot.shot_002.generate_motion_video",
+    "task_version": "v1",
+    "tool_versions": {
+      "python": "3.12.16",
+      "workflow_fingerprint": "v1"
+    },
+    "upstream_artifact_hashes": {
+      "shot.shot_002.generate_keyframe": "e19a5dc3c95e895515cc57f62cd5dbb4a4f705f8d5a0df4ceb023a9d921ca72e"
+    }
+  },
+  "input_summary": {
+    "provider": "local-ffmpeg",
+    "shot_id": "shot_002",
+    "stage": "generate_motion_video",
+    "task_id": "shot.shot_002.generate_motion_video"
+  },
+  "output_artifacts": [
+    {
+      "path": "/Users/ante/Documents/ai-content-generation/heritage-short/pipeline-data-local-test/cache/artifacts/shot.shot_002.generate_motion_video/284640165a801761665c97cd8fd9cfbbf980ff37b00c88e4a91202918d41b2a7/shot_002_keyframe_video.mp4",
+      "sha256": "b9ad23f23d79ef0dbd2a478f426f9e0bd97f7fd96d8ed96db1505b01ff2ba03c",
+      "size_bytes": 337812
+    },
+    {
+      "path": "/Users/ante/Documents/ai-content-generation/heritage-short/pipeline-data-local-test/cache/artifacts/shot.shot_002.generate_motion_video/284640165a801761665c97cd8fd9cfbbf980ff37b00c88e4a91202918d41b2a7/shot_002_keyframe_video.metadata.json",
+      "sha256": "133c820c93001b6e5634ee9191c0e5d3da075d22f00ba57376857d651b7f05fa",
+      "size_bytes": 2205
+    }
+  ],
+  "output_bundle_hash": "1f7822ab0d84e2efd69c7bbf3d38f0045a7ee96b771c8f40d10977ec8f8c7912",
+  "shot_id": "shot_002",
+  "stage": "generate_motion_video",
+  "task_id": "shot.shot_002.generate_motion_video"
+}

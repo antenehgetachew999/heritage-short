@@ -1,0 +1,62 @@
+{
+  "created_at": "2026-11-25T15:39:48.331283+00:00",
+  "fingerprint": "445c6ac2945901efe699d6a272ec03699bbd0d87a69f0ab4debd3badbe5c195e",
+  "fingerprint_input": {
+    "generation_parameters": {
+      "aspect_ratio": "512:512",
+      "default_negative_prompt": null,
+      "default_seed": 42,
+      "draft_mode": true,
+      "guidance_scale": 7.5,
+      "height": 512,
+      "num_inference_steps": 10,
+      "width": 512
+    },
+    "provider_config": {
+      "device": "auto",
+      "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+      "provider": "local-sd15",
+      "revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14"
+    },
+    "relevant_inputs": {
+      "continuity_notes": "Maintain visual consistency across all six scenes. Use historically inspired late-19th-century Ethiopian clothing, traditional woven shamma garments, authentic highland landscapes, period-appropriate architecture, and consistent character appearances. Avoid modern objects and contemporary visual elements.",
+      "reference_id": "style:global",
+      "reference_kind": "style",
+      "visual_style": "Photorealistic late-19th-century Ethiopian historical documentary, authentic Ethiopian architecture and traditional clothing, cinematic highland landscapes, warm golden sunlight, earthy colors, natural human expressions, dignified historical atmosphere, realistic documentary photography."
+    },
+    "seed": 42,
+    "shot_id": null,
+    "stage": "prepare_reference_sheet",
+    "task_id": "global.prepare_reference_sheet",
+    "task_version": "v1",
+    "tool_versions": {
+      "python": "3.12.16",
+      "workflow_fingerprint": "v1"
+    },
+    "upstream_artifact_hashes": {
+      "global.validate_storyboard": "7fd07863034ec41f14ba134da8caee9236655ecee1e864eff4dd00418254db22"
+    }
+  },
+  "input_summary": {
+    "provider": "local-sd15",
+    "reference_id": "style:global",
+    "stage": "prepare_reference_sheet",
+    "task_id": "global.prepare_reference_sheet"
+  },
+  "output_artifacts": [
+    {
+      "path": "/Users/ante/Documents/ai-content-generation/heritage-short/pipeline-data-local-test/cache/artifacts/global.prepare_reference_sheet/445c6ac2945901efe699d6a272ec03699bbd0d87a69f0ab4debd3badbe5c195e/style_reference_sheet.png",
+      "sha256": "cbb1f1ecfff6fee5e6d79c98f7828ff652a735e95e420b2b7c9802a3d1c4b978",
+      "size_bytes": 547440
+    },
+    {
+      "path": "/Users/ante/Documents/ai-content-generation/heritage-short/pipeline-data-local-test/cache/artifacts/global.prepare_reference_sheet/445c6ac2945901efe699d6a272ec03699bbd0d87a69f0ab4debd3badbe5c195e/style_reference_sheet.metadata.json",
+      "sha256": "b0de49d415b49651ec09e2255b16c71ebcfc737c998c0b3158b8f9f0c298c928",
+      "size_bytes": 2070
+    }
+  ],
+  "output_bundle_hash": "dd066dcc168505586b4e80b2f76628f60a552fc3386fcbe476a9d729b770d73f",
+  "shot_id": null,
+  "stage": "prepare_reference_sheet",
+  "task_id": "global.prepare_reference_sheet"
+}

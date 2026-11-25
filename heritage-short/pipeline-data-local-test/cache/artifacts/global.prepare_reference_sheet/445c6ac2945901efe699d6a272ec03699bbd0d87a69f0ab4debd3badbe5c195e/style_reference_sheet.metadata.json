@@ -1,0 +1,27 @@
+{
+  "ai_generated_disclosure": "AI-generated visual interpretation; not an archival or historical photograph.",
+  "continuity_notes": "Maintain visual consistency across all six scenes. Use historically inspired late-19th-century Ethiopian clothing, traditional woven shamma garments, authentic highland landscapes, period-appropriate architecture, and consistent character appearances. Avoid modern objects and contemporary visual elements.",
+  "cost_basis": "local-compute",
+  "device": "mps",
+  "fingerprint": "445c6ac2945901efe699d6a272ec03699bbd0d87a69f0ab4debd3badbe5c195e",
+  "height": 512,
+  "latency_ms": 16914,
+  "limitations": [],
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "parameters": {
+    "batch_size": 1,
+    "draft_mode": true,
+    "guidance_scale": 7.5,
+    "num_inference_steps": 10,
+    "reference_style_fidelity": 0.5
+  },
+  "prompt": "visual style reference sheet, Photorealistic late-19th-century Ethiopian historical documentary, authentic Ethiopian architecture and traditional clothing, cinematic highland landscapes, warm golden sunlight, earthy colors, natural human expressions, dignified historical atmosphere, realistic documentary photography., Maintain visual consistency across all six scenes. Use historically inspired late-19th-century Ethiopian clothing, traditional woven shamma garments, authentic highland landscapes, period-appropriate architecture, and consistent character appearances. Avoid modern objects and contemporary visual elements., consistent color palette, lighting, and atmosphere",
+  "provider": "local-sd15",
+  "reference_id": "style:global",
+  "reference_kind": "style",
+  "revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "seed": 42,
+  "status": "generated",
+  "visual_style": "Photorealistic late-19th-century Ethiopian historical documentary, authentic Ethiopian architecture and traditional clothing, cinematic highland landscapes, warm golden sunlight, earthy colors, natural human expressions, dignified historical atmosphere, realistic documentary photography.",
+  "width": 512
+}

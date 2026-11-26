@@ -1,5 +1,5 @@
 {
-  "created_at": "2026-11-25T15:43:26.090999+00:00",
+  "created_at": "2026-11-26T13:28:50.717216+00:00",
   "fingerprint": "f5d35b5268def2f9ff3fa9725e1e9e94a71e23b55e867bef8d854d4c4ad3ce8d",
   "fingerprint_input": {
     "generation_parameters": {},
@@ -32,7 +32,7 @@
     }
   },
   "input_summary": {
-    "duration_sec": 7.376,
+    "duration_sec": 7.648,
     "shot_id": "shot_001",
     "stage": "generate_narration",
     "task_id": "shot.shot_001.generate_narration"
@@ -40,16 +40,16 @@
   "output_artifacts": [
     {
       "path": "/Users/ante/Documents/ai-content-generation/heritage-short/pipeline-data-local-test/cache/artifacts/shot.shot_001.generate_narration/f5d35b5268def2f9ff3fa9725e1e9e94a71e23b55e867bef8d854d4c4ad3ce8d/001_shot_001.wav",
-      "sha256": "9494b025e281e8b118d618e53c200e0f2f0425cbd71a5c200b5bcaf477c7b9c9",
-      "size_bytes": 236076
+      "sha256": "5a7ac8331b27deff4150cdd2c368ec048c8eb973b4a2a02de0c30fc112b0bc92",
+      "size_bytes": 244780
     },
     {
       "path": "/Users/ante/Documents/ai-content-generation/heritage-short/pipeline-data-local-test/cache/artifacts/shot.shot_001.generate_narration/f5d35b5268def2f9ff3fa9725e1e9e94a71e23b55e867bef8d854d4c4ad3ce8d/shot_001_narration.json",
-      "sha256": "c4f9cabe0b056a3bcd131e0697ca8953bdf2668c403e9df837514547e54390e2",
-      "size_bytes": 298
+      "sha256": "d1c8776e93d81bec77313dc0ed931fea10f9cc4ed6b96dafe984c9a3e0157e18",
+      "size_bytes": 957
     }
   ],
-  "output_bundle_hash": "0939f4188d318115cd3e68f3b901157458e9cb8e4746d27a09f51e3022fda750",
+  "output_bundle_hash": "7b34313a5fd91d69be29e35099b3a072bf3f24c1fc1146e5cd526bdf67c15345",
   "shot_id": "shot_001",
   "stage": "generate_narration",
   "task_id": "shot.shot_001.generate_narration"

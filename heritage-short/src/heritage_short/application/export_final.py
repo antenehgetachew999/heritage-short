@@ -3,6 +3,7 @@ from __future__ import annotations
 import hashlib
 import json
 import platform
+import time
 import wave
 from collections.abc import Callable
 from dataclasses import dataclass, field
@@ -49,7 +50,7 @@ from heritage_short.ports.video_generator import ValidatedVideoMetadata, VideoGe
 
 @dataclass(frozen=True)
 class FinalExportDefaults:
-    audio_target_lufs: float = -16.0
+    audio_target_lufs: float = -14.0
     audio_max_true_peak_dbtp: float = -1.0
     audio_loudness_tolerance_lu: float = 2.0
     framing_mode: str = "crop"
@@ -155,6 +156,13 @@ class GenerateNarrationTaskHandler:
         if shot is None:
             raise PermanentTaskError(f"Shot '{shot_id}' not found in storyboard")
 
+        language = context.storyboard.narration.language
+        describe = getattr(self.speech_generator, "model_for_language", None)
+        try:
+            tts_model = describe(language) if callable(describe) else None
+        except Exception:
+            tts_model = None
+        started = time.perf_counter()
         segments = self.speech_generator.synthesize_batch(
             requests=[
                 SpeechRequest(
@@ -169,10 +177,22 @@ class GenerateNarrationTaskHandler:
         )
         seg = segments[0]
         meta_path = context.staging_dir / f"{shot.shot_id}_narration.json"
+        latency_ms = round((time.perf_counter() - started) * 1000, 1)
         meta_payload = {
             "shot_id": shot.shot_id,
             "audio_path": str(seg.audio_path),
             "duration_sec": seg.duration_sec,
+            "provider": type(self.speech_generator).__name__,
+            "model": tts_model or type(self.speech_generator).__name__,
+            "parameters": {
+                "language": language,
+                "voice": context.storyboard.narration.voice,
+                "style_instructions": context.storyboard.narration.style_instructions,
+                "text_chars": len(shot.narration_text),
+            },
+            "seed": None,
+            "latency_ms": latency_ms,
+            "cost_usd": 0.0,
         }
         meta_path.write_text(json.dumps(meta_payload, indent=2, sort_keys=True), encoding="utf-8")
         return WorkflowTaskOutput(

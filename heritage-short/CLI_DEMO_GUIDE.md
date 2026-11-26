@@ -79,7 +79,7 @@ heritage-short export-final tests/fixtures/storyboard_valid.json
 
 *(Note: `export-final` enforces strict broadcast subtitle linting (`max 42 chars/line`, `max 20 CPS`), so the example above uses the export-ready fixture `tests/fixtures/storyboard_valid.json` unless you shorten/wrap `narration_text` in your draft.)*
 
-- **What happens:** `film` synthesizes mock narration, writes `english.srt`, mixes ducked background music, and renders `radio_cut.mp4`. `export-final` runs the full DAG through two-pass loudness mastering (`-16 LUFS` target, `-1 dBTP` ceiling), subtitle linting, and dual-format MP4 encoding.
+- **What happens:** `film` synthesizes mock narration, writes `english.srt`, mixes ducked background music, and renders `radio_cut.mp4`. `export-final` runs the full DAG through two-pass loudness mastering (`-14 LUFS` target, `-1 dBTP` ceiling), subtitle linting, and dual-format MP4 encoding.
 - **Expected output:**
   - Preview: `radio_cut.mp4`, `english.srt`, `manifest.json`, and `run_summary.json` under `/tmp/heritage_demo/pipeline-data/runs/<run_id>/`
   - Final release: `final_16_9.mp4`, `final_9_16.mp4`, `narration_music_mastered.wav`, and `release_manifest.json` under `/tmp/heritage_demo/pipeline-data/cache/artifacts/global.assemble_final/<fingerprint>/`

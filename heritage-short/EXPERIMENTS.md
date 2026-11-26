@@ -27,10 +27,10 @@ Ten `hypothesis -> change -> result` iterations recorded during the development 
 - **Change:** Updated `build_cinematic_filter_chain()` in `cinematic_video_generator.py` to supersample `4×` (capped at `3840px`, else `2×`) before `zoompan`.
 - **Result:** Confirmed in `test_local_demo_providers.py` (`5 passed`) across all 7 camera motions (`zoom_in`, `zoom_out`, `pan_left`, `pan_right`, `pan_up`, `pan_down`, `static`) for portrait and landscape inputs.
 
-### EXP-06: Two-pass EBU R128 loudness mastering (`-16 LUFS`, `-1 dBTP`)
-- **Hypothesis:** Measuring actual mix loudness in pass 1 and applying linear `loudnorm` + `alimiter` in pass 2 hits `-16 LUFS ± 2 LU` without clipping.
-- **Change:** Implemented `_master_and_validate_audio()` in `final_assembler.py` with post-mastering verification.
-- **Result:** Confirmed in `export-final` runs (e.g. `measured_integrated_lufs: -14.95`, `measured_true_peak_dbtp: -13.75`, `passed: true`).
+### EXP-06: Two-pass EBU R128 loudness mastering (`-14 LUFS`, `-1 dBTP`)
+- **Hypothesis:** Measuring actual mix loudness in pass 1 and applying linear `loudnorm` + `alimiter` in pass 2 hits `-14 LUFS ± 2 LU` without clipping.
+- **Change:** Implemented `_master_and_validate_audio()` in `final_assembler.py` with post-mastering verification, and updated default `audio_target_lufs` from `-16.0` to `-14.0` to match the brief.
+- **Result:** Confirmed in `runs.jsonl` (`run_ceaa9647b79441bb838cd721c61d91d7`): `target_lufs: -14.0`, `measured_integrated_lufs: -14.22`, `measured_true_peak_dbtp: -3.0`, `measured_lra: 4.2`, `passed: true`.
 
 ### EXP-07: Scaling FFmpeg `subtitles` `force_style` to `libass` `PlayResY=288`
 - **Hypothesis:** Rescaling `FontSize` and margins to `libass`'s virtual `384x288` coordinate space fixes oversized burned-in SRT subtitles.
@@ -51,3 +51,8 @@ Ten `hypothesis -> change -> result` iterations recorded during the development 
 - **Hypothesis:** Bundling 4 small CC0-1.0 WAV tracks (~1.4 MB total) plus a pure-Python procedural synth/MIDI generator provides reliable offline music without FluidSynth/SoundFont setup.
 - **Change:** Implemented `LocalBundledMusicGenerator` (`LICENSE_MANIFEST.json`) and `LocalProceduralMusicGenerator` in `soundtrack_provider.py`.
 - **Result:** Confirmed in `test_local_demo_providers.py` (`5 passed`): full `export-final` completes offline in seconds with `$0.00` cost.
+
+### EXP-11: Per-call `model_call` logging, cost, and latency in `runs.jsonl`
+- **Hypothesis:** Emitting one structured `event: "model_call"` record per executed task attempt (and none on cache hits) makes `runs.jsonl` self-auditable for model IDs, seeds, parameters, latency, wall time, and cost.
+- **Change:** Added `JsonlWorkflowEventSink.emit_record()`, timed handler execution in `WorkflowExecutor._execute_task()`, added `LocalSpeechGenerator.model_for_language()`, and enriched narration metadata in `export_final.py`.
+- **Result:** Confirmed in `test_model_call_logging.py` and in `runs.jsonl` (`run_ceaa9647b79441bb838cd721c61d91d7`, 32 `model_call` lines with `model`, `parameters`, `seed`, `latency_ms`, `wall_ms`, and `cost_usd: 0.0`).

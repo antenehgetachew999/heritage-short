@@ -1,5 +1,5 @@
 {
-  "created_at": "2026-11-25T15:43:07.772394+00:00",
+  "created_at": "2026-11-26T13:16:42.123653+00:00",
   "fingerprint": "59b70093f4982d4972f2f8a2ffbdbabde60974e7d9964cd3dcb5d4533c42e915",
   "fingerprint_input": {
     "generation_parameters": {
@@ -95,11 +95,11 @@
     },
     {
       "path": "/Users/ante/Documents/ai-content-generation/heritage-short/pipeline-data-local-test/cache/artifacts/global.generate_music_candidates/59b70093f4982d4972f2f8a2ffbdbabde60974e7d9964cd3dcb5d4533c42e915/music_candidates.json",
-      "sha256": "9027c3f2a7c3a154f21e45302651b5e9540a6e1edec6f83c8f71c0b2f32ea342",
+      "sha256": "10c9c6f418cecf15a1ceb5cf4e73b900d805261fa147890a516cf157b55b5044",
       "size_bytes": 5009
     }
   ],
-  "output_bundle_hash": "eb04128f1628b883c722f4233517229fe7e787df1838597c8bf4d58b2ec6e6f2",
+  "output_bundle_hash": "66af6fef2f5d1f6a4a1f8ca46b9b2ea0d272cb26f59db614cee6fc69ce702bb3",
   "shot_id": null,
   "stage": "generate_music_candidates",
   "task_id": "global.generate_music_candidates"

@@ -1,5 +1,16 @@
 {
-  "audio_path": "/Users/ante/Documents/ai-content-generation/heritage-short/pipeline-data-local-test/tmp/workflow/run_5c6e21d9f20c46f59a7df542b1567bd8/shot.shot_005.generate_narration/attempt_1_ccd4aa3ddd2148638a74afcb54ff54a4/001_shot_005.wav",
-  "duration_sec": 4.976,
+  "audio_path": "/Users/ante/Documents/ai-content-generation/heritage-short/pipeline-data-local-test/tmp/workflow/run_ceaa9647b79441bb838cd721c61d91d7/shot.shot_005.generate_narration/attempt_1_ad93bc37783c46509bcf0ca5773717a9/001_shot_005.wav",
+  "cost_usd": 0.0,
+  "duration_sec": 4.832,
+  "latency_ms": 3686.4,
+  "model": "facebook/mms-tts-amh",
+  "parameters": {
+    "language": "am",
+    "style_instructions": "Natural Ethiopian Amharic documentary narration. Use a warm, deep, authoritative voice with clear pronunciation, moderate pacing, emotional expression, and deliberate pauses. Begin reflectively, become more powerful during the historical turning point, sound triumphant during the victory, and finish with an emotional and memorable delivery. Fit the complete narration naturally within the 60-second film.",
+    "text_chars": 28,
+    "voice": "voice_1"
+  },
+  "provider": "LocalSpeechGenerator",
+  "seed": null,
   "shot_id": "shot_005"
 }

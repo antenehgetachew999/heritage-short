@@ -1,5 +1,5 @@
 {
-  "created_at": "2026-11-25T15:42:30.288623+00:00",
+  "created_at": "2026-11-26T13:15:16.774044+00:00",
   "fingerprint": "6170d45300b54ea5e6e96fd4a36cd7e56d413c9b0951f7a440ea3bdbd579ce8f",
   "fingerprint_input": {
     "generation_parameters": {
@@ -54,11 +54,11 @@
     },
     {
       "path": "/Users/ante/Documents/ai-content-generation/heritage-short/pipeline-data-local-test/cache/artifacts/character.taytu_betul.prepare_reference_sheet/6170d45300b54ea5e6e96fd4a36cd7e56d413c9b0951f7a440ea3bdbd579ce8f/character_taytu_betul_reference_sheet.metadata.json",
-      "sha256": "22a39ffb600d5cc89a42543f8072de3efcd895224b7f1b157b77ab4cd1d6f5c9",
-      "size_bytes": 1350
+      "sha256": "cd87c243b1540ecbb153eb98e07c31d5fb477b7787add6b2017d27773250b853",
+      "size_bytes": 1349
     }
   ],
-  "output_bundle_hash": "7c7e10d6e9988aec943c62141a3cc32a68f1f2393c85f7d8b81635f821ab8107",
+  "output_bundle_hash": "07a60fbb062b305a295003b2d4a2d0bffc8d9c0894f06f94a02aa07f6d6170ca",
   "shot_id": null,
   "stage": "prepare_reference_sheet",
   "task_id": "character.taytu_betul.prepare_reference_sheet"

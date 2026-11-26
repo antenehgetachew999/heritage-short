@@ -9,7 +9,7 @@
   "device": "mps",
   "fingerprint": "6170d45300b54ea5e6e96fd4a36cd7e56d413c9b0951f7a440ea3bdbd579ce8f",
   "height": 512,
-  "latency_ms": 104832,
+  "latency_ms": 20290,
   "limitations": [],
   "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
   "parameters": {

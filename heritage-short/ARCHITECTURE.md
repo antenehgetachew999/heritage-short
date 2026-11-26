@@ -134,7 +134,7 @@ Provider APIs / FFmpeg / Filesystem
 
 ## 9. Standards and conventions
 
-- Audio defaults (configurable): -16 LUFS integrated, -1 dBTP max true peak, measured/reported.
+- Audio defaults (configurable): -14 LUFS integrated, -1 dBTP max true peak, measured/reported.
 - Subtitles defaults (configurable): SRT source, English burn-in, max 2 lines, ~42 chars/line, 15–20 CPS, safe-area aware for 9:16 and 16:9.
 - Human-only benchmark quality scoring with blinded reviewers (>=5); operational metrics reported separately.
 
@@ -1604,7 +1604,7 @@ Must follow [SPEC.md](SPEC.md) invalidation requirements exactly:
 FFmpeg is the deterministic assembly engine.
 
 Audio defaults (configurable):
-- integrated loudness target: -16 LUFS
+- integrated loudness target: -14 LUFS
 - max true peak: -1 dBTP
 - measure and report achieved values
 

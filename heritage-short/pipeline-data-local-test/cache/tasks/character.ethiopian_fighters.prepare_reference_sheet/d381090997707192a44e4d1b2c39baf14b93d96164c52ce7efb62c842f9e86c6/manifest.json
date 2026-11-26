@@ -1,5 +1,5 @@
 {
-  "created_at": "2026-11-25T15:43:06.927219+00:00",
+  "created_at": "2026-11-26T13:16:41.128776+00:00",
   "fingerprint": "d381090997707192a44e4d1b2c39baf14b93d96164c52ce7efb62c842f9e86c6",
   "fingerprint_input": {
     "generation_parameters": {
@@ -54,11 +54,11 @@
     },
     {
       "path": "/Users/ante/Documents/ai-content-generation/heritage-short/pipeline-data-local-test/cache/artifacts/character.ethiopian_fighters.prepare_reference_sheet/d381090997707192a44e4d1b2c39baf14b93d96164c52ce7efb62c842f9e86c6/character_ethiopian_fighters_reference_sheet.metadata.json",
-      "sha256": "e20f4b085b89cabf1d79da5b1528f15e5f2cfd81b0a4aff812e6ec2aec215e6d",
+      "sha256": "42fc2ed0fcb8e7091d28cdec70c9eb044bcf0ad7c157afb8dd5d55c1628a9061",
       "size_bytes": 1401
     }
   ],
-  "output_bundle_hash": "56fde5b61f2d0164eaf23d575c85bff94064e6b7c3a5cb70b4424502c2367024",
+  "output_bundle_hash": "a15135e88d69eee5954b21ea78ec9f56e8c4cee656a0eb1646b2e7d24c17a51f",
   "shot_id": null,
   "stage": "prepare_reference_sheet",
   "task_id": "character.ethiopian_fighters.prepare_reference_sheet"

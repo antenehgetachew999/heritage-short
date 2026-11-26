@@ -67,6 +67,11 @@ class LocalSpeechGenerator(SpeechGeneratorPort):
             segments.append(segment)
         return segments
 
+    def model_for_language(self, language: str) -> str:
+        """Model id used for a narration language (logged as the model of each TTS call)."""
+        engine = self._select_engine(language)
+        return str(getattr(engine, "model_id", type(engine).__name__))
+
     def _select_engine(self, language: str) -> LocalSpeechEngine:
         normalized = language.lower().strip()
         if normalized.startswith("am"):

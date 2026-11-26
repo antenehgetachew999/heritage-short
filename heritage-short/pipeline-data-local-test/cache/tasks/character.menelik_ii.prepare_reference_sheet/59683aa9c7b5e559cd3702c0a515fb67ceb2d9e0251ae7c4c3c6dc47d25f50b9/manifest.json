@@ -1,5 +1,5 @@
 {
-  "created_at": "2026-11-25T15:40:45.402146+00:00",
+  "created_at": "2026-11-26T13:14:56.449033+00:00",
   "fingerprint": "59683aa9c7b5e559cd3702c0a515fb67ceb2d9e0251ae7c4c3c6dc47d25f50b9",
   "fingerprint_input": {
     "generation_parameters": {
@@ -54,11 +54,11 @@
     },
     {
       "path": "/Users/ante/Documents/ai-content-generation/heritage-short/pipeline-data-local-test/cache/artifacts/character.menelik_ii.prepare_reference_sheet/59683aa9c7b5e559cd3702c0a515fb67ceb2d9e0251ae7c4c3c6dc47d25f50b9/character_menelik_ii_reference_sheet.metadata.json",
-      "sha256": "19e3929c0f631160d614677be3605df3de9aaa287da9f9586f4ec2e3138b079c",
+      "sha256": "3fe8adea199be3e6c11773f65e850c87734f229418fe29b91cd419362db98967",
       "size_bytes": 1349
     }
   ],
-  "output_bundle_hash": "1b2fad2cf43f31cfb8cdeeb0f398614f9c54710ca6a3e2f6bb8fa340e1779362",
+  "output_bundle_hash": "3e93b8bc91d1047ea533ec93298db5b442783e27a9f62fb7a2ab3b87fdd40076",
   "shot_id": null,
   "stage": "prepare_reference_sheet",
   "task_id": "character.menelik_ii.prepare_reference_sheet"

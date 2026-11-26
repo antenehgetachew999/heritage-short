@@ -67,6 +67,39 @@ def _get_publication_lock(cache_root: Path, task_id: str, fingerprint: str) -> t
         return lock
 
 
+_MODEL_CALL_FIELDS = (
+    "provider",
+    "model",
+    "model_id",
+    "revision",
+    "device",
+    "seed",
+    "parameters",
+    "width",
+    "height",
+    "fps",
+    "duration_sec",
+    "latency_ms",
+    "cost_basis",
+    "cost_usd",
+)
+
+
+def _cost_from_basis(cost_basis: object) -> float | None:
+    """Best-effort USD figure from an adapter's cost_basis; local providers report 0."""
+    if isinstance(cost_basis, dict):
+        for key in ("cost_usd", "estimated_cost_usd", "usd"):
+            value = cost_basis.get(key)
+            if isinstance(value, int | float):
+                return float(value)
+        return None
+    if isinstance(cost_basis, str) and cost_basis.lower().startswith(("local", "not-applicable")):
+        return 0.0
+    if cost_basis is None:
+        return 0.0  # deterministic in-process step (validation, subtitles, FFmpeg assembly)
+    return None  # hosted/estimated basis: see COSTS.md for the list-price equivalent
+
+
 @dataclass(frozen=True)
 class _PreparedTask:
     fp_result: WorkflowFingerprintResult
@@ -970,7 +1003,35 @@ class WorkflowExecutor(WorkflowEnginePort):
                 upstream_hashes=upstream_hashes,
             )
             try:
-                task_output = handler(context)
+                call_started = time.perf_counter()
+                try:
+                    task_output = handler(context)
+                except Exception as exc:
+                    self._emit_model_call(
+                        run_id=run_id,
+                        task=task,
+                        attempt=attempt,
+                        fingerprint=fp_result.fingerprint,
+                        wall_ms=(time.perf_counter() - call_started) * 1000,
+                        metadata={},
+                        status="failed",
+                        error=str(exc),
+                        event_lock=event_lock,
+                        warnings=warnings,
+                    )
+                    raise
+                self._emit_model_call(
+                    run_id=run_id,
+                    task=task,
+                    attempt=attempt,
+                    fingerprint=fp_result.fingerprint,
+                    wall_ms=(time.perf_counter() - call_started) * 1000,
+                    metadata=task_output.metadata,
+                    status="succeeded",
+                    error=None,
+                    event_lock=event_lock,
+                    warnings=warnings,
+                )
                 validated_paths = self._validate_task_outputs(task_output, attempt_staging)
                 return self._publish_and_cache(
                     task=task,
@@ -1198,6 +1259,54 @@ class WorkflowExecutor(WorkflowEnginePort):
             error_category=error_category,
             reason=reason,
         )
+
+    def _emit_model_call(
+        self,
+        *,
+        run_id: str,
+        task: WorkflowTask,
+        attempt: int,
+        fingerprint: str,
+        wall_ms: float,
+        metadata: dict[str, object],
+        status: str,
+        error: str | None,
+        event_lock: threading.Lock,
+        warnings: list[str],
+    ) -> None:
+        """Write one `model_call` line per handler invocation (model, params, seed, latency, cost).
+
+        Cache hits never reach this method, so every `model_call` line is real work.
+        """
+        sink = self.event_sink
+        emit_record = getattr(sink, "emit_record", None)
+        if not callable(emit_record):
+            return
+        record: dict[str, object] = {
+            "event": "model_call",
+            "run_id": run_id,
+            "task_id": task.task_id,
+            "stage": task.stage,
+            "shot_id": task.shot_id,
+            "attempt": attempt,
+            "fingerprint": fingerprint,
+            "status": status,
+            "error": error,
+            "wall_ms": round(wall_ms, 1),
+        }
+        for key in _MODEL_CALL_FIELDS:
+            if key in metadata:
+                record[key] = metadata[key]
+        record.setdefault("latency_ms", record["wall_ms"])
+        if "model" not in record and "model_id" in record:
+            record["model"] = record["model_id"]
+        if "cost_usd" not in record:
+            record["cost_usd"] = _cost_from_basis(metadata.get("cost_basis"))
+        with event_lock:
+            try:
+                emit_record(record)
+            except Exception as exc:
+                warnings.append(f"event_sink_error:{exc}")
 
     def _emit_event(
         self,

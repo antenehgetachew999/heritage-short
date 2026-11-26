@@ -1,5 +1,5 @@
 {
-  "created_at": "2026-11-25T15:39:48.331283+00:00",
+  "created_at": "2026-11-26T13:14:30.484393+00:00",
   "fingerprint": "445c6ac2945901efe699d6a272ec03699bbd0d87a69f0ab4debd3badbe5c195e",
   "fingerprint_input": {
     "generation_parameters": {
@@ -51,11 +51,11 @@
     },
     {
       "path": "/Users/ante/Documents/ai-content-generation/heritage-short/pipeline-data-local-test/cache/artifacts/global.prepare_reference_sheet/445c6ac2945901efe699d6a272ec03699bbd0d87a69f0ab4debd3badbe5c195e/style_reference_sheet.metadata.json",
-      "sha256": "b0de49d415b49651ec09e2255b16c71ebcfc737c998c0b3158b8f9f0c298c928",
+      "sha256": "1a4683ce60bce909b07bda3f727b5aa4259b15c0212fd9fd185d9a266c62101d",
       "size_bytes": 2070
     }
   ],
-  "output_bundle_hash": "dd066dcc168505586b4e80b2f76628f60a552fc3386fcbe476a9d729b770d73f",
+  "output_bundle_hash": "d1a56f69a010b6274f4dbd783a44cef7e2fc3c7e2fc9538dd0935ae00c439d8c",
   "shot_id": null,
   "stage": "prepare_reference_sheet",
   "task_id": "global.prepare_reference_sheet"

@@ -91,7 +91,7 @@ This file records architecture and planning decisions aligned with [SPEC.md](SPE
 ## ADR-008 — Audio standards
 
 - **Status:** Accepted
-- **Decision:** Default targets are -16 LUFS integrated and -1 dBTP max true peak.
+- **Decision:** Default targets are -14 LUFS integrated (updated from -16 LUFS to match brief) and -1 dBTP max true peak.
 - **Constraint:** Targets remain configurable and measured values must be reported.
 
 ## ADR-009 — Subtitle standards

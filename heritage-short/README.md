@@ -2,6 +2,29 @@
 
 Local-first, spec-driven AI short-film studio implementing a modular monolith with hexagonal (ports-and-adapters) boundaries and a dependency-aware DAG workflow engine.
 
+## Quick start: one command builds the film
+
+The film is defined entirely by [`storyboard.json`](storyboard.json) (*Adwa: The Victory That Defended Freedom*, Amharic narration with English subtitles), validated against [`schema/storyboard.schema.json`](schema/storyboard.schema.json) before every run.
+
+```bash
+git clone <this repo> && cd heritage-short
+make setup-local   # Python 3.12 venv + local model support (MMS-TTS Amharic, SD 1.5); ffmpeg via imageio-ffmpeg
+make film          # validate storyboard.json -> reference sheets -> keyframes -> motion -> music -> narration -> assemble 9:16 + 16:9
+```
+
+- **Output:** both MP4s plus `release_manifest.json` under `pipeline-data/` (paths are printed at the end of the run).
+- **Cost:** `$0.00`. Everything runs locally; the first run downloads model weights (several GB) and the measured cold run took about 11.5 minutes on the author's Mac (see [COSTS.md](COSTS.md)).
+- **Re-runs are incremental:** edit one shot's `image_prompt` or `narration_text` in `storyboard.json`, run `make film` again, and only that shot's tasks regenerate. Everything else is a cache hit.
+- **Every model call is logged** to `runs.jsonl` as an `event: "model_call"` line (stage, shot, model, parameters, seed, latency, cost). Cache hits are logged as `workflow_task_cached` and produce no `model_call` line.
+- **Quick check without model downloads:** `make setup && make demo` (mock speech/images, same DAG, seconds).
+- **Radio cut (Phase 1 prototype):** `make radio-cut`.
+
+Useful log queries:
+
+```bash
+grep '"model_call"' runs.jsonl | python3 -c "import sys,json; [print(d['stage'], d.get('shot_id'), d.get('model'), d.get('seed'), d['latency_ms']) for d in map(json.loads, sys.stdin)]"
+```
+
 ## Current Implementation Status
 
 ### Implemented
@@ -9,7 +32,7 @@ Local-first, spec-driven AI short-film studio implementing a modular monolith wi
 - **Phase 0 — Foundation:** Packaging (`pyproject.toml`, pinned `requirements.txt` / `requirements-dev.txt`), JSON Schema (`schema/storyboard.schema.json`), Pydantic domain validation, `pydantic-settings` (`.env`) configuration, CLI foundation (`validate`, `plan`), filesystem run/artifact repositories, and append-only secret-redacting JSONL logging (`runs.jsonl`).
 - **Phase 1A & 1B — Storyboard Drafting & Radio Cut:** Offline mocked storyboard draft generation (`generate-draft`), human approval gate (`approve-draft`), deterministic mock speech, optional local language-routed TTS (`facebook/mms-tts-amh` with `uroman` and `hexgrad/Kokoro-82M`), English SRT subtitle writer, and FFmpeg radio-cut assembly (`film`).
 - **Phase 2 — DAG Workflow, Caching & Media Generation:** `WorkflowExecutor` (`graphlib.TopologicalSorter`) with SHA-256 task fingerprinting, immutable `WorkflowCacheStore`, bounded concurrency, exponential-backoff retries, resume (`--resume-run-id`), targeting (`--stage`, `--shot`, `--character`), `--force`, and invalidation. Includes SD 1.5 keyframes (`local`) with reference conditioning, motion video (`local` FFmpeg supersampled zoom/pan/static and `fal` `fal-ai/wan-i2v`), and instrumental music (`local` CC0 bundled tracks, `procedural` synth + MIDI, and `fal` `fal-ai/ace-step`) with candidate selection (`generate-music`, `list-music`, `select-music`).
-- **Phase 3 — Mastering & Dual-Aspect Export (`export-final`):** Per-shot narration/subtitle alignment, two-pass `-16 LUFS` / `-1 dBTP` loudness mastering, broadcast subtitle linting, `16:9` + `9:16` MP4 rendering with end cards, and portable `release_manifest.json`.
+- **Phase 3 — Mastering & Dual-Aspect Export (`export-final`):** Per-shot narration/subtitle alignment, two-pass `-14 LUFS` / `-1 dBTP` loudness mastering (configurable via `HERITAGE_SHORT_AUDIO_TARGET_LUFS`), broadcast subtitle linting, `16:9` + `9:16` MP4 rendering with end cards, and portable `release_manifest.json`.
 - **Phase 4 — Benchmarking & Blinded Human Review:** `benchmark-run`, `benchmark-review`, and `benchmark-report` with anonymized review packs and separate operational metrics.
 - **Phase 5 — Optional MCP Server (`heritage-short mcp`):** Local stdio Model Context Protocol server (`src/heritage_short/interfaces/mcp/server.py`) with workspace confinement and secret redaction.
 - **Phase 6 — Optional Local Web Studio (`heritage-short web`):** Local-only FastAPI/Uvicorn UI (`http://127.0.0.1:8000`) for story intake, storyboard preview/editing, draft approval, planning/cost estimates, background runs, and media previews.
@@ -73,7 +96,7 @@ For a quick 5-stage end-to-end walkthrough, see [CLI_DEMO_GUIDE.md](CLI_DEMO_GUI
 | `heritage-short list-music [storyboard]` | List persisted music candidates and active selection. |
 | `heritage-short select-music <storyboard> <candidate_id> [--reason "..."]` | Persist an explicit music candidate selection. |
 | `heritage-short film [storyboard] [--with-keyframes] [--with-videos] [--with-music] [--force-regen]` | Assemble playable `radio_cut.mp4` preview (enforces draft approval). |
-| `heritage-short export-final [storyboard] [--force] [--resume-run-id <id>]` | Master audio (`-16 LUFS`) and export `16:9` + `9:16` MP4s (enforces draft approval). |
+| `heritage-short export-final [storyboard] [--force] [--resume-run-id <id>]` | Master audio (`-14 LUFS`) and export `16:9` + `9:16` MP4s (enforces draft approval). |
 | `heritage-short benchmark-run [storyboard] [--stage ...] [--shot ...] [--seed 42]` | Run comparative benchmark and create blinded review pack. |
 | `heritage-short benchmark-review <benchmark_id> --reviewer <id> --scenario <id> --prefer <option\|tie> --comment "..."` | Record a blinded human reviewer preference. |
 | `heritage-short benchmark-report <benchmark_id> [--min-reviewers 5]` | Generate unblinded benchmark report and reviewer summary. |

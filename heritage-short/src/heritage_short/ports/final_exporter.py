@@ -26,7 +26,7 @@ class FinalExportRequest:
     end_card_text: str
     end_card_duration_sec: float = 3.0
     framing_mode: Literal["crop", "pad"] = "crop"
-    audio_target_lufs: float = -16.0
+    audio_target_lufs: float = -14.0
     audio_max_true_peak_dbtp: float = -1.0
     audio_loudness_tolerance_lu: float = 2.0
     shot_images: tuple[tuple[Path, float], ...] | None = None

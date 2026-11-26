@@ -95,10 +95,10 @@ def test_phase3_export_workflow_mastering_dual_aspect_manifest_cache_and_invalid
     assert str(tmp_path) not in manifest_text
     assert manifest["validation_passed"] is True
     assert manifest["subtitles"]["policy_passed"] is True
-    assert manifest["audio_mastering"]["target_lufs"] == -16.0
+    assert manifest["audio_mastering"]["target_lufs"] == -14.0
     assert manifest["audio_mastering"]["max_true_peak_dbtp"] == -1.0
     assert manifest["audio_mastering"]["measured_true_peak_dbtp"] <= -1.0
-    assert abs(manifest["audio_mastering"]["measured_integrated_lufs"] - (-16.0)) <= 2.0
+    assert abs(manifest["audio_mastering"]["measured_integrated_lufs"] - (-14.0)) <= 2.0
     assert len(manifest["exports"]) == 2
     assert len(manifest["input_artifacts"]) >= 4
 

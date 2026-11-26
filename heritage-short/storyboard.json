@@ -1,84 +1,162 @@
+
 {
-  "schema_version": "1.0.0",
+  "schema_version": "1.0",
   "project": {
-    "project_id": "heritage_demo_001",
-    "title": "Grandfather's Workshop",
-    "language": "en",
-    "intended_audience": "family",
-    "creative_intent": "Preserve memory of a beloved family craft tradition.",
-    "target_duration_sec": 72
+    "project_id": "adwa_victory_60s",
+    "title": "Adwa: The Victory That Defended Freedom",
+    "language": "am",
+    "intended_audience": "Ethiopian families, young people, and international audiences interested in African history",
+    "creative_intent": "Create a cinematic 60-second historical documentary celebrating Ethiopia's victory at the Battle of Adwa on March 1, 1896. Tell the story of Ethiopian unity, leadership, courage, and determination in defending national independence. The film should be emotionally powerful, historically grounded, and inspiring.",
+    "target_duration_sec": 60
   },
   "global_style": {
-    "visual_style": "warm documentary realism",
-    "continuity_notes": "consistent wardrobe, tools, and workshop layout"
+    "visual_style": "Photorealistic late-19th-century Ethiopian historical documentary, authentic Ethiopian architecture and traditional clothing, cinematic highland landscapes, warm golden sunlight, earthy colors, natural human expressions, dignified historical atmosphere, realistic documentary photography.",
+    "continuity_notes": "Maintain visual consistency across all six scenes. Use historically inspired late-19th-century Ethiopian clothing, traditional woven shamma garments, authentic highland landscapes, period-appropriate architecture, and consistent character appearances. Avoid modern objects and contemporary visual elements."
   },
   "characters": [
     {
-      "character_id": "char_grandfather",
-      "name": "Grandfather",
-      "description": "Elderly woodworker with calm expression",
-      "reference_asset": null
+      "character_id": "menelik_ii",
+      "name": "Emperor Menelik II",
+      "description": "Dignified Ethiopian emperor in historically inspired late-19th-century royal robes, traditional cape, and royal headwear."
+    },
+    {
+      "character_id": "taytu_betul",
+      "name": "Empress Taytu Betul",
+      "description": "Dignified Ethiopian empress in historically inspired late-19th-century royal garments and an elegant traditional shawl."
+    },
+    {
+      "character_id": "ethiopian_fighters",
+      "name": "Ethiopian people",
+      "description": "Ethiopian men and women in traditional white woven shamma clothing, representing the unity and determination of the Ethiopian people in 1896."
     }
   ],
   "shots": [
     {
       "shot_id": "shot_001",
       "sequence": 1,
-      "intended_duration_sec": 12,
-      "narrative_purpose": "Introduce place and person",
-      "visual_description": "Wide shot of the workshop at sunrise",
-      "image_prompt": "warm sunrise lighting in a traditional woodworking shop",
-      "motion_prompt": "slow push-in toward main workbench",
-      "narration_text": "Every morning, he opened this workshop before the town was awake.",
-      "music_cue": "gentle strings",
-      "negative_prompt": null,
-      "overrides": {}
+      "intended_duration_sec": 10,
+      "narrative_purpose": "Introduce Ethiopia's historic landscape and establish the importance of independence.",
+      "visual_description": "A majestic sunrise over the Ethiopian highlands near Adwa in the late 19th century. Mountain peaks emerge through soft morning mist as golden sunlight illuminates the rugged landscape. The peaceful scenery establishes a powerful sense of place, heritage, and national identity.",
+      "image_prompt": "Photorealistic cinematic historical landscape of the Ethiopian highlands near Adwa in 1896, majestic rugged mountains, golden sunrise, soft morning mist across green valleys, natural earthy colors, beautiful atmospheric lighting, wide documentary composition, highly detailed realistic scenery.",
+      "motion_prompt": "Slow aerial camera movement forward over the mountain landscape. Morning mist moves gently through the valleys while golden sunlight gradually illuminates the mountain peaks. Smooth cinematic camera movement and natural atmospheric motion.",
+      "narration_text": "ኢትዮጵያ በነፃነቷ የምትኮራ፣ በቆራጥነት የምትጠብቅ ሀገር ናት።",
+      "music_cue": "Gentle atmospheric opening with an original Ethiopian-inspired pentatonic melody.",
+      "negative_prompt": "modern buildings, modern vehicles, contemporary clothing, captions, logos, watermarks, low resolution, blurry image, distorted landscape."
     },
     {
       "shot_id": "shot_002",
       "sequence": 2,
-      "intended_duration_sec": 12,
-      "narrative_purpose": "Show craft process",
-      "visual_description": "Hands carving wood with fine detail",
-      "image_prompt": "close-up of experienced hands carving wood grain",
-      "motion_prompt": "subtle lateral move tracking the carving motion",
-      "narration_text": "His hands knew every grain pattern by touch.",
-      "music_cue": "light piano",
-      "negative_prompt": null,
-      "overrides": {}
+      "intended_duration_sec": 10,
+      "narrative_purpose": "Introduce the historical tension surrounding Ethiopia's independence.",
+      "visual_description": "A distant view of a late-19th-century Italian expedition moving across a rugged northern Ethiopian mountain pass. Small historical figures appear along a distant ridge beneath a dramatic morning sky. The composition emphasizes the scale of the landscape and the uncertainty facing Ethiopia.",
+      "image_prompt": "Photorealistic historical documentary scene of a distant late-19th-century Italian expedition in northern Ethiopia, tiny human silhouettes moving along a remote mountain ridge, rugged Ethiopian highlands, dusty natural mountain path, dramatic golden morning light, wide cinematic composition, historically inspired 1896 uniforms, realistic atmospheric perspective.",
+      "motion_prompt": "Slow lateral camera movement across the mountain landscape. Distant figures move gradually along the ridge while a light breeze moves dust across the path. Keep the figures small and the landscape dominant. Smooth natural cinematic movement.",
+      "narration_text": "በ1896 የጣሊያን ወረራ የኢትዮጵያን ነፃነት አስጊ ሆነ።",
+      "music_cue": "Introduce low orchestral strings and restrained traditional percussion to build tension.",
+      "negative_prompt": "modern uniforms, modern vehicles, modern buildings, contemporary objects, captions, logos, watermarks, low resolution, blurry image, distorted anatomy."
+    },
+    {
+      "shot_id": "shot_003",
+      "sequence": 3,
+      "intended_duration_sec": 10,
+      "narrative_purpose": "Show the leadership of Menelik II and Taytu Betul and the unity of the Ethiopian people.",
+      "visual_description": "Emperor Menelik II and Empress Taytu Betul stand together on a sunlit Ethiopian highland ridge. Around them, Ethiopian leaders, elders, and community members gather in traditional clothing. Their expressions communicate confidence, dignity, solidarity, and shared purpose.",
+      "image_prompt": "Photorealistic cinematic historical reconstruction of Emperor Menelik II and Empress Taytu Betul standing together on a beautiful Ethiopian highland ridge in 1896, traditional Ethiopian royal robes, elegant woven shamma garments, gathered Ethiopian elders and community leaders, dignified expressions, authentic historical atmosphere, warm golden sunlight, detailed realistic faces, wide documentary photography.",
+      "motion_prompt": "Begin with a slow cinematic camera push toward Menelik II and Taytu Betul. Gradually reveal the gathered Ethiopian leaders and community members. Subtle natural movements, gentle clothing movement in the breeze, confident expressions, smooth camera pan.",
+      "narration_text": "በአጼ ምኒልክና በእቴጌ ጣይቱ አመራር፣ ኢትዮጵያውያን በአንድነት ተነሱ።",
+      "music_cue": "Build the melody with traditional string textures and increasingly confident percussion.",
+      "negative_prompt": "modern suits, contemporary clothing, modern accessories, captions, logos, watermarks, low resolution, blurry faces, distorted anatomy."
+    },
+    {
+      "shot_id": "shot_004",
+      "sequence": 4,
+      "intended_duration_sec": 10,
+      "narrative_purpose": "Depict the historic significance of Adwa through a powerful visual representation of Ethiopian unity.",
+      "visual_description": "A sweeping panoramic view of the Adwa highlands on March 1, 1896. Large groups of Ethiopian people gather across the mountain ridges, dressed in traditional white garments. Historic Ethiopian banners move gently in the morning breeze. The landscape is filled with people standing together, creating a powerful visual representation of determination and national unity.",
+      "image_prompt": "Photorealistic cinematic historical reconstruction of the Ethiopian highlands near Adwa on March 1, 1896, sweeping panoramic mountain valley, large gathering of Ethiopian people in traditional white shamma garments across distant ridges, historic Ethiopian banners moving in the morning breeze, golden sunlight breaking through soft clouds, majestic natural landscape, epic scale, historically inspired 19th-century documentary photography, highly detailed realistic scenery.",
+      "motion_prompt": "Wide cinematic camera movement across the Adwa mountain valley. Gradually reveal large groups of Ethiopian people gathered along the ridges. Traditional garments and banners move gently in the breeze. Slowly move the camera forward to emphasize the scale of the gathering and the beauty of the landscape.",
+      "narration_text": "የካቲት ሃያ ሦስት ቀን 1888 ዓ.ም፣ በአድዋ ጦርነት ተካሄደ።",
+      "music_cue": "Reach the musical climax with powerful cinematic percussion, bold orchestral strings, and dramatic rhythmic movement.",
+      "negative_prompt": "modern buildings, modern vehicles, contemporary clothing, captions, logos, watermarks, low resolution, blurry image, distorted anatomy."
+    },
+    {
+      "shot_id": "shot_005",
+      "sequence": 5,
+      "intended_duration_sec": 10,
+      "narrative_purpose": "Celebrate Ethiopia's historic victory and the preservation of its independence.",
+      "visual_description": "Ethiopian people celebrate together on a beautiful mountain ridge after the historic events at Adwa. A traditional green, yellow, and red Ethiopian flag rises against the mountainous horizon. Faces express happiness, pride, and relief as warm golden sunlight illuminates the scene.",
+      "image_prompt": "Photorealistic cinematic historical scene in the Ethiopian highlands in 1896, joyful Ethiopian people gathered together celebrating their historic achievement, traditional white shamma garments, a green yellow red Ethiopian flag raised proudly against a majestic mountain horizon, warm golden sunlight, emotional expressions of happiness and national pride, beautiful natural atmosphere, historically inspired documentary photography.",
+      "motion_prompt": "Slow upward cinematic camera movement from the celebrating people toward the raised Ethiopian flag. The flag moves naturally in the mountain breeze. Golden sunlight gradually illuminates the gathering. Gentle realistic human movement and an emotional cinematic ending.",
+      "narration_text": "ኢትዮጵያ ድል ተቀዳጀች፤ ነፃነቷንም ጠበቀች።",
+      "music_cue": "Triumphant orchestral strings and brass with powerful but restrained percussion.",
+      "negative_prompt": "modern buildings, modern vehicles, contemporary clothing, captions, logos, watermarks, low resolution, blurry faces, distorted anatomy."
+    },
+    {
+      "shot_id": "shot_006",
+      "sequence": 6,
+      "intended_duration_sec": 10,
+      "narrative_purpose": "Connect the legacy of Adwa to present generations and leave a lasting message.",
+      "visual_description": "A dignified cinematic view of the Adwa Victory Memorial in Addis Ababa, followed by a sweeping view of the Ethiopian highlands. Warm late-afternoon sunlight illuminates the memorial and the surrounding landscape. The final composition gradually creates a dark, elegant background with space for the closing title.",
+      "image_prompt": "Photorealistic cinematic view of the Adwa Victory Memorial in Addis Ababa, Ethiopia, warm late-afternoon golden sunlight, beautiful architectural details, peaceful surroundings, distant Ethiopian highland landscape, elegant documentary photography, historically meaningful atmosphere, wide cinematic composition.",
+      "motion_prompt": "Slow cinematic camera pullback from the Adwa Victory Memorial. Transition smoothly into a sweeping view of the Ethiopian highlands. Gradually fade toward a dark elegant title background with generous empty space for the closing text.",
+      "narration_text": "አድዋ የነፃነት፣ የአንድነትና የጀግንነት ዘላለማዊ ትምህርት ነው።",
+      "music_cue": "Return to the opening melody with a warm emotional orchestral resolution and a gentle final fade.",
+      "negative_prompt": "futuristic architecture, modern advertisements, captions, logos, watermarks, low resolution, blurry image, distorted architecture."
     }
   ],
   "music": {
     "mode": "instrumental",
-    "mood": "reflective",
-    "style": "acoustic",
-    "instruments": ["piano", "strings"],
-    "tempo_bpm": 78,
-    "key": "C major",
-    "target_duration_sec": 72,
+    "mood": "Proud, emotional, determined, epic, and ultimately triumphant",
+    "style": "Original Ethiopian-inspired cinematic orchestral documentary score, incorporating a distinctive pentatonic melodic character and a gradual emotional build.",
+    "instruments": [
+      "Ethiopian-inspired traditional string textures",
+      "Orchestral strings",
+      "Cinematic percussion",
+      "Orchestral brass",
+      "Subtle traditional percussion"
+    ],
+    "tempo_bpm": 90,
+    "key": "C minor with a triumphant major resolution",
+    "target_duration_sec": 60,
     "lyrics": null
   },
   "narration": {
-    "language": "en",
-    "voice": "neutral_male_1",
-    "style_instructions": "calm and warm, moderate pace",
-    "pronunciation_notes": null
+    "language": "am",
+    "voice": "voice_1",
+    "style_instructions": "Natural Ethiopian Amharic documentary narration. Use a warm, deep, authoritative voice with clear pronunciation, moderate pacing, emotional expression, and deliberate pauses. Begin reflectively, become more powerful during the historical turning point, sound triumphant during the victory, and finish with an emotional and memorable delivery. Fit the complete narration naturally within the 60-second film.",
+    "pronunciation_notes": "Pronounce አድዋ as Adwa, ምኒልክ as Menelik, ጣይቱ as Taytu, and የካቲት as Yekatit. Read the Ethiopian calendar date naturally in Amharic."
   },
   "subtitles": {
     "english_strategy": "provided",
     "english_subtitles": [
       {
         "shot_id": "shot_001",
-        "text": "Every morning, he opened this workshop before the town was awake."
+        "text": "Ethiopia, proud of its freedom."
       },
       {
         "shot_id": "shot_002",
-        "text": "His hands knew every grain pattern by touch."
+        "text": "Italy threatened Ethiopia in 1896."
+      },
+      {
+        "shot_id": "shot_003",
+        "text": "Menelik and Taytu united the nation."
+      },
+      {
+        "shot_id": "shot_004",
+        "text": "Adwa changed the course of history."
+      },
+      {
+        "shot_id": "shot_005",
+        "text": "Ethiopia defended its independence."
+      },
+      {
+        "shot_id": "shot_006",
+        "text": "Adwa: a legacy of freedom and unity."
       }
     ]
   },
   "end_card": {
-    "text": "This film was created with AI-assisted tools."
+    "text": "ADWA\nA VICTORY FOR FREEDOM\nAI-GENERATED HISTORICAL RECONSTRUCTION"
   },
   "outputs": {
     "formats": [
@@ -88,7 +166,7 @@
         "resolution": "1080x1920"
       },
       {
-        "name": "horizontal",
+        "name": "landscape",
         "aspect_ratio": "16:9",
         "resolution": "1920x1080"
       }
@@ -96,6 +174,6 @@
   },
   "generation": {
     "draft_mode": true,
-    "notes": "Phase 0 representative fixture"
+    "notes": "Create a 60-second historical documentary short consisting of six shots of exactly 10 seconds each. Generate Amharic narration, English subtitles using the provided translations, original instrumental music, cinematic keyframes, and moving shots. Preserve successful cached artifacts. Display the end card within the final 10-second shot without extending the total video duration. Prioritize photorealistic historical documentary imagery, accurate Ethiopian cultural details, natural human expressions, and visual continuity. Use landscape, architecture, historical clothing, community gatherings, flags, and symbolic imagery to communicate the historical story. Do not make paid API calls without explicit authorization."
   }
 }

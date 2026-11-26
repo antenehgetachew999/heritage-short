@@ -273,7 +273,7 @@ Phase 1A output must include:
 
 ### Concrete tasks
 1. Finalize subtitle policy controls (line limits/CPS/safe areas).
-2. Finalize audio normalization defaults: -16 LUFS, -1 dBTP (configurable) with measured reporting.
+2. Finalize audio normalization defaults: -14 LUFS, -1 dBTP (configurable) with measured reporting.
 3. Finalize FFmpeg assembly manifest and dual-aspect exports.
 4. Complete release documentation and reproducible clean-clone run evidence.
 

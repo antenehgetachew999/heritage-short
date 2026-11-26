@@ -56,7 +56,7 @@ class Settings(BaseSettings):
     music_volume: float = Field(default=0.35, ge=0.0, le=2.0)
     music_fade_in_sec: float = Field(default=0.5, ge=0.0)
     music_fade_out_sec: float = Field(default=1.0, ge=0.0)
-    audio_target_lufs: float = Field(default=-16.0, ge=-30.0, le=-5.0)
+    audio_target_lufs: float = Field(default=-14.0, ge=-30.0, le=-5.0)
     audio_max_true_peak_dbtp: float = Field(default=-1.0, ge=-6.0, le=0.0)
     audio_loudness_tolerance_lu: float = Field(default=2.0, gt=0.0, le=10.0)
     export_framing_mode: Literal["crop", "pad"] = Field(default="crop")

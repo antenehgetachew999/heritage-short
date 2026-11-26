@@ -14,6 +14,10 @@ class JsonlWorkflowEventSink(WorkflowEventSinkPort):
     def __init__(self, logger: JsonlLogger) -> None:
         self.logger = logger
 
+    def emit_record(self, record: dict[str, object]) -> None:
+        """Append a free-form record (used for per-call `model_call` lines)."""
+        self.logger.append(dict(record))
+
     def emit(self, event: WorkflowRunEvent | WorkflowTaskStateEvent) -> None:
         if isinstance(event, WorkflowRunEvent):
             self.logger.append(

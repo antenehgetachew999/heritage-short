@@ -5,7 +5,10 @@ __pycache__/
 .ruff_cache/
 *.pyc
 .env
-pipeline-data/
+.vsccode/
+pipeline-data*/
 outputs/
 *.log
+uns*.jsonl
+run-*.jsonl
 .DS_Store
